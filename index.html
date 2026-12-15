@@ -597,7 +597,8 @@ function verifiedQNumber(r){
  // Never guess from the next question number. Exact source mapping is preverified.
  return r.b==='SBT'?(SHARED_QUESTION_MAP[r.i]||0):0;
 }
-function lessonHref(book,num,record){const list=LESSON_PATHS[book]||[];const path=list[Number(num)-1]||'#';const target=record&&record.t?record.t:(book==='SGK'?'para1':'q1');return path+(target?'#'+encodeURIComponent(target):'')}
+function termList(raw,ranges){return [...new Set((ranges||[]).map(([a,b])=>String(raw||'').slice(a,b).trim()).filter(Boolean))].slice(0,16)}
+function lessonHref(book,num,record,hits){const list=LESSON_PATHS[book]||[];const path=list[Number(num)-1]||'#';const target=record&&record.t?record.t:(book==='SGK'?'para1':'q1');let href=path;if(record&&hits){const marks={zh:termList(record.h,hits.h),en:termList(record.e,hits.e),vi:termList(record.v,hits.v)};const params=new URLSearchParams({hskfind:'1',hskmarks:JSON.stringify(marks)});if(book==='SBT'&&record.s){if(record.s.startsWith('Nghe'))params.set('hskview','transcript');else if(record.s.startsWith('Đọc'))params.set('hskview','reading')}href+='?'+params.toString()}return href+(target?'#'+encodeURIComponent(target):'')}
 
 let currentBook='SGK',mode='smart',query='',page=1,results=[];
 const PAGE_SIZE=12;
@@ -789,7 +790,7 @@ function markedPreview(raw,ranges,exact,max=230){
  return out;
 }
 function renderOne(x){
- const {r,kind}=x,title=LESSONS[r.n-1],hits=rowHighlights(r,kind),href=lessonHref(r.b,r.n,r);
+ const {r,kind}=x,title=LESSONS[r.n-1],hits=rowHighlights(r,kind),href=lessonHref(r.b,r.n,r,hits);
  const long=[r.h,r.e,r.v,r.p].some(v=>v.length>230);
  const h=markedPreview(r.h,hits.h,hits.exact),p=markedPreview(r.p,hits.p,hits.exact,200);
  const vi=r.v?'<p class="r-translation"><span class="lang">VI</span>'+markedPreview(r.v,hits.v,hits.exact,220)+'</p>':'';

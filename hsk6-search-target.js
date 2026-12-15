@@ -1,0 +1,185 @@
+(() => {
+  const params = new URLSearchParams(location.search);
+  if (params.get("hskfind") !== "1") return;
+
+  const targetId = decodeURIComponent(location.hash.slice(1));
+  const paraMatch = targetId.match(/^para(\d+)$/);
+  const questionMatch = targetId.match(/^q(\d+)$/);
+  if (!paraMatch && !questionMatch) return;
+  const view = params.get("hskview") || "question";
+
+  let marks = {};
+  try {
+    marks = JSON.parse(params.get("hskmarks") || "{}");
+  } catch (_) {}
+
+  const markTerms = {
+    zh: Array.isArray(marks.zh) ? marks.zh : [],
+    en: Array.isArray(marks.en) ? marks.en : [],
+    vi: Array.isArray(marks.vi) ? marks.vi : []
+  };
+  const isSbt = !!questionMatch;
+  const style = document.createElement("style");
+  style.textContent = "::highlight(hsk6-search-hit){background-color:#ffe56b;color:inherit;text-decoration:underline 2px #cf9d18;text-decoration-skip-ink:none}";
+  document.head.append(style);
+
+  const compact = value => [...String(value || "").toLowerCase()
+    .replace(/đ/g, "d")
+    .replace(/[üǖǘǚǜ]/g, "u")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")]
+    .filter(char => /[\p{L}\p{N}]/u.test(char))
+    .join("");
+
+  function langOf(element) {
+    if (element.matches(".zh,.study-zh,[data-slang='zh'],[lang^='zh']")) return "zh";
+    if (element.matches(".vi,.study-vi,[data-slang='vi'],[lang^='vi']")) return "vi";
+    if (element.matches(".en,.study-en,[data-slang='en'],[lang^='en']")) return "en";
+    return "";
+  }
+
+  function rangesFor(element, terms) {
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue.trim() || node.parentElement.closest("script,style,button,textarea")) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    let text = "";
+    const positions = [];
+    const nodeIds = new WeakMap();
+    let nextNodeId = 0;
+    const nodeId = value => {
+      if (!nodeIds.has(value)) nodeIds.set(value, ++nextNodeId);
+      return nodeIds.get(value);
+    };
+    let node;
+    while ((node = walker.nextNode())) {
+      const value = node.nodeValue;
+      for (let offset = 0; offset < value.length;) {
+        const raw = String.fromCodePoint(value.codePointAt(offset));
+        const end = offset + raw.length;
+        for (const char of compact(raw)) {
+          text += char;
+          positions.push({ node, start: offset, end });
+        }
+        offset = end;
+      }
+    }
+
+    const ranges = [];
+    const seen = new Set();
+    for (const raw of terms) {
+      const term = compact(raw);
+      if (!term) continue;
+      let from = 0, at;
+      while ((at = text.indexOf(term, from)) !== -1) {
+        const first = positions[at], last = positions[at + term.length - 1];
+        if (first && last) {
+          const key = `${nodeId(first.node)}:${first.start}:${nodeId(last.node)}:${last.end}`;
+          if (!seen.has(key)) {
+            const range = document.createRange();
+            range.setStart(first.node, first.start);
+            range.setEnd(last.node, last.end);
+            ranges.push(range);
+            seen.add(key);
+          }
+        }
+        from = at + Math.max(1, term.length);
+        if (ranges.length >= 30) return ranges;
+      }
+    }
+    return ranges;
+  }
+
+  function searchRoots(target) {
+    if (!isSbt || view === "question") return [target];
+    if (view === "transcript") {
+      const transcript = document.querySelector("#im-transcript-pane .im-transcript-body") ||
+        document.getElementById("im-transcript");
+      return transcript && transcript.getClientRects().length ? [transcript] : [];
+    }
+    if (view === "reading") {
+      const inQuestion = target.querySelector(".reading-in-card,.reading-table");
+      return [inQuestion, document.getElementById("v10CommonReader"), target,
+        ...document.querySelectorAll("#reading23,#reading26,#study23to28-reader")]
+        .filter(element => element && element.getClientRects().length);
+    }
+    return [target];
+  }
+
+  function highlight(roots) {
+    if (!window.CSS?.highlights || !window.Highlight) return [];
+    const ranges = [];
+    for (const root of roots) {
+      const cells = root.matches(".zh,.en,.vi,.study-zh,.study-en,.study-vi,[data-slang]")
+        ? [root]
+        : root.querySelectorAll(".zh,.en,.vi,.study-zh,.study-en,.study-vi,[data-slang]");
+      for (const cell of cells) {
+        if (!cell.getClientRects().length) continue;
+        const language = langOf(cell);
+        if (!language) continue;
+        ranges.push(...rangesFor(cell, markTerms[language]));
+        if (ranges.length >= 30) break;
+      }
+      if (ranges.length) break;
+    }
+    if (ranges.length) CSS.highlights.set("hsk6-search-hit", new Highlight(...ranges));
+    return ranges;
+  }
+
+  let attempts = 0;
+  function openTarget() {
+    attempts++;
+    let target;
+
+    if (isSbt) {
+      const number = questionMatch[1];
+      const button = document.querySelector(`#v10-global-nav .v10-qbtn[data-q="${number}"]`);
+      if (button && button.getAttribute("aria-current") !== "true") button.click();
+      if (view === "transcript") {
+        const transcriptButton = document.getElementById("im-show") ||
+          document.getElementById("im-transcript-toggle");
+        if (transcriptButton && transcriptButton.getAttribute("aria-pressed") !== "true") {
+          transcriptButton.click();
+        }
+      }
+      target = document.getElementById(targetId);
+      if (!target || !target.classList.contains("current") || target.getAttribute("aria-hidden") === "true") {
+        return retry();
+      }
+    } else {
+      const number = paraMatch[1];
+      if (document.body.classList.contains("sgk-listening-mode")) {
+        const original = document.getElementById("sl-original");
+        if (original) original.click();
+      }
+      const readTab = document.querySelector('#tocList [data-open-section="read"]');
+      if (readTab && readTab.getAttribute("aria-current") !== "page") readTab.click();
+      const step = document.querySelector(`#steps [data-step="${number}"]`);
+      if (step && step.getAttribute("aria-current") !== "step") step.click();
+      target = document.getElementById(targetId);
+      if (!target || !target.getClientRects().length) return retry();
+    }
+
+    const roots = searchRoots(target);
+    const ranges = highlight(roots);
+    if (!ranges.length && (view === "transcript" || view === "reading") && attempts < 30) {
+      return retry();
+    }
+    const firstNode = ranges[0]?.startContainer;
+    const focus = firstNode?.nodeType === Node.ELEMENT_NODE ? firstNode : firstNode?.parentElement;
+    const scrollTarget = focus || target;
+    scrollTarget.style.scrollMarginTop = "72px";
+    scrollTarget.scrollIntoView({ behavior: "smooth", block: "center", inline: "nearest" });
+  }
+
+  function retry() {
+    if (attempts < 60) setTimeout(openTarget, 140);
+  }
+
+  if (document.readyState === "complete") requestAnimationFrame(openTarget);
+  else window.addEventListener("load", () => requestAnimationFrame(openTarget), { once: true });
+})();
