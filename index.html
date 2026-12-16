@@ -198,7 +198,7 @@ html[data-hsk-theme="night"]{--hit-fill:rgba(238,177,52,.42);--hit-border:rgba(2
 .result-clickable{cursor:pointer;transition:border-color .16s,box-shadow .16s,transform .16s}
 .result-clickable:hover{border-color:rgba(113,120,126,.38);box-shadow:0 5px 20px rgba(38,46,54,.07)}
 .result-clickable:focus-visible{outline:2px solid var(--focus,#8b939d);outline-offset:2px}
-.result-go{margin-top:10px;display:flex;justify-content:flex-end}
+.result-go{margin-top:10px;display:flex;justify-content:flex-end;align-items:center;gap:6px;flex-wrap:wrap}
 .result-go a{color:var(--text,#313438);text-decoration:none;border:1px solid var(--line,rgba(100,100,100,.2));border-radius:11px;padding:7px 12px;font-size:12px;font-weight:650;background:rgba(255,255,255,.24)}
 .result-go a:hover{background:rgba(255,255,255,.48)}
 </style>
@@ -658,6 +658,22 @@ function groupSmartScore(r,tokens){
  }
  return best;
 }
+// SBT indexes a shared passage under every question. Keep one card and
+// retain the original question links, including their search highlights.
+function groupPassages(found){
+ const groups=new Map(),out=[];
+ for(const item of found){
+  const r=item.r,section=String(r.s).split(' · ')[0];
+  if(r.b!=='SBT'||!['Nghe','Đọc'].includes(section)||!r.h||!/ · Câu\s+\d+/i.test(r.s)){
+   out.push(item);continue;
+  }
+  const key=JSON.stringify([r.b,r.n,section,r.h.normalize('NFKC').replace(/\s+/g,'')]);
+  let group=groups.get(key);
+  if(!group){group={...item,refs:[]};groups.set(key,group);out.push(group);}
+  if(!group.refs.some(ref=>ref.t&&ref.t===r.t))group.refs.push(r);
+ }
+ return out;
+}
 function searchRows(){
  const q=fold(query);
  if(!q){results=[];page=1;renderResults();return;}
@@ -684,7 +700,7 @@ function searchRows(){
   }
  }
  found.sort((a,b)=>b.score-a.score||a.r.n-b.r.n||a.r.i-b.r.i);
- results=found;page=1;renderResults();
+ results=groupPassages(found);page=1;renderResults();
 }
 // Build normalization maps retaining the original display-string offsets, including diacritics.
 function foldView(raw, compact=false){
@@ -791,12 +807,18 @@ function markedPreview(raw,ranges,exact,max=230){
 }
 function renderOne(x){
  const {r,kind}=x,title=LESSONS[r.n-1],hits=rowHighlights(r,kind),href=lessonHref(r.b,r.n,r,hits);
+ const refs=x.refs||[],shared=refs.length>1;
+ const section=shared?String(r.s).replace(/ · Câu\s+\d+/i,''):r.s;
+ const links=shared?'<span>Mở tại:</span>'+refs.map(ref=>{
+  const q=ref.s.match(/Câu\s+(\d+)/i),target=lessonHref(ref.b,ref.n,ref,rowHighlights(ref,kind));
+  return '<a href="'+escapeHtml(target)+'">Câu '+escapeHtml(q?q[1]:ref.s)+'</a>';
+ }).join(''):'<a href="'+escapeHtml(href)+'">Mở đúng đoạn ↗</a>';
  const long=[r.h,r.e,r.v,r.p].some(v=>v.length>230);
  const h=markedPreview(r.h,hits.h,hits.exact),p=markedPreview(r.p,hits.p,hits.exact,200);
  const vi=r.v?'<p class="r-translation"><span class="lang">VI</span>'+markedPreview(r.v,hits.v,hits.exact,220)+'</p>':'';
  const en=r.e?'<p class="r-translation"><span class="lang">EN</span>'+markedPreview(r.e,hits.e,hits.exact,220)+'</p>':'';
  const details=long?'<details class="result-more"><summary>Xem đầy đủ đoạn</summary><div class="expanded"><div class="r-zh" lang="zh-Hans">'+markedText(r.h,hits.h,hits.exact)+'</div><div class="r-pinyin">'+markedText(r.p,hits.p,hits.exact)+'</div>'+(r.v?'<p class="r-translation"><span class="lang">VI</span>'+markedText(r.v,hits.v,hits.exact)+'</p>':'')+(r.e?'<p class="r-translation"><span class="lang">EN</span>'+markedText(r.e,hits.e,hits.exact)+'</p>':'')+'</div></details>':'';
- return '<article class="result-card result-clickable" role="link" tabindex="0" data-lesson-href="'+escapeHtml(href)+'" title="Bấm để mở đúng đoạn trong bài"><div class="result-head"><span class="rbook">'+escapeHtml(r.b)+'</span><span class="rmeta">Bài '+String(r.n).padStart(2,'0')+' · '+escapeHtml(title)+' · '+escapeHtml(r.s)+'</span><span class="rkind">'+escapeHtml(kind)+'</span></div><p class="r-zh" lang="zh-Hans">'+h+'</p><p class="r-pinyin">'+p+'</p>'+vi+en+details+'<div class="result-go"><a href="'+escapeHtml(href)+'">Mở đúng đoạn ↗</a></div></article>';
+ return '<article class="result-card result-clickable" role="link" tabindex="0" data-lesson-href="'+escapeHtml(href)+'" title="Bấm để mở đúng đoạn trong bài"><div class="result-head"><span class="rbook">'+escapeHtml(r.b)+'</span><span class="rmeta">Bài '+String(r.n).padStart(2,'0')+' · '+escapeHtml(title)+' · '+escapeHtml(section)+'</span><span class="rkind">'+escapeHtml(kind)+'</span></div><p class="r-zh" lang="zh-Hans">'+h+'</p><p class="r-pinyin">'+p+'</p>'+vi+en+details+'<div class="result-go">'+links+'</div></article>';
 }
 function renderResults(){const visible=results.slice(0,page*PAGE_SIZE);$('searchCount').textContent=`${results.length.toLocaleString('vi-VN')} kết quả · ${searchBookSGK.checked?'SGK ':''}${searchBookSBT.checked?'SBT':''}`;const rows=$('resultRows');rows.innerHTML=visible.map(renderOne).join('');$('loadMore').hidden=visible.length>=results.length;
  $('smartHint').hidden=true;
