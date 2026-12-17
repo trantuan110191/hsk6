@@ -77,8 +77,8 @@
   const $ = selector => panel.querySelector(selector);
   const input = $(".hq-query"), results = $(".hq-results"), status = $(".hq-status");
   const more = $(".hq-more"), retry = $(".hq-retry"), close = $(".hq-close");
-  let opened = false, worker = null, starting = false, initialized = false, loaded = false;
-  let mode = "exact", request = 0, groups = [], timer, composing = false, selection = "";
+  let opened = false, worker = null, starting = false, initialized = false, loaded = false, settled = false;
+  let mode = "exact", request = 0, groups = [], timer, composing = false, selection = "", readingCandidates = null;
 
   function syncTheme() {
     const theme = document.documentElement.dataset.hskTheme || document.documentElement.dataset.theme;
@@ -133,14 +133,14 @@
   function search() {
     clearTimeout(timer);
     const id = ++request;
-    const terms = [...new Set(input.value.split(/[,，]/u).map(s => s.trim()).filter(Boolean))];
-    groups = terms.slice(0, 10).map((query, i) => ({ id:String(i), query, rows:[], count:0, done:false }));
+    const terms = readingCandidates || [...new Set(input.value.split(/[,，]/u).map(s => s.trim()).filter(Boolean))];
+    groups = (readingCandidates ? terms : terms.slice(0, 10)).map((query, i) => ({ id:String(i), query, rows:[], count:0, done:false }));
     results.replaceChildren(); more.hidden = true;
     if (!terms.length) { status.textContent = "Nhập từ để tra"; render(); return; }
-    if (terms.length > 10) { groups = []; status.textContent = "Tối đa 10 cụm mỗi lần"; return; }
+    if (!readingCandidates && terms.length > 10) { groups = []; status.textContent = "Tối đa 10 cụm mỗi lần"; return; }
     status.textContent = "Đang tìm…";
     if (!initialized) return;
-    timer = setTimeout(() => worker?.postMessage({ type:"search-batch", groups:groups.map(({id,query})=>({id,query})), mode, request:id }), 100);
+    timer = setTimeout(() => worker?.postMessage({ type:"search-batch", groups:groups.map(({id,query})=>({id,query})), mode:readingCandidates ? "exact" : mode, request:id }), 100);
   }
   async function getText(name) {
     const response = await fetch(new URL(name, dictionary), { signal:AbortSignal.timeout(30000) });
@@ -163,9 +163,19 @@
       } catch (_) {}
       worker = new Worker(new URL("lookup-worker.js?v=5", dictionary));
       worker.onmessage = ({ data }) => {
-        if (data.type === "ready") { loaded = true; retry.hidden = true; if (input.value.trim()) search(); else status.textContent = "Sẵn sàng"; }
-        if (data.type === "load-error") { status.textContent = "Đang dùng kho cơ bản"; retry.hidden = false; }
+        if (data.type === "ready") { loaded = settled = true; retry.hidden = true; if (input.value.trim()) search(); else status.textContent = "Sẵn sàng"; }
+        if (data.type === "load-error") { settled = true; status.textContent = "Đang dùng kho cơ bản"; retry.hidden = false; if (readingCandidates) search(); }
         if ((data.type !== "results-batch" && data.type !== "more-batch") || data.request !== request) return;
+        if (readingCandidates && data.type === "results-batch") {
+          if (!settled) return;
+          const match = data.groups.find(result => result.count > 0);
+          const group = groups.find(g => g.id === match?.id) || groups[0];
+          input.value = group.query;
+          groups = [{ ...group, rows:match?.rows || [], count:match?.count || 0, done:true }];
+          readingCandidates = null;
+          render();
+          return;
+        }
         for (const result of data.groups) {
           const group = groups.find(g => g.id === result.id);
           if (!group) continue;
@@ -175,7 +185,7 @@
         render();
       };
       worker.onerror = () => {
-        worker?.terminate(); worker = null; initialized = false; loaded = false;
+        worker?.terminate(); worker = null; initialized = false; loaded = settled = false;
         status.textContent = "Không tải được bộ tra"; retry.hidden = false;
       };
       worker.postMessage({ type:"init", rows, hanViet });
@@ -199,6 +209,8 @@
       search();
     } else {
       clearTimeout(timer);
+      readingCandidates = null;
+      request++;
       if (restoreFocus) open.focus({ preventScroll:true });
     }
   }
@@ -258,14 +270,19 @@
     }
     return null;
   }
-  function readingTerm(event) {
-    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey ||
-        !window.getSelection()?.isCollapsed || !(event.target instanceof Element)) return "";
+  function readingTerms(event) {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || !(event.target instanceof Element)) return null;
     const cell = event.target.closest('#reader.reader .para .langcol[data-lang="zh"] .zh');
-    if (!cell || event.target.closest("a, button, input, textarea, select")) return "";
+    if (!cell || event.target.closest("a, button, input, textarea, select")) return null;
+    const selected = window.getSelection();
+    if (!selected?.isCollapsed && event.detail < 2) return null;
     const index = readingOffset(cell, event);
     const text = cell.textContent;
-    if (index == null || !/\p{Script=Han}/u.test(text[index] || "")) return "";
+    if (index == null || !/\p{Script=Han}/u.test(text[index] || "")) return null;
+    const candidates = [];
+    const add = word => {
+      if (word && /^\p{Script=Han}{1,16}$/u.test(word) && !candidates.includes(word)) candidates.push(word);
+    };
     if (!readingWords) {
       try {
         const lesson = JSON.parse(document.getElementById("lessonData")?.textContent || "{}");
@@ -276,21 +293,27 @@
     }
     for (const word of readingWords) {
       const at = text.lastIndexOf(word, index);
-      if (at >= 0 && at + word.length > index) return word;
-    }
-    const audioWord = event.target.closest(".sgk-follow-word, .reader-audio-word");
-    if (audioWord && cell.contains(audioWord) && /^\p{Script=Han}{1,16}$/u.test(audioWord.textContent)) {
-      return audioWord.textContent;
+      if (at >= 0 && at + word.length > index) { add(word); break; }
     }
     if (typeof Intl.Segmenter === "function") {
       segmenter ||= new Intl.Segmenter("zh", { granularity:"word" });
       for (const part of segmenter.segment(text)) {
         if (part.index <= index && index < part.index + part.segment.length && part.isWordLike) {
-          return part.segment;
+          add(part.segment); break;
         }
       }
     }
-    return text[index];
+    const audioWord = event.target.closest(".sgk-follow-word, .reader-audio-word");
+    if (audioWord && cell.contains(audioWord)) add(audioWord.textContent);
+    // Audio cues and browser segmentation can split Chinese differently from
+    // the dictionary. Try nearby words before falling back to the character.
+    for (const length of [2, 3, 4, 5]) {
+      for (let start = index; start > index - length && start >= 0; start--) {
+        if (start + length <= text.length) add(text.slice(start, start + length));
+      }
+    }
+    add(text[index]);
+    return candidates.length ? candidates : null;
   }
 
   let outsidePress = false;
@@ -302,25 +325,32 @@
   }, true);
   document.addEventListener("pointercancel", () => { outsidePress = false; }, true);
   document.addEventListener("click", event => {
-    const word = readingTerm(event);
-    if (word) {
+    const candidates = readingTerms(event);
+    if (candidates) {
       selection = "";
-      input.value = word;
+      readingCandidates = candidates;
+      input.value = candidates[0];
+      mode = "exact";
+      panel.querySelectorAll(".hq-mode").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
       if (opened) search();
       else setOpen(true, false, false);
       outsidePress = false;
       return;
     }
+    // Selecting a word in the reader should not dismiss the lookup panel.
+    if (event.target instanceof Element && event.target.closest('#reader.reader .langcol[data-lang="zh"] .zh') &&
+        !window.getSelection()?.isCollapsed) { outsidePress = false; return; }
     // Do not close on text selections dragged out of the results or steal focus.
     if (event.isTrusted && opened && !insideLookup(event) && (outsidePress || event.detail === 0)) {
       setOpen(false, false);
     }
     outsidePress = false;
   }, true);
-  input.addEventListener("compositionstart", () => { composing = true; clearTimeout(timer); request++; });
-  input.addEventListener("compositionend", () => { composing = false; search(); });
-  input.addEventListener("input", event => { if (!composing && !event.isComposing) search(); });
+  input.addEventListener("compositionstart", () => { readingCandidates = null; composing = true; clearTimeout(timer); request++; });
+  input.addEventListener("compositionend", () => { readingCandidates = null; composing = false; search(); });
+  input.addEventListener("input", event => { readingCandidates = null; if (!composing && !event.isComposing) search(); });
   panel.querySelectorAll(".hq-mode").forEach(button => button.addEventListener("click", () => {
+    readingCandidates = null;
     mode = button.dataset.mode;
     panel.querySelectorAll(".hq-mode").forEach(b => b.setAttribute("aria-pressed", String(b === button)));
     search();
