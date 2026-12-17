@@ -1,3 +1,65 @@
+// The SBT reading pane replaces its content when changing questions. Keep its
+// zoom controls visible and reapply the scale to each newly rendered passage.
+(() => {
+  const reader = document.getElementById("v10CommonReader");
+  const tools = document.getElementById("im-source-font-tools");
+  if (!reader || !tools) return;
+
+  const buttons = [...tools.querySelectorAll("button[data-zoom]")];
+  if (!buttons.length) return;
+  const style = document.createElement("style");
+  style.textContent = `
+    html body.hsk6-reading #v10-fixed-area .study-long-source #im-source-font-tools {
+      display: flex !important;
+    }
+    html body.hsk6-reading #v10-fixed-area #im-source-font-tools button:not([data-zoom]) {
+      display: none !important;
+    }
+    html body.hsk6-reading #v10-fixed-area .study-long-source > .study-source-title {
+      padding-right: 130px !important;
+    }
+  `;
+  document.head.append(style);
+
+  let zoom = 100;
+  const sizes = new WeakMap();
+  function applyZoom() {
+    if (zoom !== 100) {
+      for (const cell of reader.querySelectorAll(".tri td")) {
+        if (!sizes.has(cell)) {
+          sizes.set(cell, {
+            size: parseFloat(getComputedStyle(cell).fontSize),
+            inline: cell.style.getPropertyValue("font-size"),
+            priority: cell.style.getPropertyPriority("font-size")
+          });
+        }
+        const base = sizes.get(cell).size;
+        if (Number.isFinite(base)) cell.style.setProperty("font-size", `${base * zoom / 100}px`, "important");
+      }
+    } else {
+      for (const cell of reader.querySelectorAll(".tri td")) {
+        const original = sizes.get(cell);
+        if (!original) continue;
+        if (original.inline) cell.style.setProperty("font-size", original.inline, original.priority);
+        else cell.style.removeProperty("font-size");
+      }
+    }
+    for (const button of buttons) {
+      if (button.dataset.zoom === "0") button.textContent = `${zoom}%`;
+    }
+  }
+  for (const button of buttons) {
+    button.onclick = () => {
+      const step = Number(button.dataset.zoom);
+      zoom = step ? Math.max(70, Math.min(180, zoom + step * 10)) : 100;
+      applyZoom();
+    };
+  }
+  new MutationObserver(() => {
+    if (zoom !== 100) applyZoom();
+  }).observe(reader, { childList: true, subtree: true });
+})();
+
 (() => {
   const params = new URLSearchParams(location.search);
   if (params.get("hskfind") !== "1") return;
