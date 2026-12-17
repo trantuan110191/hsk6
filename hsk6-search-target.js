@@ -1,3 +1,12 @@
+// Load the in-page dictionary control without changing individual lesson HTML.
+(() => {
+  const source = document.currentScript?.src;
+  if (!source) return;
+  const script = document.createElement("script");
+  script.src = new URL("hsk6-quick-lookup.js?v=1", source).href;
+  document.head.append(script);
+})();
+
 // The SBT reading pane replaces its content when changing questions. Keep its
 // zoom controls visible and reapply the scale to each newly rendered passage.
 (() => {
