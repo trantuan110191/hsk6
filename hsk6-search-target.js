@@ -12,17 +12,45 @@
   }
 })();
 
-// Keep each SGK answer toggle at the right edge of its question heading.
+// Place each SGK answer toggle immediately after the Chinese question text.
 (() => {
-  if (!document.getElementById("addonStudy") || !document.getElementById("sgk11-word-cues")) return;
+  const questions = document.getElementById("studyLeft");
+  if (!questions || !document.getElementById("sgk11-word-cues")) return;
   const style = document.createElement("style");
   style.textContent = `
-    #addonStudy .v10-question .v10-qhead > [data-hsk6-toggle] {
-      margin-inline-start: auto !important;
-      flex: 0 0 auto !important;
+    #addonStudy .hsk6-answer-inline > .v10-question-text {
+      display: inline !important;
+      margin: 0 !important;
+    }
+    #addonStudy .hsk6-answer-inline > .hsk6-answer-after-text {
+      display: inline-flex !important;
+      align-items: center;
+      vertical-align: middle;
+      margin-inline-start: 10px !important;
+      min-width: 0 !important;
+      min-height: 30px;
+      padding: 5px 11px;
+      font: 600 12px/1.3 system-ui, sans-serif;
+      white-space: nowrap;
     }
   `;
   document.head.append(style);
+
+  const toggles = new WeakMap();
+  function placeToggles() {
+    for (const card of questions.querySelectorAll(".v10-question")) {
+      const text = card.querySelector(".v10-question-text");
+      const headingButton = card.querySelector(".v10-qhead > [data-hsk6-toggle]");
+      const button = headingButton || toggles.get(card);
+      if (!text || !button) continue;
+      toggles.set(card, button);
+      text.parentElement.classList.add("hsk6-answer-inline");
+      button.classList.add("hsk6-answer-after-text");
+      if (button.previousElementSibling !== text) text.after(button);
+    }
+  }
+  placeToggles();
+  new MutationObserver(placeToggles).observe(questions, { childList: true, subtree: true });
 })();
 
 // The SBT reading pane replaces its content when changing questions. Keep its
