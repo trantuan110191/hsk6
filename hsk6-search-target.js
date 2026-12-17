@@ -3,8 +3,13 @@
   const source = document.currentScript?.src;
   if (!source) return;
   const script = document.createElement("script");
-  script.src = new URL("hsk6-quick-lookup.js?v=7", source).href;
+  script.src = new URL("hsk6-quick-lookup.js?v=8", source).href;
   document.head.append(script);
+  if (document.getElementById("reader") && document.getElementById("sgk11-word-cues")) {
+    const audio = document.createElement("script");
+    audio.src = new URL("hsk6-reading-audio.js?v=1", source).href;
+    document.head.append(audio);
+  }
 })();
 
 // The SBT reading pane replaces its content when changing questions. Keep its

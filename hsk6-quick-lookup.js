@@ -314,7 +314,7 @@
       }
     }
     add(text[index]);
-    return candidates.length ? candidates : null;
+    return candidates.length ? { candidates, cell, index } : null;
   }
 
   const hasHanziVoice = () => document.documentElement.hasAttribute("data-hanzi-voice-dictionary-active-instance");
@@ -347,8 +347,13 @@
   document.addEventListener("pointercancel", () => { outsidePress = false; }, true);
   document.addEventListener("click", event => {
     clearTimeout(extensionTimer);
-    const candidates = readingTerms(event);
-    if (candidates) {
+    const hit = readingTerms(event);
+    if (hit) {
+      const { candidates, cell, index } = hit;
+      if (event.isTrusted && event.detail === 1 &&
+          !event.target.closest(".sgk-follow-word, .reader-audio-word")) {
+        window.hsk6PlayReadingAudio?.(cell, index);
+      }
       if (hasHanziVoice() && event.isTrusted && event.detail > 0) {
         if (opened) setOpen(false, false);
         // In hover mode a pointer press dismisses HanziVoice's card. Re-probe
