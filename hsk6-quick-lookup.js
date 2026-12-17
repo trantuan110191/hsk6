@@ -340,7 +340,8 @@
     const anchor = anchors.find(el => el.getClientRects().length && getComputedStyle(el).visibility !== "hidden");
     const toolbar = anchor?.closest(".topnav, .topbar, .sl-header, .appbar");
     if (toolbar && host.parentElement !== toolbar) {
-      if (opened) setOpen(false);
+      // Switching to Bài khóa moves the button after the next frame. Keep a
+      // lookup opened in that frame visible instead of closing it unexpectedly.
       host.parentElement?.classList.remove("hsk6-quick-toolbar");
       toolbar.classList.add("hsk6-quick-toolbar");
       toolbar.append(host);
