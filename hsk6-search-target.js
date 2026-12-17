@@ -12,6 +12,19 @@
   }
 })();
 
+// Keep each SGK answer toggle at the right edge of its question heading.
+(() => {
+  if (!document.getElementById("addonStudy") || !document.getElementById("sgk11-word-cues")) return;
+  const style = document.createElement("style");
+  style.textContent = `
+    #addonStudy .v10-question .v10-qhead > [data-hsk6-toggle] {
+      margin-inline-start: auto !important;
+      flex: 0 0 auto !important;
+    }
+  `;
+  document.head.append(style);
+})();
+
 // The SBT reading pane replaces its content when changing questions. Keep its
 // zoom controls visible and reapply the scale to each newly rendered passage.
 (() => {
