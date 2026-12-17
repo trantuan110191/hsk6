@@ -185,7 +185,7 @@
       status.textContent = "Không tải được bộ tra"; retry.hidden = false;
     } finally { starting = false; }
   }
-  function setOpen(value) {
+  function setOpen(value, restoreFocus = true) {
     if (opened === value) return;
     opened = value;
     open.setAttribute("aria-expanded", String(value));
@@ -197,7 +197,10 @@
       if (!worker) ensureWorker();
       else if (!loaded && !initialized) ensureWorker();
       search();
-    } else { clearTimeout(timer); open.focus(); }
+    } else {
+      clearTimeout(timer);
+      if (restoreFocus) open.focus({ preventScroll:true });
+    }
   }
   open.addEventListener("pointerdown", () => { selection = window.getSelection()?.toString().trim() || ""; });
   open.addEventListener("click", () => setOpen(!opened));
@@ -209,6 +212,25 @@
       event.stopPropagation();
     });
   }
+  const insideLookup = event => {
+    const path = event.composedPath();
+    return path.includes(host) || path.includes(panel);
+  };
+  let outsidePress = false;
+  document.addEventListener("pointerdown", event => {
+    outsidePress = opened && !insideLookup(event);
+  }, true);
+  document.addEventListener("pointerup", event => {
+    outsidePress = outsidePress && !insideLookup(event);
+  }, true);
+  document.addEventListener("pointercancel", () => { outsidePress = false; }, true);
+  document.addEventListener("click", event => {
+    // Do not close on text selections dragged out of the results or steal focus.
+    if (event.isTrusted && opened && !insideLookup(event) && (outsidePress || event.detail === 0)) {
+      setOpen(false, false);
+    }
+    outsidePress = false;
+  }, true);
   input.addEventListener("compositionstart", () => { composing = true; clearTimeout(timer); request++; });
   input.addEventListener("compositionend", () => { composing = false; search(); });
   input.addEventListener("input", event => { if (!composing && !event.isComposing) search(); });
