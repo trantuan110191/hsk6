@@ -3,7 +3,7 @@
   const source = document.currentScript?.src;
   if (!source) return;
   const script = document.createElement("script");
-  script.src = new URL("hsk6-quick-lookup.js?v=6", source).href;
+  script.src = new URL("hsk6-quick-lookup.js?v=7", source).href;
   document.head.append(script);
 })();
 

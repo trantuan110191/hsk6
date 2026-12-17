@@ -79,6 +79,7 @@
   const more = $(".hq-more"), retry = $(".hq-retry"), close = $(".hq-close");
   let opened = false, worker = null, starting = false, initialized = false, loaded = false, settled = false;
   let mode = "exact", request = 0, groups = [], timer, composing = false, selection = "", readingCandidates = null;
+  let extensionTimer;
 
   function syncTheme() {
     const theme = document.documentElement.dataset.hskTheme || document.documentElement.dataset.theme;
@@ -316,6 +317,26 @@
     return candidates.length ? candidates : null;
   }
 
+  const hasHanziVoice = () => document.documentElement.hasAttribute("data-hanzi-voice-dictionary-active-instance");
+  function openReadingLookup(candidates) {
+    selection = "";
+    readingCandidates = candidates;
+    input.value = candidates[0];
+    mode = "exact";
+    panel.querySelectorAll(".hq-mode").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
+    if (opened) search();
+    else setOpen(true, false, false);
+  }
+  // HanziVoice's click mode ignores role=button. Keep the audio controls and
+  // their keyboard behavior, but expose their text during the click dispatch.
+  window.addEventListener("click", event => {
+    if (!hasHanziVoice() || !(event.target instanceof Element)) return;
+    const word = event.target.closest('#reader.reader :is(.sgk-follow-word, .reader-audio-word)[role="button"]');
+    if (!word) return;
+    word.removeAttribute("role");
+    setTimeout(() => { if (word.isConnected && !word.hasAttribute("role")) word.setAttribute("role", "button"); }, 0);
+  }, true);
+
   let outsidePress = false;
   document.addEventListener("pointerdown", event => {
     outsidePress = opened && !insideLookup(event);
@@ -325,15 +346,24 @@
   }, true);
   document.addEventListener("pointercancel", () => { outsidePress = false; }, true);
   document.addEventListener("click", event => {
+    clearTimeout(extensionTimer);
     const candidates = readingTerms(event);
     if (candidates) {
-      selection = "";
-      readingCandidates = candidates;
-      input.value = candidates[0];
-      mode = "exact";
-      panel.querySelectorAll(".hq-mode").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
-      if (opened) search();
-      else setOpen(true, false, false);
+      if (hasHanziVoice() && event.isTrusted && event.detail > 0) {
+        if (opened) setOpen(false, false);
+        // In hover mode a pointer press dismisses HanziVoice's card. Re-probe
+        // the same glyph after the press; click mode handles the click itself.
+        event.target.dispatchEvent(new MouseEvent("mousemove", {
+          bubbles:true, composed:true, clientX:event.clientX, clientY:event.clientY
+        }));
+        const target = event.target;
+        extensionTimer = setTimeout(() => {
+          const popup = document.getElementById("hanzi-voice-dictionary-root")?.shadowRoot?.querySelector(".popup");
+          if ((!popup || popup.style.display === "none") && target.isConnected && target.matches(":hover")) {
+            openReadingLookup(candidates);
+          }
+        }, 2200);
+      } else openReadingLookup(candidates);
       outsidePress = false;
       return;
     }
