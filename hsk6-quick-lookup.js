@@ -185,7 +185,7 @@
       status.textContent = "Không tải được bộ tra"; retry.hidden = false;
     } finally { starting = false; }
   }
-  function setOpen(value, restoreFocus = true) {
+  function setOpen(value, restoreFocus = true, focusQuery = true) {
     if (opened === value) return;
     opened = value;
     open.setAttribute("aria-expanded", String(value));
@@ -193,7 +193,7 @@
     if (value) {
       if (selection && selection.length <= 64 && !/[\r\n]/.test(selection)) input.value = selection;
       selection = "";
-      input.focus(); input.select();
+      if (focusQuery) { input.focus({ preventScroll:true }); input.select(); }
       if (!worker) ensureWorker();
       else if (!loaded && !initialized) ensureWorker();
       search();
@@ -216,6 +216,83 @@
     const path = event.composedPath();
     return path.includes(host) || path.includes(panel);
   };
+
+  // SGK's full reader contains both plain text and audio-follow spans. Resolve
+  // the clicked character without replacing either kind of node.
+  let readingWords, segmenter;
+  function readingOffset(cell, event) {
+    let node, offset;
+    if (event.detail === 0) {
+      const word = event.target.closest(".sgk-follow-word, .reader-audio-word, [data-word]");
+      if (!word || !cell.contains(word)) return null;
+      node = word; offset = 0;
+    } else {
+      const caret = document.caretRangeFromPoint?.(event.clientX, event.clientY);
+      const position = !caret && document.caretPositionFromPoint?.(event.clientX, event.clientY);
+      node = caret?.startContainer || position?.offsetNode;
+      offset = caret?.startOffset ?? position?.offset;
+    }
+    if (!node || !cell.contains(node)) return null;
+    const prefix = document.createRange();
+    prefix.selectNodeContents(cell);
+    prefix.setEnd(node, offset);
+    const index = prefix.toString().length;
+    if (event.detail === 0) return index;
+
+    // A caret falls between characters; use the glyph actually under the pointer.
+    const walker = document.createTreeWalker(cell, NodeFilter.SHOW_TEXT);
+    let textNode, start = 0;
+    while ((textNode = walker.nextNode())) {
+      const end = start + textNode.length;
+      for (const i of [index, index - 1]) {
+        if (i < start || i >= end) continue;
+        const range = document.createRange();
+        range.setStart(textNode, i - start);
+        range.setEnd(textNode, i - start + 1);
+        for (const rect of range.getClientRects()) {
+          if (event.clientX >= rect.left - 0.5 && event.clientX <= rect.right + 0.5 &&
+              event.clientY >= rect.top && event.clientY <= rect.bottom) return i;
+        }
+      }
+      start = end;
+    }
+    return null;
+  }
+  function readingTerm(event) {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey ||
+        !window.getSelection()?.isCollapsed || !(event.target instanceof Element)) return "";
+    const cell = event.target.closest('#reader.reader .para .langcol[data-lang="zh"] .zh');
+    if (!cell || event.target.closest("a, button, input, textarea, select")) return "";
+    const index = readingOffset(cell, event);
+    const text = cell.textContent;
+    if (index == null || !/\p{Script=Han}/u.test(text[index] || "")) return "";
+    if (!readingWords) {
+      try {
+        const lesson = JSON.parse(document.getElementById("lessonData")?.textContent || "{}");
+        readingWords = [...new Set((lesson.vocabulary || []).map(w => w.zh)
+          .filter(w => typeof w === "string" && /^\p{Script=Han}{2,16}$/u.test(w)))]
+          .sort((a, b) => b.length - a.length);
+      } catch (_) { readingWords = []; }
+    }
+    for (const word of readingWords) {
+      const at = text.lastIndexOf(word, index);
+      if (at >= 0 && at + word.length > index) return word;
+    }
+    const audioWord = event.target.closest(".sgk-follow-word, .reader-audio-word");
+    if (audioWord && cell.contains(audioWord) && /^\p{Script=Han}{1,16}$/u.test(audioWord.textContent)) {
+      return audioWord.textContent;
+    }
+    if (typeof Intl.Segmenter === "function") {
+      segmenter ||= new Intl.Segmenter("zh", { granularity:"word" });
+      for (const part of segmenter.segment(text)) {
+        if (part.index <= index && index < part.index + part.segment.length && part.isWordLike) {
+          return part.segment;
+        }
+      }
+    }
+    return text[index];
+  }
+
   let outsidePress = false;
   document.addEventListener("pointerdown", event => {
     outsidePress = opened && !insideLookup(event);
@@ -225,6 +302,15 @@
   }, true);
   document.addEventListener("pointercancel", () => { outsidePress = false; }, true);
   document.addEventListener("click", event => {
+    const word = readingTerm(event);
+    if (word) {
+      selection = "";
+      input.value = word;
+      if (opened) search();
+      else setOpen(true, false, false);
+      outsidePress = false;
+      return;
+    }
     // Do not close on text selections dragged out of the results or steal focus.
     if (event.isTrusted && opened && !insideLookup(event) && (outsidePress || event.detail === 0)) {
       setOpen(false, false);
