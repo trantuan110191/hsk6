@@ -2455,7 +2455,46 @@ html body #sgk-listen-app .sl-language-content:not(:has(> .sl-language-item.sl-e
 </style><style data-hsk6-hidden-audio-stop="v1">
 #sgk-listen-app .sl-stop-hidden-audio{display:none!important;white-space:nowrap!important;}
 #sgk-listen-app.sl-audio-hidden .sl-head-actions>#sl-stop-hidden-audio{display:inline-flex!important;align-items:center!important;justify-content:center!important;}
-</style></head>
+</style><style id="sgk-b10-agreed-visuals">
+/* Chữ Hán theo PingFang SC; bản dịch Anh/Việt theo SF Pro. */
+html body :is(.para .zh,.para .zh *, .word-zh,.word-zh *, .study-zh,.study-zh *, .study-phrase-zh,.study-phrase-zh *, [data-slang="zh"],[data-slang="zh"] *),
+html body #sgk-listen-app .sl-language-content .sl-zh,
+html body #sgk-listen-app .sl-language-content .sl-zh * {
+ font-family:"PingFang SC","Hiragino Sans GB",sans-serif!important;
+ font-synthesis:none!important;
+}
+html body #sgk-listen-app .sl-language-content :is(.sl-en,.sl-vi),
+html body #sgk-listen-app .sl-language-content :is(.sl-en,.sl-vi) *,
+html body #reader :is(.para .en,.para .en *, .para .vi,.para .vi *, .word-en,.word-en *, .word-vi,.word-vi *),
+html body #addonStudy :is(.study-en,.study-en *, .study-vi,.study-vi *),
+html body :is(.study-en,.study-en *, .study-vi,.study-vi *,[data-slang="en"],[data-slang="en"] *,[data-slang="vi"],[data-slang="vi"] *) {
+ font-family:"SF Pro Text","SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif!important;
+ font-synthesis:none!important;
+}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word,
+html body .pane-reading .para .zh .inline-word {cursor:text!important;background:transparent!important;box-shadow:none!important}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word {border:0!important;text-decoration:none!important}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word.sgk-follow-current {
+ background:transparent!important;color:inherit!important;box-shadow:none!important;
+ text-decoration:underline solid currentColor 1px!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important;
+}
+html body .pane-reading .para .zh .inline-word,
+html body .pane-reading .para .zh .inline-word.marked {
+ background:transparent!important;color:inherit!important;border:0!important;box-shadow:none!important;
+ text-decoration:none!important;text-decoration-color:transparent!important;
+}
+html body .pane-reading .para .zh .inline-word.marked {
+ text-decoration:underline solid currentColor 1px!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important;
+}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word:hover,
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word:focus {
+ background:transparent!important;color:inherit!important;box-shadow:none!important;text-decoration:none!important;
+}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word.sgk-follow-current:is(:hover,:focus) {
+ text-decoration:underline solid currentColor 1px!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important;
+}
+</style>
+</head>
 <body>
 <header class="topbar"><a class="sgk-site-home" href="../../index.html" aria-label="Về trang chủ website" title="Về trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="17" height="17" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/></svg><span>Home</span></a>
 <div class="brand" title="全球化视野中的中国饮食">HSK6 上 · SGK / BÀI 10 <span class="sgk-lesson-name">全球化视野中的中国饮食</span></div>
@@ -2476,7 +2515,7 @@ html body #sgk-listen-app .sl-language-content:not(:has(> .sl-language-item.sl-e
 <div class="intro"><div class="intro-title" id="introTitle">10 · 全球化视野中的中国饮食 <small></small></div><div class="intro-hint" id="introHint">Chữ rõ nét · Bố cục bài khóa rộng · Đọc dễ chịu</div></div>
 <div aria-label="Bài khóa toàn chiều rộng" class="split" id="split">
 <section aria-label="Bài khóa gốc" class="pane pane-reading">
-<div class="pane-head"><div class="pane-title">课文 · Bài khóa</div><span class="pane-subtitle" id="readerSubtitle">7 khổ · SGK Thượng Bài 10</span><button id="vocabOpenBtn" class="btn vocab-open-btn" type="button" aria-controls="glossary" aria-expanded="false">生词 · Từ mới (51)</button></div>
+<div class="pane-head"><div class="pane-title">课文 · Bài khóa</div><span class="pane-subtitle" id="readerSubtitle">6 đoạn · SGK Thượng Bài 10</span><button id="vocabOpenBtn" class="btn vocab-open-btn" type="button" aria-controls="glossary" aria-expanded="false">生词 · Từ mới (51)</button></div>
 <div class="pane-body reader" id="reader" tabindex="0"></div>
 </section>
 <div aria-label="Điều chỉnh kích thước hai khung" aria-orientation="vertical" aria-valuemax="89" aria-valuemin="44" aria-valuenow="74" class="splitter" id="splitter" role="separator" tabindex="0"></div>
@@ -3137,8 +3176,8 @@ pop.addEventListener('pointercancel',completePopupDrag);
    <div class="sl-language-menu" id="sl-language-menu" hidden role="group" aria-label="Ngôn ngữ transcript">
     <div class="sl-language-menu-title">Hiển thị trong Transcript</div>
     <label><input type="checkbox" id="sl-zh" checked/> <span>Tiếng Hán</span></label>
-    <label><input type="checkbox" id="sl-en"/ checked> <span>English</span></label>
-    <label><input type="checkbox" id="sl-vi"/ checked> <span>Tiếng Việt</span></label>
+    <label><input type="checkbox" id="sl-en" checked> <span>English</span></label>
+    <label><input type="checkbox" id="sl-vi" checked> <span>Tiếng Việt</span></label>
     <div class="sl-language-menu-help">Chọn một, hai hoặc ba ngôn ngữ.</div>
    </div>
   </div>
@@ -3156,7 +3195,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
      <label>Tốc độ<select id="sl-speed"><option value="0.75">0.75×</option><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
      <label style="flex-direction:row;align-items:center"><input id="sl-loop" type="checkbox"/> Lặp khổ hiện tại</label>
      <div class="sl-status" id="sl-audio-status">Timeline HSK6 Bài 10 chưa có. Chọn MP3 nếu đang dùng HTML riêng lẻ.</div>
-     <div style="grid-column:1/-1"><button type="button" class="sl-button" id="sl-edit-timeline">Xem / sửa timeline 7 khổ</button></div>
+     <div style="grid-column:1/-1"><button type="button" class="sl-button" id="sl-edit-timeline">Xem / sửa timeline 6 đoạn</button></div>
     </div>
     <div class="sl-dictation">
      <div class="sl-strongline"><span>Bạn nghe được gì?</span><span class="sl-subtle">Lưu riêng cho từng khổ</span></div>
@@ -3176,12 +3215,12 @@ pop.addEventListener('pointercancel',completePopupDrag);
   </section>
  </div>
  <footer class="sl-bottom"><button aria-controls="sl-section-menu" aria-expanded="false" aria-haspopup="true" aria-label="Mở mục lục toàn bộ Bài 10" class="sl-section-menu-btn" id="sl-section-menu-btn" title="Mục lục Bài 10" type="button"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24" width="19"><rect height="7" rx="1.1" width="7" x="3.5" y="3.5"></rect><rect height="7" rx="1.1" width="7" x="13.5" y="3.5"></rect><rect height="7" rx="1.1" width="7" x="3.5" y="13.5"></rect><rect height="7" rx="1.1" width="7" x="13.5" y="13.5"></rect></svg></button><div aria-label="Chọn phần học Bài 10" class="sl-section-menu" hidden="" id="sl-section-menu" role="menu"></div><span class="sl-bottom-label">课文 · Bài khóa</span><div class="sl-bottom-center"><span class="sl-bottom-label">Khổ</span><div class="sl-paging" id="sl-paging"></div></div><span class="sl-segment-count" id="sl-segment-count">1/5</span><div class="sl-paging"><button type="button" class="sl-prevnext" id="sl-prev" aria-label="Khổ trước">‹</button><button type="button" class="sl-prevnext" id="sl-next" aria-label="Khổ tiếp">›</button></div></footer>
- <audio id="sl-audio" preload="metadata"></audio>
- <div class="sl-modal-overlay" id="sl-timeline-overlay" hidden><div class="sl-modal" role="dialog" aria-modal="true" aria-label="Sửa timeline"><div class="sl-modal-header"><h3>Timeline · Bài 10 · 7 khổ</h3><button type="button" class="sl-button" id="sl-timeline-close">×</button></div><p>Mỗi dòng: [HH:MM:SS.mmm - HH:MM:SS.mmm] chữ Hán. Có thể sửa mốc thời gian, nội dung bài khóa vẫn lấy từ SGK.</p><textarea id="sl-timeline-text" spellcheck="false"></textarea><button class="sl-button" id="sl-timeline-save" type="button">Áp dụng mốc thời gian</button><button class="sl-button" id="sl-timeline-reset" type="button">Khôi phục mốc gốc</button><p role="status" id="sl-timeline-status"></p></div></div>
+ <audio id="sl-audio" preload="auto" src="10-1.mp3"></audio>
+ <div class="sl-modal-overlay" id="sl-timeline-overlay" hidden><div class="sl-modal" role="dialog" aria-modal="true" aria-label="Sửa timeline"><div class="sl-modal-header"><h3>Timeline · Bài 10 · 6 đoạn</h3><button type="button" class="sl-button" id="sl-timeline-close">×</button></div><p>Mỗi dòng: [HH:MM:SS.mmm - HH:MM:SS.mmm] chữ Hán. Có thể sửa mốc thời gian, nội dung bài khóa vẫn lấy từ SGK.</p><textarea id="sl-timeline-text" spellcheck="false"></textarea><button class="sl-button" id="sl-timeline-save" type="button">Áp dụng mốc thời gian</button><button class="sl-button" id="sl-timeline-reset" type="button">Khôi phục mốc gốc</button><p role="status" id="sl-timeline-status"></p></div></div>
 </div>
 
-<script type="application/json" id="sl-listen-map">{"lesson":10,"tracks":[{"id":"10-1"}],"segments":[{"start":0,"end":0,"track":"10-1","n":1},{"start":0,"end":0,"track":"10-1","n":2},{"start":0,"end":0,"track":"10-1","n":3},{"start":0,"end":0,"track":"10-1","n":4},{"start":0,"end":0,"track":"10-1","n":5},{"start":0,"end":0,"track":"10-1","n":6}]}</script>
-<script type="application/json" id="sgk11-word-cues">[[],[],[],[],[],[]]</script>
+<script type="application/json" id="sl-listen-map">{"lesson":10,"tracks":[{"id":"10-1","path":"10-1.mp3"}],"segments":[{"start":15.25,"end":42.14,"track":"10-1","n":1},{"start":42.89,"end":55.94,"track":"10-1","n":2},{"start":56.39,"end":93.82,"track":"10-1","n":3},{"start":94.95,"end":152.38,"track":"10-1","n":4},{"start":152.83,"end":193.82,"track":"10-1","n":5},{"start":194.12,"end":206.92,"track":"10-1","n":6}]}</script>
+<script type="application/json" id="sgk11-word-cues">[[{"text":"任何","at":0,"start":15.55,"end":15.87,"playAt":15.52},{"text":"一个","at":2,"start":15.88,"end":16.13,"playAt":15.85},{"text":"民族","at":4,"start":16.19,"end":16.45,"playAt":16.16},{"text":"的","at":6,"start":16.53,"end":16.59,"playAt":16.5},{"text":"饮食","at":7,"start":16.65,"end":16.99,"playAt":16.62},{"text":"都","at":9,"start":17.45,"end":17.57,"playAt":17.42},{"text":"不仅仅","at":10,"start":17.61,"end":18.17,"playAt":17.58},{"text":"为","at":13,"start":18.37,"end":18.51,"playAt":18.34},{"text":"饮食","at":14,"start":18.57,"end":18.95,"playAt":18.54},{"text":"它","at":17,"start":19.79,"end":19.87,"playAt":19.76},{"text":"蕴藏","at":18,"start":19.97,"end":20.43,"playAt":19.94},{"text":"着","at":20,"start":20.47,"end":20.57,"playAt":20.44},{"text":"这个","at":21,"start":20.69,"end":20.89,"playAt":20.66},{"text":"民族","at":23,"start":20.95,"end":21.23,"playAt":20.92},{"text":"的","at":25,"start":21.33,"end":21.39,"playAt":21.3},{"text":"精神","at":26,"start":21.49,"end":21.95,"playAt":21.46},{"text":"与","at":28,"start":22.01,"end":22.07,"playAt":21.98},{"text":"特征","at":29,"start":22.17,"end":22.59,"playAt":22.14},{"text":"传达","at":32,"start":23.17,"end":23.51,"playAt":23.14},{"text":"着","at":34,"start":23.63,"end":23.73,"playAt":23.6},{"text":"这个","at":35,"start":23.91,"end":24.11,"playAt":23.88},{"text":"民族","at":37,"start":24.17,"end":24.45,"playAt":24.14},{"text":"的","at":39,"start":24.55,"end":24.63,"playAt":24.52},{"text":"文化","at":40,"start":24.69,"end":24.97,"playAt":24.66},{"text":"传统","at":42,"start":25.07,"end":25.55,"playAt":25.04},{"text":"中国","at":45,"start":26.59,"end":26.91,"playAt":26.56},{"text":"的","at":47,"start":26.95,"end":27.03,"playAt":26.92},{"text":"饮食","at":48,"start":27.09,"end":27.37,"playAt":27.06},{"text":"文化","at":50,"start":27.47,"end":27.77,"playAt":27.44},{"text":"历经","at":52,"start":28.25,"end":28.61,"playAt":28.22},{"text":"数千年","at":54,"start":28.69,"end":29.31,"playAt":28.66},{"text":"始终","at":58,"start":29.65,"end":29.99,"playAt":29.62},{"text":"具有","at":60,"start":30.03,"end":30.31,"playAt":30.0},{"text":"魅力","at":62,"start":30.39,"end":30.71,"playAt":30.36},{"text":"是因为","at":65,"start":31.25,"end":31.73,"playAt":31.22},{"text":"它","at":68,"start":31.99,"end":32.09,"playAt":31.96},{"text":"不仅","at":69,"start":32.21,"end":32.57,"playAt":32.18},{"text":"民族","at":71,"start":32.79,"end":33.11,"playAt":32.76},{"text":"特性","at":73,"start":33.23,"end":33.67,"playAt":33.2},{"text":"鲜明","at":75,"start":33.71,"end":34.11,"playAt":33.68},{"text":"而且","at":78,"start":34.73,"end":34.95,"playAt":34.7},{"text":"善于","at":80,"start":35.07,"end":35.35,"playAt":35.04},{"text":"吸收","at":82,"start":35.45,"end":35.79,"playAt":35.42},{"text":"不同","at":84,"start":35.89,"end":36.29,"playAt":35.86},{"text":"国家","at":86,"start":36.39,"end":36.73,"playAt":36.36},{"text":"不同","at":89,"start":37.15,"end":37.47,"playAt":37.12},{"text":"区域","at":91,"start":37.55,"end":37.91,"playAt":37.52},{"text":"不同","at":94,"start":38.37,"end":38.67,"playAt":38.34},{"text":"民族","at":96,"start":38.73,"end":39.05,"playAt":38.7},{"text":"的","at":98,"start":39.15,"end":39.23,"playAt":39.12},{"text":"优异","at":99,"start":39.31,"end":39.61,"playAt":39.28},{"text":"之","at":101,"start":39.71,"end":39.81,"playAt":39.68},{"text":"处","at":102,"start":39.87,"end":40.01,"playAt":39.84},{"text":"以至","at":104,"start":40.39,"end":40.67,"playAt":40.36},{"text":"辉煌","at":106,"start":40.89,"end":41.35,"playAt":40.86},{"text":"至今","at":108,"start":41.41,"end":41.84,"playAt":41.38}],[{"text":"中国","at":0,"start":43.19,"end":43.49,"playAt":43.16},{"text":"文化","at":2,"start":43.59,"end":43.87,"playAt":43.56},{"text":"的","at":4,"start":43.95,"end":44.01,"playAt":43.92},{"text":"核心","at":5,"start":44.09,"end":44.53,"playAt":44.06},{"text":"是","at":7,"start":44.95,"end":45.05,"playAt":44.92},{"text":"一个","at":8,"start":45.06,"end":45.37,"playAt":45.03},{"text":"和","at":11,"start":45.71,"end":45.85,"playAt":45.68},{"text":"字","at":13,"start":46.09,"end":46.21,"playAt":46.06},{"text":"和","at":16,"start":47.15,"end":47.27,"playAt":47.12},{"text":"包含","at":18,"start":47.77,"end":48.21,"playAt":47.74},{"text":"中和","at":21,"start":48.57,"end":49.07,"playAt":48.54},{"text":"和谐","at":25,"start":49.61,"end":50.03,"playAt":49.58},{"text":"之","at":28,"start":50.13,"end":50.21,"playAt":50.1},{"text":"意","at":29,"start":50.29,"end":50.39,"playAt":50.26},{"text":"中和","at":32,"start":51.39,"end":51.75,"playAt":51.36},{"text":"的","at":35,"start":51.83,"end":51.91,"playAt":51.8},{"text":"意思","at":36,"start":51.99,"end":52.23,"playAt":51.96},{"text":"就是","at":38,"start":52.27,"end":52.57,"playAt":52.24},{"text":"折中","at":40,"start":52.87,"end":53.41,"playAt":52.84},{"text":"调和","at":43,"start":53.71,"end":54.21,"playAt":53.68},{"text":"性质","at":45,"start":54.39,"end":54.67,"playAt":54.36},{"text":"不同","at":47,"start":54.71,"end":55.05,"playAt":54.68},{"text":"的","at":49,"start":55.11,"end":55.17,"playAt":55.08},{"text":"事物","at":50,"start":55.25,"end":55.64,"playAt":55.22}],[{"text":"原本","at":0,"start":56.69,"end":57.05,"playAt":56.66},{"text":"中华","at":2,"start":57.15,"end":57.43,"playAt":57.12},{"text":"饮食","at":4,"start":57.53,"end":57.83,"playAt":57.5},{"text":"中","at":6,"start":57.89,"end":58.03,"playAt":57.86},{"text":"的","at":7,"start":58.07,"end":58.13,"playAt":58.04},{"text":"大量","at":8,"start":58.19,"end":58.55,"playAt":58.16},{"text":"食物","at":10,"start":58.63,"end":58.91,"playAt":58.6},{"text":"来自","at":12,"start":59.31,"end":59.61,"playAt":59.28},{"text":"辽阔","at":14,"start":59.73,"end":60.11,"playAt":59.7},{"text":"的","at":16,"start":60.17,"end":60.23,"playAt":60.14},{"text":"土地","at":17,"start":60.29,"end":60.59,"playAt":60.26},{"text":"高山","at":20,"start":61.35,"end":61.71,"playAt":61.32},{"text":"上","at":22,"start":61.75,"end":61.91,"playAt":61.72},{"text":"的","at":23,"start":61.93,"end":61.99,"playAt":61.9},{"text":"飞禽走兽","at":24,"start":62.05,"end":62.99,"playAt":62.02},{"text":"湖泊","at":29,"start":63.6,"end":63.89,"playAt":63.57},{"text":"小溪","at":32,"start":64.09,"end":64.39,"playAt":64.06},{"text":"中","at":34,"start":64.45,"end":64.59,"playAt":64.42},{"text":"的","at":35,"start":64.61,"end":64.67,"playAt":64.58},{"text":"一条","at":36,"start":64.68,"end":65.05,"playAt":64.65},{"text":"鱼","at":38,"start":65.11,"end":65.23,"playAt":65.08},{"text":"丘陵","at":40,"start":66.01,"end":66.37,"playAt":65.98},{"text":"上","at":42,"start":66.41,"end":66.59,"playAt":66.38},{"text":"种植","at":43,"start":66.65,"end":66.91,"playAt":66.62},{"text":"的","at":45,"start":66.97,"end":67.03,"playAt":66.94},{"text":"一棵","at":46,"start":67.04,"end":67.33,"playAt":67.01},{"text":"菜","at":48,"start":67.43,"end":67.71,"playAt":67.4},{"text":"经过","at":50,"start":68.49,"end":68.79,"playAt":68.46},{"text":"精心","at":52,"start":68.97,"end":69.33,"playAt":68.94},{"text":"构思","at":54,"start":69.39,"end":69.77,"playAt":69.36},{"text":"巧妙","at":57,"start":70.27,"end":70.67,"playAt":70.24},{"text":"烹饪","at":59,"start":70.73,"end":71.17,"playAt":70.7},{"text":"即便","at":62,"start":71.67,"end":71.97,"playAt":71.64},{"text":"仅","at":64,"start":72.03,"end":72.17,"playAt":72.0},{"text":"为","at":65,"start":72.23,"end":72.345,"playAt":72.2},{"text":"一餐","at":66,"start":72.345,"end":72.77,"playAt":72.315},{"text":"素食","at":68,"start":72.87,"end":73.25,"playAt":72.84},{"text":"也","at":71,"start":73.81,"end":73.89,"playAt":73.78},{"text":"可以","at":72,"start":73.99,"end":74.21,"playAt":73.96},{"text":"让","at":74,"start":74.27,"end":74.43,"playAt":74.24},{"text":"你","at":75,"start":74.47,"end":74.55,"playAt":74.44},{"text":"尽享","at":76,"start":74.65,"end":75.05,"playAt":74.62},{"text":"人间","at":78,"start":75.13,"end":75.51,"playAt":75.1},{"text":"美味","at":80,"start":75.59,"end":75.99,"playAt":75.56},{"text":"汉唐","at":83,"start":77.17,"end":77.57,"playAt":77.14},{"text":"以后","at":85,"start":77.61,"end":77.99,"playAt":77.58},{"text":"中亚","at":88,"start":78.59,"end":78.89,"playAt":78.56},{"text":"及","at":90,"start":79.09,"end":79.19,"playAt":79.06},{"text":"东南亚","at":91,"start":79.31,"end":79.75,"playAt":79.28},{"text":"的","at":94,"start":79.83,"end":79.89,"playAt":79.8},{"text":"食物","at":95,"start":79.99,"end":80.27,"playAt":79.96},{"text":"进入","at":97,"start":80.43,"end":80.71,"playAt":80.4},{"text":"了","at":99,"start":80.77,"end":80.85,"playAt":80.74},{"text":"中华","at":100,"start":80.93,"end":81.23,"playAt":80.9},{"text":"饮食","at":102,"start":81.33,"end":81.63,"playAt":81.3},{"text":"体系","at":104,"start":81.69,"end":82.07,"playAt":81.66},{"text":"极大","at":107,"start":82.75,"end":82.99,"playAt":82.72},{"text":"地","at":109,"start":83.07,"end":83.15,"playAt":83.04},{"text":"丰富","at":110,"start":83.21,"end":83.51,"playAt":83.18},{"text":"了","at":112,"start":83.61,"end":83.69,"playAt":83.58},{"text":"中国","at":113,"start":83.79,"end":84.05,"playAt":83.76},{"text":"食物","at":115,"start":84.19,"end":84.45,"playAt":84.16},{"text":"的","at":117,"start":84.51,"end":84.59,"playAt":84.48},{"text":"品种","at":118,"start":84.65,"end":85.13,"playAt":84.62},{"text":"近代","at":121,"start":85.99,"end":86.39,"playAt":85.96},{"text":"西方","at":124,"start":86.87,"end":87.23,"playAt":86.84},{"text":"饮食","at":126,"start":87.29,"end":87.59,"playAt":87.26},{"text":"思想","at":128,"start":87.71,"end":88.09,"playAt":87.68},{"text":"与","at":130,"start":88.15,"end":88.21,"playAt":88.12},{"text":"方式","at":131,"start":88.29,"end":88.63,"playAt":88.26},{"text":"得到","at":133,"start":88.75,"end":89.01,"playAt":88.72},{"text":"认可","at":135,"start":89.05,"end":89.35,"playAt":89.02},{"text":"具有","at":138,"start":90.17,"end":90.47,"playAt":90.14},{"text":"现代","at":140,"start":90.53,"end":90.89,"playAt":90.5},{"text":"特征","at":142,"start":90.93,"end":91.25,"playAt":90.9},{"text":"的","at":144,"start":91.27,"end":91.33,"playAt":91.24},{"text":"中华","at":145,"start":91.39,"end":91.65,"playAt":91.36},{"text":"饮食","at":147,"start":91.75,"end":92.05,"playAt":91.72},{"text":"形态","at":149,"start":92.13,"end":92.51,"playAt":92.1},{"text":"逐渐","at":151,"start":92.65,"end":92.95,"playAt":92.62},{"text":"形成","at":153,"start":93.01,"end":93.52,"playAt":92.98}],[{"text":"在","at":0,"start":95.25,"end":95.39,"playAt":95.22},{"text":"食材","at":1,"start":95.47,"end":95.85,"playAt":95.44},{"text":"栽培","at":3,"start":95.93,"end":96.25,"playAt":95.9},{"text":"方面","at":5,"start":96.31,"end":96.69,"playAt":96.28},{"text":"中华","at":8,"start":97.33,"end":97.63,"playAt":97.3},{"text":"饮食","at":10,"start":97.73,"end":98.05,"playAt":97.7},{"text":"坚持","at":12,"start":98.19,"end":98.55,"playAt":98.16},{"text":"以","at":14,"start":98.64,"end":98.72,"playAt":98.61},{"text":"本国","at":15,"start":98.85,"end":99.21,"playAt":98.82},{"text":"物产","at":17,"start":99.33,"end":99.67,"playAt":99.3},{"text":"为","at":19,"start":99.77,"end":99.89,"playAt":99.74},{"text":"基本","at":20,"start":99.93,"end":100.19,"playAt":99.9},{"text":"原料","at":22,"start":100.25,"end":100.63,"playAt":100.22},{"text":"同时","at":25,"start":101.31,"end":101.63,"playAt":101.28},{"text":"合理","at":27,"start":101.85,"end":102.17,"playAt":101.82},{"text":"引进","at":29,"start":102.25,"end":102.67,"playAt":102.22},{"text":"培育","at":32,"start":102.85,"end":103.17,"playAt":102.82},{"text":"外来","at":34,"start":103.29,"end":103.57,"playAt":103.26},{"text":"品种","at":36,"start":103.59,"end":104.01,"playAt":103.56},{"text":"比如","at":39,"start":104.61,"end":104.89,"playAt":104.58},{"text":"咖啡","at":41,"start":105.31,"end":105.75,"playAt":105.28},{"text":"柠檬","at":44,"start":106.15,"end":106.59,"playAt":106.12},{"text":"芒果","at":47,"start":107.03,"end":107.43,"playAt":107.0},{"text":"等","at":49,"start":107.53,"end":107.71,"playAt":107.5},{"text":"凡是","at":51,"start":108.55,"end":108.83,"playAt":108.52},{"text":"历史","at":53,"start":108.89,"end":109.19,"playAt":108.86},{"text":"不够","at":55,"start":109.31,"end":109.57,"playAt":109.28},{"text":"悠久","at":57,"start":109.63,"end":109.93,"playAt":109.6},{"text":"的","at":59,"start":109.97,"end":110.05,"playAt":109.94},{"text":"外来","at":60,"start":110.13,"end":110.45,"playAt":110.1},{"text":"食品","at":62,"start":110.49,"end":110.85,"playAt":110.46},{"text":"人们","at":65,"start":111.39,"end":111.625,"playAt":111.36},{"text":"一般","at":67,"start":111.625,"end":111.97,"playAt":111.595},{"text":"从","at":69,"start":112.03,"end":112.21,"playAt":112.0},{"text":"食物","at":70,"start":112.31,"end":112.59,"playAt":112.28},{"text":"名称","at":72,"start":112.67,"end":113.07,"playAt":112.64},{"text":"上","at":74,"start":113.13,"end":113.31,"playAt":113.1},{"text":"就","at":75,"start":113.61,"end":113.73,"playAt":113.58},{"text":"能","at":76,"start":113.77,"end":113.91,"playAt":113.74},{"text":"立即","at":77,"start":113.97,"end":114.27,"playAt":113.94},{"text":"清晰","at":79,"start":114.41,"end":114.73,"playAt":114.38},{"text":"地","at":81,"start":114.81,"end":114.89,"playAt":114.78},{"text":"分辨","at":82,"start":114.93,"end":115.27,"playAt":114.9},{"text":"出","at":84,"start":115.33,"end":115.45,"playAt":115.3},{"text":"它","at":85,"start":115.61,"end":115.69,"playAt":115.58},{"text":"的","at":86,"start":115.77,"end":115.83,"playAt":115.74},{"text":"洋","at":87,"start":115.91,"end":116.11,"playAt":115.88},{"text":"身份","at":88,"start":116.17,"end":116.55,"playAt":116.14},{"text":"至于","at":91,"start":117.53,"end":117.75,"playAt":117.5},{"text":"中餐","at":93,"start":117.89,"end":118.25,"playAt":117.86},{"text":"中","at":95,"start":118.31,"end":118.49,"playAt":118.28},{"text":"使用","at":96,"start":118.61,"end":118.89,"playAt":118.58},{"text":"频率","at":98,"start":118.93,"end":119.24,"playAt":118.9},{"text":"最高","at":100,"start":119.29,"end":119.67,"playAt":119.26},{"text":"的","at":102,"start":119.71,"end":119.81,"playAt":119.68},{"text":"葱","at":103,"start":120.21,"end":120.51,"playAt":120.18},{"text":"姜","at":105,"start":120.93,"end":121.17,"playAt":120.9},{"text":"蒜","at":107,"start":121.37,"end":121.59,"playAt":121.34},{"text":"等","at":108,"start":121.65,"end":121.79,"playAt":121.62},{"text":"调料","at":109,"start":121.83,"end":122.29,"playAt":121.8},{"text":"因","at":112,"start":123.07,"end":123.21,"playAt":123.04},{"text":"其","at":113,"start":123.25,"end":123.35,"playAt":123.22},{"text":"进入","at":114,"start":123.43,"end":123.73,"playAt":123.4},{"text":"中华","at":116,"start":123.91,"end":124.23,"playAt":123.88},{"text":"饮食","at":118,"start":124.39,"end":124.75,"playAt":124.36},{"text":"年代","at":120,"start":124.81,"end":125.19,"playAt":124.78},{"text":"久远","at":122,"start":125.25,"end":125.71,"playAt":125.22},{"text":"许多","at":125,"start":126.31,"end":126.57,"playAt":126.28},{"text":"中国","at":127,"start":126.65,"end":126.91,"playAt":126.62},{"text":"人","at":129,"start":126.99,"end":127.13,"playAt":126.96},{"text":"甚至","at":130,"start":127.21,"end":127.45,"playAt":127.18},{"text":"把","at":132,"start":127.49,"end":127.55,"playAt":127.46},{"text":"它","at":133,"start":127.65,"end":127.73,"playAt":127.62},{"text":"当成","at":134,"start":127.83,"end":128.23,"playAt":127.8},{"text":"了","at":136,"start":128.27,"end":128.33,"playAt":128.24},{"text":"正宗","at":137,"start":128.43,"end":128.83,"playAt":128.4},{"text":"的","at":139,"start":128.87,"end":128.93,"playAt":128.84},{"text":"中国","at":140,"start":129.01,"end":129.29,"playAt":128.98},{"text":"食材","at":142,"start":129.41,"end":129.81,"playAt":129.38},{"text":"在","at":145,"start":130.89,"end":131.05,"playAt":130.86},{"text":"加工","at":146,"start":131.11,"end":131.45,"playAt":131.08},{"text":"过程","at":148,"start":131.49,"end":131.79,"playAt":131.46},{"text":"中","at":150,"start":131.85,"end":132.03,"playAt":131.82},{"text":"中国","at":152,"start":132.73,"end":133.01,"playAt":132.7},{"text":"人","at":154,"start":133.09,"end":133.21,"playAt":133.06},{"text":"照样","at":155,"start":133.29,"end":133.73,"playAt":133.26},{"text":"可以","at":157,"start":133.93,"end":134.15,"playAt":133.9},{"text":"用","at":159,"start":134.25,"end":134.41,"playAt":134.22},{"text":"中国","at":160,"start":134.49,"end":134.79,"playAt":134.46},{"text":"方式","at":162,"start":134.87,"end":135.23,"playAt":134.84},{"text":"烹饪","at":164,"start":135.71,"end":136.05,"playAt":135.68},{"text":"外来","at":166,"start":136.19,"end":136.53,"playAt":136.16},{"text":"食材","at":168,"start":136.59,"end":136.97,"playAt":136.56},{"text":"使","at":171,"start":137.57,"end":137.65,"playAt":137.54},{"text":"它","at":172,"start":137.71,"end":137.79,"playAt":137.68},{"text":"美味","at":173,"start":137.93,"end":138.29,"playAt":137.9},{"text":"诱人","at":175,"start":138.33,"end":138.71,"playAt":138.3},{"text":"而","at":178,"start":139.53,"end":139.59,"playAt":139.5},{"text":"这","at":179,"start":139.63,"end":139.71,"playAt":139.6},{"text":"一切","at":180,"start":139.74,"end":140.15,"playAt":139.71},{"text":"得力于","at":182,"start":140.61,"end":140.99,"playAt":140.58},{"text":"中国","at":185,"start":141.11,"end":141.37,"playAt":141.08},{"text":"人","at":187,"start":141.45,"end":141.57,"playAt":141.42},{"text":"能够","at":188,"start":141.63,"end":141.97,"playAt":141.6},{"text":"充分","at":190,"start":142.05,"end":142.43,"playAt":142.02},{"text":"认识","at":192,"start":142.49,"end":142.89,"playAt":142.46},{"text":"异域","at":194,"start":143.05,"end":143.29,"playAt":143.02},{"text":"食物","at":196,"start":143.43,"end":143.69,"playAt":143.4},{"text":"的","at":198,"start":143.77,"end":143.83,"playAt":143.74},{"text":"内在","at":199,"start":143.91,"end":144.21,"playAt":143.88},{"text":"价值","at":201,"start":144.27,"end":144.65,"playAt":144.24},{"text":"以","at":204,"start":145.43,"end":145.49,"playAt":145.4},{"text":"开放性","at":205,"start":145.59,"end":146.19,"playAt":145.56},{"text":"的","at":208,"start":146.21,"end":146.27,"playAt":146.18},{"text":"思维","at":209,"start":146.39,"end":146.75,"playAt":146.36},{"text":"和","at":211,"start":146.81,"end":146.89,"playAt":146.78},{"text":"灵感","at":212,"start":146.95,"end":147.33,"playAt":146.92},{"text":"创新式","at":215,"start":147.75,"end":148.35,"playAt":147.72},{"text":"地","at":218,"start":148.43,"end":148.51,"playAt":148.4},{"text":"把","at":219,"start":148.87,"end":148.95,"playAt":148.84},{"text":"外来","at":220,"start":149.07,"end":149.39,"playAt":149.04},{"text":"食物","at":222,"start":149.45,"end":149.73,"playAt":149.42},{"text":"改变","at":224,"start":150.13,"end":150.53,"playAt":150.1},{"text":"为","at":226,"start":150.59,"end":150.75,"playAt":150.56},{"text":"中国","at":227,"start":150.87,"end":151.19,"playAt":150.84},{"text":"饮食","at":229,"start":151.29,"end":151.57,"playAt":151.26},{"text":"成分","at":231,"start":151.63,"end":152.08,"playAt":151.6}],[{"text":"在","at":0,"start":153.13,"end":153.31,"playAt":153.1},{"text":"就餐","at":1,"start":153.37,"end":153.69,"playAt":153.34},{"text":"方式","at":3,"start":153.75,"end":154.05,"playAt":153.72},{"text":"上","at":5,"start":154.15,"end":154.33,"playAt":154.12},{"text":"中华","at":7,"start":154.83,"end":155.13,"playAt":154.8},{"text":"饮食","at":9,"start":155.23,"end":155.49,"playAt":155.2},{"text":"文化","at":11,"start":155.55,"end":155.85,"playAt":155.52},{"text":"同样","at":13,"start":156.27,"end":156.71,"playAt":156.24},{"text":"显示","at":15,"start":156.77,"end":157.11,"playAt":156.74},{"text":"着","at":17,"start":157.19,"end":157.27,"playAt":157.16},{"text":"不","at":18,"start":157.55,"end":157.63,"playAt":157.52},{"text":"排斥","at":19,"start":157.71,"end":158.17,"playAt":157.68},{"text":"异域","at":21,"start":158.35,"end":158.59,"playAt":158.32},{"text":"文化","at":23,"start":158.67,"end":158.97,"playAt":158.64},{"text":"的","at":25,"start":159.03,"end":159.11,"playAt":159.0},{"text":"态度","at":26,"start":159.15,"end":159.47,"playAt":159.12},{"text":"比如","at":29,"start":160.21,"end":160.45,"playAt":160.18},{"text":"中餐","at":31,"start":160.61,"end":161.03,"playAt":160.58},{"text":"合餐制","at":34,"start":161.25,"end":161.85,"playAt":161.22},{"text":"的","at":38,"start":161.91,"end":161.97,"playAt":161.88},{"text":"形成","at":39,"start":162.03,"end":162.45,"playAt":162.0},{"text":"先秦","at":42,"start":163.43,"end":163.91,"playAt":163.4},{"text":"至","at":44,"start":163.99,"end":164.07,"playAt":163.96},{"text":"唐代","at":45,"start":164.13,"end":164.65,"playAt":164.1},{"text":"中国","at":48,"start":165.17,"end":165.47,"playAt":165.14},{"text":"采用","at":50,"start":165.63,"end":166.01,"playAt":165.6},{"text":"分餐式","at":52,"start":166.11,"end":166.63,"playAt":166.08},{"text":"方式","at":55,"start":166.73,"end":167.03,"playAt":166.7},{"text":"就餐","at":57,"start":167.09,"end":167.51,"playAt":167.06},{"text":"南北朝","at":60,"start":168.33,"end":168.89,"playAt":168.3},{"text":"时期","at":63,"start":168.97,"end":169.27,"playAt":168.94},{"text":"一种","at":66,"start":169.81,"end":170.09,"playAt":169.78},{"text":"可","at":68,"start":170.13,"end":170.25,"playAt":170.1},{"text":"随意","at":69,"start":170.37,"end":170.67,"playAt":170.34},{"text":"折起来","at":71,"start":170.81,"end":171.43,"playAt":170.78},{"text":"称作","at":75,"start":171.95,"end":172.27,"playAt":171.92},{"text":"胡床","at":77,"start":172.55,"end":173.05,"playAt":172.52},{"text":"的","at":79,"start":173.07,"end":173.15,"playAt":173.04},{"text":"坐具","at":80,"start":173.25,"end":173.63,"playAt":173.22},{"text":"和","at":82,"start":174.23,"end":174.33,"playAt":174.2},{"text":"一种","at":83,"start":174.34,"end":174.71,"playAt":174.31},{"text":"较大","at":85,"start":174.83,"end":175.17,"playAt":174.8},{"text":"的","at":87,"start":175.27,"end":175.33,"playAt":175.24},{"text":"餐桌","at":88,"start":175.39,"end":175.77,"playAt":175.36},{"text":"开始","at":90,"start":176.31,"end":176.57,"playAt":176.28},{"text":"在","at":92,"start":176.63,"end":176.77,"playAt":176.6},{"text":"中原","at":93,"start":176.85,"end":177.15,"playAt":176.82},{"text":"地区","at":95,"start":177.19,"end":177.43,"playAt":177.16},{"text":"流行","at":97,"start":177.49,"end":177.93,"playAt":177.46},{"text":"这些","at":100,"start":178.87,"end":179.15,"playAt":178.84},{"text":"器具","at":102,"start":179.25,"end":179.57,"playAt":179.22},{"text":"的","at":104,"start":179.63,"end":179.69,"playAt":179.6},{"text":"推广","at":105,"start":179.77,"end":180.19,"playAt":179.74},{"text":"打破","at":108,"start":180.57,"end":180.89,"playAt":180.54},{"text":"了","at":110,"start":181.01,"end":181.11,"playAt":180.98},{"text":"跪坐","at":111,"start":181.27,"end":181.63,"playAt":181.24},{"text":"而","at":113,"start":181.79,"end":181.87,"playAt":181.76},{"text":"食","at":114,"start":181.95,"end":182.05,"playAt":181.92},{"text":"的","at":115,"start":182.11,"end":182.17,"playAt":182.08},{"text":"局限","at":116,"start":182.23,"end":182.67,"playAt":182.2},{"text":"形成","at":119,"start":183.37,"end":183.75,"playAt":183.34},{"text":"了","at":121,"start":183.83,"end":183.93,"playAt":183.8},{"text":"围坐","at":122,"start":184.33,"end":184.73,"playAt":184.3},{"text":"合餐","at":124,"start":184.89,"end":185.27,"playAt":184.86},{"text":"的","at":126,"start":185.31,"end":185.37,"playAt":185.28},{"text":"形式","at":127,"start":185.41,"end":185.75,"playAt":185.38},{"text":"当然","at":130,"start":186.71,"end":187.05,"playAt":186.68},{"text":"对","at":133,"start":187.29,"end":187.43,"playAt":187.26},{"text":"合餐制","at":135,"start":187.53,"end":188.13,"playAt":187.5},{"text":"的","at":139,"start":188.19,"end":188.25,"playAt":188.16},{"text":"全面","at":140,"start":188.35,"end":188.73,"playAt":188.32},{"text":"接受","at":142,"start":188.79,"end":189.23,"playAt":188.76},{"text":"与","at":144,"start":189.37,"end":189.43,"playAt":189.34},{"text":"文化","at":145,"start":189.51,"end":189.77,"playAt":189.48},{"text":"认同","at":147,"start":189.85,"end":190.25,"playAt":189.82},{"text":"根本","at":150,"start":190.75,"end":191.07,"playAt":190.72},{"text":"上","at":152,"start":191.15,"end":191.33,"playAt":191.12},{"text":"与","at":153,"start":191.65,"end":191.73,"playAt":191.62},{"text":"和","at":155,"start":191.99,"end":192.11,"playAt":191.96},{"text":"文化","at":157,"start":192.25,"end":192.55,"playAt":192.22},{"text":"是","at":159,"start":192.73,"end":192.83,"playAt":192.7},{"text":"相通","at":160,"start":192.89,"end":193.29,"playAt":192.86},{"text":"的","at":162,"start":193.33,"end":193.52,"playAt":193.3}],[{"text":"可以","at":0,"start":194.42,"end":194.61,"playAt":194.39},{"text":"说","at":2,"start":194.69,"end":194.79,"playAt":194.66},{"text":"中华","at":4,"start":195.25,"end":195.55,"playAt":195.22},{"text":"饮食","at":6,"start":195.67,"end":195.95,"playAt":195.64},{"text":"文化","at":8,"start":196.03,"end":196.35,"playAt":196.0},{"text":"自","at":10,"start":196.55,"end":196.67,"playAt":196.52},{"text":"诞生","at":11,"start":196.79,"end":197.17,"playAt":196.76},{"text":"之日","at":13,"start":197.21,"end":197.43,"playAt":197.18},{"text":"起","at":15,"start":197.53,"end":197.69,"playAt":197.5},{"text":"就","at":17,"start":198.23,"end":198.39,"playAt":198.2},{"text":"面向","at":18,"start":198.43,"end":198.81,"playAt":198.4},{"text":"世界","at":20,"start":198.91,"end":199.25,"playAt":198.88},{"text":"边","at":23,"start":199.75,"end":199.93,"playAt":199.72},{"text":"继承","at":24,"start":199.99,"end":200.47,"playAt":199.96},{"text":"边","at":27,"start":200.67,"end":200.81,"playAt":200.64},{"text":"改革","at":28,"start":200.87,"end":201.21,"playAt":200.84},{"text":"不断","at":31,"start":201.83,"end":202.13,"playAt":201.8},{"text":"引进","at":33,"start":202.19,"end":202.55,"playAt":202.16},{"text":"新","at":35,"start":202.67,"end":202.81,"playAt":202.64},{"text":"元素","at":36,"start":202.87,"end":203.23,"playAt":202.84},{"text":"这","at":39,"start":203.85,"end":203.95,"playAt":203.82},{"text":"也","at":40,"start":204.01,"end":204.07,"playAt":203.98},{"text":"是","at":41,"start":204.15,"end":204.23,"playAt":204.12},{"text":"其","at":42,"start":204.31,"end":204.43,"playAt":204.28},{"text":"充满","at":43,"start":204.55,"end":204.89,"playAt":204.52},{"text":"活力","at":45,"start":204.95,"end":205.27,"playAt":204.92},{"text":"的","at":47,"start":205.39,"end":205.47,"playAt":205.36},{"text":"奥秘","at":48,"start":205.81,"end":206.05,"playAt":205.78},{"text":"所在","at":50,"start":206.19,"end":206.62,"playAt":206.16}]]</script>
 <script id="sgk11-word-follow">
 (()=>{'use strict';
  const root=document.getElementById('sgk-listen-app');
@@ -3199,7 +3238,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
  }return html+enc(zh.slice(pos));}
  function cueIndex(seconds,arr){let lo=0,hi=arr.length-1,idx=-1;while(lo<=hi){const m=(lo+hi)>>1;
   if(arr[m].start<=seconds){idx=m;lo=m+1;}else hi=m-1;
- }return idx>=0&&seconds<arr[idx].end+.08?idx:-1;}
+ }return idx>=0&&seconds<arr[idx].end+.20?idx:-1;}
  function sync(force=false){const n=getParagraph(),arr=cues[n]||[];
   if(lastPara!==n){clear();lastPara=n;}
   const i=audio.paused&&!force?-1:cueIndex(audio.currentTime,arr);
@@ -3227,7 +3266,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
    // when the saved word cue no longer fits a manually edited boundary.
    const validation=window.sgkDirectWordPlayback?.validate(para,entry);
    if(validation!==true){status.textContent=validation||'Không thể xác nhận mốc của từ trong khổ này.';return;}
-   const target=Number(entry.start),request=++wordJumpSerial;
+   const target=Math.max(0,Number(entry.playAt??(entry.start-.03))),request=++wordJumpSerial;
    window.sgkDirectWordPlayback?.begin();
    let seekDone=false;
    const jump=()=>{
@@ -3271,8 +3310,8 @@ pop.addEventListener('pointercancel',completePopupDrag);
   const data=JSON.parse($('lessonData').textContent);
   const defaultMap=JSON.parse($('sl-listen-map').textContent);
   const transcript=data.paragraphs;
-  const storageId='sgk-thuong-listen-bai10-v2';
-  const trackDefs=Array.isArray(defaultMap.tracks)&&defaultMap.tracks.length?defaultMap.tracks:[{id:(defaultMap.segments[0]&&defaultMap.segments[0].track)||'11-1'}];
+  const storageId='sgk-thuong-listen-bai10-v3';
+  const trackDefs=Array.isArray(defaultMap.tracks)&&defaultMap.tracks.length?defaultMap.tracks:[{id:(defaultMap.segments[0]&&defaultMap.segments[0].track)||'10-1'}];
   const trackHint=trackDefs.map(t=>t.id+'.mp3').join(', ');
   const lessonLabel='Bài 10';
   let n=0,playingAll=false,playing=false,objectUrl='',sourceReady=false,currentSpeed=1,inputScale=1,transScale=1,transVisible=false;
@@ -3520,7 +3559,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
     title.textContent='Bài 10 · Chọn phần học';listenMenu.appendChild(title);
     const current=document.createElement('button');current.type='button';current.className='sl-menu-current';
     current.setAttribute('role','menuitem');current.setAttribute('aria-current','page');
-    current.innerHTML='<span class="v10-menu-zh">听写</span><span class="v10-menu-main"><strong>Nghe – chép</strong><small>Đang học · 7 khổ</small></span>';
+    current.innerHTML='<span class="v10-menu-zh">听写</span><span class="v10-menu-main"><strong>Nghe – chép</strong><small>Đang học · 6 đoạn</small></span>';
     current.addEventListener('click',()=>setListenMenu(false));listenMenu.appendChild(current);
     if(source){for(const originalButton of source.querySelectorAll('[data-open-section]')){
       const item=originalButton.cloneNode(true);item.removeAttribute('aria-current');
@@ -3553,12 +3592,12 @@ pop.addEventListener('pointercancel',completePopupDrag);
   divider.addEventListener('pointermove',e=>{if(!drag)return;const box=$('sl-divider').parentElement.getBoundingClientRect();let width=Math.max(315,Math.min(box.width-327,e.clientX-box.left));app.style.setProperty('--sl-left',width+'px')});
   divider.addEventListener('pointerup',()=>{drag=false});divider.addEventListener('pointercancel',()=>{drag=false});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('sl-timeline-overlay').hidden)editTimeline(false)});
-  getSaved();newNav();$('sl-edit-timeline').textContent='Nhập / sửa timeline '+segments.length+' khổ';setStatus('Chưa có MP3 hoặc timeline HSK6; có thể tải MP3 và TXT trong ⋯.');select(0);openTrans(false);document.body.classList.add('sgk-listening-mode');
+  getSaved();newNav();$('sl-edit-timeline').textContent='Nhập / sửa timeline '+segments.length+' khổ';setStatus('Chưa có MP3 hoặc timeline HSK6; có thể tải MP3 và TXT trong ⋯.');select(0);openTrans(true);document.body.classList.add('sgk-listening-mode');
   // Restore any previously imported MP3 for the first visible segment without prompting.
   // Packaged MP3; single SGK audio element, no duplicate stream.
   const packaged=trackDefs[0]?.path;
   if(packaged){
-    aud.src=packaged;aud.dataset.trackId=trackDefs[0].id;aud.preload='auto';aud.load();
+    aud.dataset.trackId=trackDefs[0].id;aud.preload='auto';if(aud.getAttribute('src')!==packaged){aud.src=packaged;aud.load();}
     sourceReady=true;setStatus('MP3 sẵn có: '+trackDefs[0].id+' · bấm chữ Hán để nghe');
     aud.addEventListener('loadedmetadata',updateClock,{once:true});
     aud.addEventListener('error',()=>{sourceReady=false;setStatus('Không tìm thấy '+packaged+'. Kiểm tra thư mục audio, hoặc nhập MP3 ở ⋯.');});
@@ -4214,5 +4253,98 @@ html body .workspace #split.vocab-open .pane-glossary .selected-note:not([hidden
 })();</script>
 <script data-hsk6-hidden-audio-stop="v1">
 (function(){const button=document.getElementById('sl-stop-hidden-audio');if(button)button.addEventListener('click',()=>window.sgkPlayback?.pause());})();
-</script><script src="../../../hsk6-search-target.js" defer></script></body>
+</script>
+<style id="sgk-b10-reader-audio-style">
+html body #reader .reader-audio-word {
+  cursor:text!important; background:transparent!important; color:inherit!important;
+  border:0!important; box-shadow:none!important; text-decoration:none!important;
+}
+html body #reader .reader-audio-word.reader-audio-current {
+  text-decoration:underline solid currentColor 1px!important;
+  text-decoration-thickness:1px!important; text-underline-offset:3px!important;
+}
+</style>
+<script id="sgk-b10-reader-audio">
+(()=>{
+  'use strict';
+  const reader=document.getElementById('reader'),audio=document.getElementById('sl-audio');
+  const cues=JSON.parse(document.getElementById('sgk11-word-cues').textContent);
+  if(!reader||!audio)return;
+  let current=null,frame=0,serial=0,lastPaint=0;
+  function decorate(){
+    for(const para of reader.querySelectorAll('.para[data-para]')){
+      const n=Number(para.dataset.para)-1,words=cues[n]||[];
+      let offset=0;
+      for(const line of para.querySelectorAll('.para-grid .zh')){
+        if(line.dataset.audioDecorated){offset+=line.textContent.length;continue;}
+        const text=line.textContent,limit=offset+text.length,frag=document.createDocumentFragment();
+        let pos=offset;
+        words.forEach((word,i)=>{
+          const a=Math.max(offset,word.at),b=Math.min(limit,word.at+word.text.length);
+          if(a>=b)return;
+          if(a>pos)frag.append(document.createTextNode(text.slice(pos-offset,a-offset)));
+          const span=document.createElement('span');
+          span.className='reader-audio-word';span.dataset.paraIndex=String(n);span.dataset.wordIndex=String(i);
+          span.setAttribute('role','button');span.tabIndex=0;
+          span.setAttribute('aria-label','Phát từ '+word.text);
+          span.textContent=text.slice(a-offset,b-offset);frag.append(span);pos=b;
+        });
+        if(pos<limit)frag.append(document.createTextNode(text.slice(pos-offset)));
+        line.replaceChildren(frag);line.dataset.audioDecorated='1';offset=limit;
+      }
+    }
+  }
+  function clear(){
+    if(current){current.classList.remove('reader-audio-current');current=null;}
+  }
+  function paint(){
+    if(audio.paused){clear();return;}
+    const time=audio.currentTime;
+    let found=null;
+    for(const word of reader.querySelectorAll('.reader-audio-word')){
+      const cue=cues[Number(word.dataset.paraIndex)]?.[Number(word.dataset.wordIndex)];
+      if(cue&&time>=cue.start&&time<cue.end+.20)found=word;
+      if(found&&found.dataset.paraIndex!==word.dataset.paraIndex)break;
+    }
+    if(found!==current){clear();current=found;if(current)current.classList.add('reader-audio-current');}
+  }
+  function tick(t){
+    if(audio.paused){frame=0;clear();return;}
+    if(t-lastPaint>48){lastPaint=t;paint();}
+    frame=requestAnimationFrame(tick);
+  }
+  function start(){if(!frame){lastPaint=0;frame=requestAnimationFrame(tick);}paint();}
+  function stop(){serial++;if(frame)cancelAnimationFrame(frame);frame=0;clear();}
+  function play(span){
+    const cue=cues[Number(span.dataset.paraIndex)]?.[Number(span.dataset.wordIndex)];
+    if(!cue||!Number.isFinite(cue.playAt))return;
+    const ticket=++serial,target=Math.max(0,cue.playAt);
+    window.sgkDirectWordPlayback?.begin();
+    const seek=()=>{if(ticket===serial){try{audio.currentTime=target;paint();}catch(_){}}};
+    if(audio.readyState>=1)seek();
+    else audio.addEventListener('loadedmetadata',seek,{once:true});
+    try{
+      Promise.resolve(audio.play()).then(()=>{if(ticket===serial)start();}).catch(err=>{
+        const status=document.getElementById('sl-audio-status');
+        if(status)status.textContent='Không phát được MP3: '+err.message;
+      });
+    }catch(_){}
+  }
+  reader.addEventListener('click',e=>{
+    const span=e.target.closest('.reader-audio-word');if(span){e.stopPropagation();play(span);}
+  });
+  reader.addEventListener('keydown',e=>{
+    const span=e.target.closest('.reader-audio-word');
+    if(span&&(e.key==='Enter'||e.key===' ')){e.preventDefault();span.click();}
+  });
+  audio.addEventListener('play',start);audio.addEventListener('pause',stop);
+  audio.addEventListener('ended',stop);audio.addEventListener('sgk-audio-stop',stop);
+  audio.addEventListener('seeked',paint);
+  decorate();
+  new MutationObserver(records=>{
+    if(records.some(r=>Array.from(r.addedNodes).some(n=>n.nodeType===1&&(n.matches?.('.para')||n.querySelector?.('.para')))))decorate();
+  }).observe(reader,{childList:true});
+})();
+</script>
+<script src="../../../hsk6-search-target.js" defer></script></body>
 </html>

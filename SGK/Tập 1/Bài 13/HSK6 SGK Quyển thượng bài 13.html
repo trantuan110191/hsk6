@@ -2455,7 +2455,46 @@ html body #sgk-listen-app .sl-language-content:not(:has(> .sl-language-item.sl-e
 </style><style data-hsk6-hidden-audio-stop="v1">
 #sgk-listen-app .sl-stop-hidden-audio{display:none!important;white-space:nowrap!important;}
 #sgk-listen-app.sl-audio-hidden .sl-head-actions>#sl-stop-hidden-audio{display:inline-flex!important;align-items:center!important;justify-content:center!important;}
-</style></head>
+</style><style id="sgk-b13-agreed-visuals">
+/* Chữ Hán theo PingFang SC; bản dịch Anh/Việt theo SF Pro. */
+html body :is(.para .zh,.para .zh *, .word-zh,.word-zh *, .study-zh,.study-zh *, .study-phrase-zh,.study-phrase-zh *, [data-slang="zh"],[data-slang="zh"] *),
+html body #sgk-listen-app .sl-language-content .sl-zh,
+html body #sgk-listen-app .sl-language-content .sl-zh * {
+ font-family:"PingFang SC","Hiragino Sans GB",sans-serif!important;
+ font-synthesis:none!important;
+}
+html body #sgk-listen-app .sl-language-content :is(.sl-en,.sl-vi),
+html body #sgk-listen-app .sl-language-content :is(.sl-en,.sl-vi) *,
+html body #reader :is(.para .en,.para .en *, .para .vi,.para .vi *, .word-en,.word-en *, .word-vi,.word-vi *),
+html body #addonStudy :is(.study-en,.study-en *, .study-vi,.study-vi *),
+html body :is(.study-en,.study-en *, .study-vi,.study-vi *,[data-slang="en"],[data-slang="en"] *,[data-slang="vi"],[data-slang="vi"] *) {
+ font-family:"SF Pro Text","SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif!important;
+ font-synthesis:none!important;
+}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word,
+html body .pane-reading .para .zh .inline-word {cursor:text!important;background:transparent!important;box-shadow:none!important}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word {border:0!important;text-decoration:none!important}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word.sgk-follow-current {
+ background:transparent!important;color:inherit!important;box-shadow:none!important;
+ text-decoration:underline solid currentColor 1px!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important;
+}
+html body .pane-reading .para .zh .inline-word,
+html body .pane-reading .para .zh .inline-word.marked {
+ background:transparent!important;color:inherit!important;border:0!important;box-shadow:none!important;
+ text-decoration:none!important;text-decoration-color:transparent!important;
+}
+html body .pane-reading .para .zh .inline-word.marked {
+ text-decoration:underline solid currentColor 1px!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important;
+}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word:hover,
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word:focus {
+ background:transparent!important;color:inherit!important;box-shadow:none!important;text-decoration:none!important;
+}
+html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word.sgk-follow-current:is(:hover,:focus) {
+ text-decoration:underline solid currentColor 1px!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important;
+}
+</style>
+</head>
 <body>
 <header class="topbar"><a class="sgk-site-home" href="../../index.html" aria-label="Về trang chủ website" title="Về trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="17" height="17" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/></svg><span>Home</span></a>
 <div class="brand" title="从旅游指南看世事变迁">HSK6 上 · SGK / BÀI 13 <span class="sgk-lesson-name">从旅游指南看世事变迁</span></div>
@@ -2476,7 +2515,7 @@ html body #sgk-listen-app .sl-language-content:not(:has(> .sl-language-item.sl-e
 <div class="intro"><div class="intro-title" id="introTitle">13 · 从旅游指南看世事变迁 <small></small></div><div class="intro-hint" id="introHint">Chữ rõ nét · Bố cục bài khóa rộng · Đọc dễ chịu</div></div>
 <div aria-label="Bài khóa toàn chiều rộng" class="split" id="split">
 <section aria-label="Bài khóa gốc" class="pane pane-reading">
-<div class="pane-head"><div class="pane-title">课文 · Bài khóa</div><span class="pane-subtitle" id="readerSubtitle">7 khổ · SGK Thượng Bài 13</span><button id="vocabOpenBtn" class="btn vocab-open-btn" type="button" aria-controls="glossary" aria-expanded="false">生词 · Từ mới (51)</button></div>
+<div class="pane-head"><div class="pane-title">课文 · Bài khóa</div><span class="pane-subtitle" id="readerSubtitle">8 đoạn · SGK Thượng Bài 13</span><button id="vocabOpenBtn" class="btn vocab-open-btn" type="button" aria-controls="glossary" aria-expanded="false">生词 · Từ mới (51)</button></div>
 <div class="pane-body reader" id="reader" tabindex="0"></div>
 </section>
 <div aria-label="Điều chỉnh kích thước hai khung" aria-orientation="vertical" aria-valuemax="89" aria-valuemin="44" aria-valuenow="74" class="splitter" id="splitter" role="separator" tabindex="0"></div>
@@ -3137,8 +3176,8 @@ pop.addEventListener('pointercancel',completePopupDrag);
    <div class="sl-language-menu" id="sl-language-menu" hidden role="group" aria-label="Ngôn ngữ transcript">
     <div class="sl-language-menu-title">Hiển thị trong Transcript</div>
     <label><input type="checkbox" id="sl-zh" checked/> <span>Tiếng Hán</span></label>
-    <label><input type="checkbox" id="sl-en"/ checked> <span>English</span></label>
-    <label><input type="checkbox" id="sl-vi"/ checked> <span>Tiếng Việt</span></label>
+    <label><input type="checkbox" id="sl-en" checked> <span>English</span></label>
+    <label><input type="checkbox" id="sl-vi" checked> <span>Tiếng Việt</span></label>
     <div class="sl-language-menu-help">Chọn một, hai hoặc ba ngôn ngữ.</div>
    </div>
   </div>
@@ -3156,7 +3195,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
      <label>Tốc độ<select id="sl-speed"><option value="0.75">0.75×</option><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
      <label style="flex-direction:row;align-items:center"><input id="sl-loop" type="checkbox"/> Lặp khổ hiện tại</label>
      <div class="sl-status" id="sl-audio-status">Timeline HSK6 Bài 13 chưa có. Chọn MP3 nếu đang dùng HTML riêng lẻ.</div>
-     <div style="grid-column:1/-1"><button type="button" class="sl-button" id="sl-edit-timeline">Xem / sửa timeline 7 khổ</button></div>
+     <div style="grid-column:1/-1"><button type="button" class="sl-button" id="sl-edit-timeline">Xem / sửa timeline 8 đoạn</button></div>
     </div>
     <div class="sl-dictation">
      <div class="sl-strongline"><span>Bạn nghe được gì?</span><span class="sl-subtle">Lưu riêng cho từng khổ</span></div>
@@ -3176,12 +3215,12 @@ pop.addEventListener('pointercancel',completePopupDrag);
   </section>
  </div>
  <footer class="sl-bottom"><button aria-controls="sl-section-menu" aria-expanded="false" aria-haspopup="true" aria-label="Mở mục lục toàn bộ Bài 13" class="sl-section-menu-btn" id="sl-section-menu-btn" title="Mục lục Bài 13" type="button"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24" width="19"><rect height="7" rx="1.1" width="7" x="3.5" y="3.5"></rect><rect height="7" rx="1.1" width="7" x="13.5" y="3.5"></rect><rect height="7" rx="1.1" width="7" x="3.5" y="13.5"></rect><rect height="7" rx="1.1" width="7" x="13.5" y="13.5"></rect></svg></button><div aria-label="Chọn phần học Bài 13" class="sl-section-menu" hidden="" id="sl-section-menu" role="menu"></div><span class="sl-bottom-label">课文 · Bài khóa</span><div class="sl-bottom-center"><span class="sl-bottom-label">Khổ</span><div class="sl-paging" id="sl-paging"></div></div><span class="sl-segment-count" id="sl-segment-count">1/5</span><div class="sl-paging"><button type="button" class="sl-prevnext" id="sl-prev" aria-label="Khổ trước">‹</button><button type="button" class="sl-prevnext" id="sl-next" aria-label="Khổ tiếp">›</button></div></footer>
- <audio id="sl-audio" preload="metadata"></audio>
- <div class="sl-modal-overlay" id="sl-timeline-overlay" hidden><div class="sl-modal" role="dialog" aria-modal="true" aria-label="Sửa timeline"><div class="sl-modal-header"><h3>Timeline · Bài 13 · 7 khổ</h3><button type="button" class="sl-button" id="sl-timeline-close">×</button></div><p>Mỗi dòng: [HH:MM:SS.mmm - HH:MM:SS.mmm] chữ Hán. Có thể sửa mốc thời gian, nội dung bài khóa vẫn lấy từ SGK.</p><textarea id="sl-timeline-text" spellcheck="false"></textarea><button class="sl-button" id="sl-timeline-save" type="button">Áp dụng mốc thời gian</button><button class="sl-button" id="sl-timeline-reset" type="button">Khôi phục mốc gốc</button><p role="status" id="sl-timeline-status"></p></div></div>
+ <audio id="sl-audio" preload="auto" src="13-1.mp3"></audio>
+ <div class="sl-modal-overlay" id="sl-timeline-overlay" hidden><div class="sl-modal" role="dialog" aria-modal="true" aria-label="Sửa timeline"><div class="sl-modal-header"><h3>Timeline · Bài 13 · 8 đoạn</h3><button type="button" class="sl-button" id="sl-timeline-close">×</button></div><p>Mỗi dòng: [HH:MM:SS.mmm - HH:MM:SS.mmm] chữ Hán. Có thể sửa mốc thời gian, nội dung bài khóa vẫn lấy từ SGK.</p><textarea id="sl-timeline-text" spellcheck="false"></textarea><button class="sl-button" id="sl-timeline-save" type="button">Áp dụng mốc thời gian</button><button class="sl-button" id="sl-timeline-reset" type="button">Khôi phục mốc gốc</button><p role="status" id="sl-timeline-status"></p></div></div>
 </div>
 
-<script type="application/json" id="sl-listen-map">{"lesson":13,"tracks":[{"id":"13-1"}],"segments":[{"start":0,"end":0,"track":"13-1","n":1},{"start":0,"end":0,"track":"13-1","n":2},{"start":0,"end":0,"track":"13-1","n":3},{"start":0,"end":0,"track":"13-1","n":4},{"start":0,"end":0,"track":"13-1","n":5},{"start":0,"end":0,"track":"13-1","n":6},{"start":0,"end":0,"track":"13-1","n":7},{"start":0,"end":0,"track":"13-1","n":8}]}</script>
-<script type="application/json" id="sgk11-word-cues">[[],[],[],[],[],[],[],[]]</script>
+<script type="application/json" id="sl-listen-map">{"lesson":13,"tracks":[{"id":"13-1","path":"13-1.mp3"}],"segments":[{"start":16.43,"end":23.52,"track":"13-1","n":1},{"start":24.29,"end":44.895,"track":"13-1","n":2},{"start":46.07,"end":64.6,"track":"13-1","n":3},{"start":65.67,"end":120.76,"track":"13-1","n":4},{"start":121.91,"end":139.1,"track":"13-1","n":5},{"start":140.14,"end":169.94,"track":"13-1","n":6},{"start":171.21,"end":223.14,"track":"13-1","n":7},{"start":224.69,"end":249.76,"track":"13-1","n":8}]}</script>
+<script type="application/json" id="sgk11-word-cues">[[{"text":"人类","at":0,"start":16.73,"end":17.13,"playAt":16.7},{"text":"一向","at":2,"start":17.83,"end":18.29,"playAt":17.8},{"text":"与","at":4,"start":18.39,"end":18.47,"playAt":18.36},{"text":"旅游","at":5,"start":18.63,"end":18.99,"playAt":18.6},{"text":"共存","at":7,"start":19.05,"end":19.45,"playAt":19.02},{"text":"从","at":10,"start":20.69,"end":20.87,"playAt":20.66},{"text":"有","at":11,"start":20.97,"end":21.13,"playAt":20.94},{"text":"了","at":12,"start":21.19,"end":21.27,"playAt":21.16},{"text":"人类","at":13,"start":21.33,"end":21.67,"playAt":21.3},{"text":"就","at":16,"start":22.25,"end":22.39,"playAt":22.22},{"text":"有","at":17,"start":22.45,"end":22.55,"playAt":22.42},{"text":"了","at":18,"start":22.59,"end":22.67,"playAt":22.56},{"text":"旅行","at":19,"start":22.71,"end":23.22,"playAt":22.68}],[{"text":"起初","at":0,"start":24.59,"end":24.87,"playAt":24.56},{"text":"人类","at":3,"start":25.45,"end":25.69,"playAt":25.42},{"text":"旅行","at":5,"start":25.73,"end":26.09,"playAt":25.7},{"text":"更","at":7,"start":26.15,"end":26.27,"playAt":26.12},{"text":"准确","at":8,"start":26.31,"end":26.61,"playAt":26.28},{"text":"地","at":10,"start":26.65,"end":26.71,"playAt":26.62},{"text":"说","at":11,"start":26.77,"end":26.89,"playAt":26.74},{"text":"应该","at":13,"start":27.53,"end":27.81,"playAt":27.5},{"text":"叫","at":15,"start":27.87,"end":28.09,"playAt":27.84},{"text":"迁徙","at":16,"start":28.51,"end":29.03,"playAt":28.48},{"text":"天气","at":19,"start":30.41,"end":30.69,"playAt":30.38},{"text":"变化","at":21,"start":30.77,"end":31.13,"playAt":30.74},{"text":"食物","at":24,"start":31.79,"end":32.03,"playAt":31.76},{"text":"短缺","at":26,"start":32.11,"end":32.53,"playAt":32.08},{"text":"或者","at":29,"start":33.03,"end":33.27,"playAt":33.0},{"text":"有","at":31,"start":33.33,"end":33.45,"playAt":33.3},{"text":"敌人","at":32,"start":33.53,"end":33.81,"playAt":33.5},{"text":"侵犯","at":34,"start":33.87,"end":34.31,"playAt":33.84},{"text":"人们","at":37,"start":35.03,"end":35.31,"playAt":35.0},{"text":"不得不","at":39,"start":35.69,"end":36.07,"playAt":35.66},{"text":"远离","at":42,"start":36.17,"end":36.55,"playAt":36.14},{"text":"居住地","at":44,"start":36.71,"end":37.21,"playAt":36.68},{"text":"寻找","at":48,"start":37.63,"end":38.07,"playAt":37.6},{"text":"能够","at":50,"start":38.13,"end":38.42,"playAt":38.1},{"text":"安居","at":52,"start":38.51,"end":38.77,"playAt":38.48},{"text":"的","at":54,"start":38.85,"end":38.93,"playAt":38.82},{"text":"地方","at":55,"start":38.97,"end":39.33,"playAt":38.94},{"text":"那时","at":58,"start":40.77,"end":41.07,"playAt":40.74},{"text":"的","at":60,"start":41.11,"end":41.17,"playAt":41.08},{"text":"旅行","at":61,"start":41.23,"end":41.67,"playAt":41.2},{"text":"纯粹","at":63,"start":42.07,"end":42.51,"playAt":42.04},{"text":"是","at":65,"start":42.59,"end":42.69,"playAt":42.56},{"text":"生存","at":66,"start":42.81,"end":43.27,"playAt":42.78},{"text":"和","at":68,"start":43.61,"end":43.69,"playAt":43.58},{"text":"安全","at":69,"start":43.91,"end":44.27,"playAt":43.88},{"text":"的","at":71,"start":44.29,"end":44.35,"playAt":44.26},{"text":"需要","at":72,"start":44.41,"end":44.595,"playAt":44.38}],[{"text":"后来","at":0,"start":46.37,"end":46.71,"playAt":46.34},{"text":"古人","at":3,"start":47.25,"end":47.59,"playAt":47.22},{"text":"远离","at":5,"start":47.69,"end":47.95,"playAt":47.66},{"text":"家乡","at":7,"start":48.01,"end":48.47,"playAt":47.98},{"text":"去","at":10,"start":49.07,"end":49.21,"playAt":49.04},{"text":"游山玩水","at":11,"start":49.57,"end":50.47,"playAt":49.54},{"text":"也","at":16,"start":51.59,"end":51.65,"playAt":51.56},{"text":"就","at":17,"start":51.71,"end":51.81,"playAt":51.68},{"text":"有","at":18,"start":51.87,"end":52.01,"playAt":51.84},{"text":"了","at":19,"start":52.07,"end":52.17,"playAt":52.04},{"text":"真正","at":20,"start":52.57,"end":53.05,"playAt":52.54},{"text":"意义","at":22,"start":53.13,"end":53.4,"playAt":53.1},{"text":"上","at":24,"start":53.47,"end":53.63,"playAt":53.44},{"text":"的","at":25,"start":53.65,"end":53.71,"playAt":53.62},{"text":"旅游","at":26,"start":53.77,"end":54.15,"playAt":53.74},{"text":"指南针","at":29,"start":55.73,"end":56.15,"playAt":55.7},{"text":"发明","at":32,"start":56.21,"end":56.51,"playAt":56.18},{"text":"后","at":34,"start":56.55,"end":56.71,"playAt":56.52},{"text":"中国","at":36,"start":57.17,"end":57.49,"playAt":57.14},{"text":"有","at":38,"start":57.77,"end":57.89,"playAt":57.74},{"text":"了","at":39,"start":57.91,"end":57.99,"playAt":57.88},{"text":"海外","at":40,"start":58.09,"end":58.47,"playAt":58.06},{"text":"旅行者","at":42,"start":58.51,"end":59.01,"playAt":58.48},{"text":"若干年来","at":46,"start":60.07,"end":60.81,"playAt":60.04},{"text":"旅游","at":51,"start":61.23,"end":61.53,"playAt":61.2},{"text":"在","at":53,"start":61.57,"end":61.69,"playAt":61.54},{"text":"世界","at":54,"start":61.79,"end":62.05,"playAt":61.76},{"text":"范围","at":56,"start":62.09,"end":62.39,"playAt":62.06},{"text":"内","at":58,"start":62.43,"end":62.59,"playAt":62.4},{"text":"都","at":59,"start":62.89,"end":63.03,"playAt":62.86},{"text":"是","at":60,"start":63.13,"end":63.205,"playAt":63.1},{"text":"一个","at":61,"start":63.205,"end":63.49,"playAt":63.175},{"text":"热门","at":63,"start":63.59,"end":63.93,"playAt":63.56},{"text":"话题","at":65,"start":64.01,"end":64.3,"playAt":63.98}],[{"text":"一些","at":0,"start":65.97,"end":66.19,"playAt":65.94},{"text":"足迹","at":2,"start":66.27,"end":66.55,"playAt":66.24},{"text":"遍布","at":4,"start":66.63,"end":66.87,"playAt":66.6},{"text":"世界","at":6,"start":66.97,"end":67.25,"playAt":66.94},{"text":"的","at":8,"start":67.31,"end":67.37,"playAt":67.28},{"text":"旅行者","at":9,"start":67.43,"end":67.93,"playAt":67.4},{"text":"千方百计","at":12,"start":68.02,"end":69.23,"playAt":67.99},{"text":"来到","at":16,"start":69.35,"end":69.67,"playAt":69.32},{"text":"了","at":18,"start":69.71,"end":69.77,"playAt":69.68},{"text":"中国","at":19,"start":69.85,"end":70.19,"playAt":69.82},{"text":"可","at":22,"start":71.51,"end":71.59,"playAt":71.48},{"text":"开始","at":23,"start":71.67,"end":72.11,"playAt":71.64},{"text":"他们","at":26,"start":72.53,"end":72.75,"playAt":72.5},{"text":"连","at":28,"start":72.77,"end":72.95,"playAt":72.74},{"text":"一本","at":29,"start":73.03,"end":73.37,"playAt":73.0},{"text":"旅游","at":31,"start":73.47,"end":73.79,"playAt":73.44},{"text":"指南","at":33,"start":73.87,"end":74.23,"playAt":73.84},{"text":"类","at":35,"start":74.27,"end":74.37,"playAt":74.24},{"text":"的","at":36,"start":74.39,"end":74.45,"playAt":74.36},{"text":"书籍","at":37,"start":74.57,"end":74.89,"playAt":74.54},{"text":"都","at":39,"start":74.97,"end":75.09,"playAt":74.94},{"text":"没有","at":40,"start":75.11,"end":75.45,"playAt":75.08},{"text":"可以说","at":43,"start":76.01,"end":76.45,"playAt":75.98},{"text":"是","at":46,"start":76.83,"end":76.91,"playAt":76.8},{"text":"困难重重","at":47,"start":77.05,"end":77.93,"playAt":77.02},{"text":"直到","at":52,"start":79.19,"end":79.55,"playAt":79.16},{"at":54,"text":"1898","kind":"number","start":79.58,"end":80.48,"playAt":79.55,"spoken":"一八九八","units":[{"start":79.58,"end":79.805},{"start":79.94,"end":80.035},{"start":80.035,"end":80.255},{"start":80.255,"end":80.48}]},{"text":"年","at":58,"start":80.63,"end":80.87,"playAt":80.6},{"text":"中国","at":60,"start":81.29,"end":81.53,"playAt":81.26},{"text":"最早","at":62,"start":81.63,"end":82.03,"playAt":81.6},{"text":"的","at":64,"start":82.05,"end":82.11,"playAt":82.02},{"text":"旅游","at":65,"start":82.17,"end":82.47,"playAt":82.14},{"text":"指南","at":67,"start":82.55,"end":82.85,"playAt":82.52},{"text":"问世","at":69,"start":82.91,"end":83.27,"playAt":82.88},{"text":"了","at":71,"start":83.37,"end":83.47,"playAt":83.34},{"text":"那","at":73,"start":84.37,"end":84.43,"playAt":84.34},{"text":"是","at":74,"start":84.51,"end":84.59,"playAt":84.48},{"text":"一本","at":75,"start":84.65,"end":84.93,"playAt":84.62},{"text":"携带方便","at":77,"start":85.11,"end":85.85,"playAt":85.08},{"text":"的","at":81,"start":85.87,"end":85.93,"playAt":85.84},{"text":"口袋书","at":82,"start":86.01,"end":86.63,"playAt":85.98},{"text":"作者","at":86,"start":87.61,"end":87.91,"playAt":87.58},{"text":"在","at":88,"start":87.97,"end":88.11,"playAt":87.94},{"text":"序言","at":89,"start":88.17,"end":88.49,"playAt":88.14},{"text":"中","at":91,"start":88.57,"end":88.71,"playAt":88.54},{"text":"说","at":92,"start":88.77,"end":88.89,"playAt":88.74},{"text":"天津","at":94,"start":89.85,"end":90.37,"playAt":89.82},{"text":"异常","at":96,"start":90.69,"end":91.17,"playAt":90.66},{"text":"繁华","at":98,"start":91.25,"end":91.61,"playAt":91.22},{"text":"为","at":102,"start":92.65,"end":92.77,"playAt":92.62},{"text":"便于","at":103,"start":92.81,"end":93.09,"playAt":92.78},{"text":"外地","at":105,"start":93.17,"end":93.45,"playAt":93.14},{"text":"人","at":107,"start":93.53,"end":93.63,"playAt":93.5},{"text":"出行","at":108,"start":93.69,"end":94.15,"playAt":93.66},{"text":"他","at":111,"start":94.93,"end":95.01,"playAt":94.9},{"text":"搜集","at":112,"start":95.11,"end":95.37,"playAt":95.08},{"text":"了","at":114,"start":95.43,"end":95.49,"playAt":95.4},{"text":"当地","at":115,"start":95.55,"end":95.83,"playAt":95.52},{"text":"文化","at":117,"start":95.93,"end":96.21,"playAt":95.9},{"text":"习俗","at":119,"start":96.37,"end":96.71,"playAt":96.34},{"text":"以及","at":121,"start":97.05,"end":97.33,"playAt":97.02},{"text":"车船","at":123,"start":97.51,"end":97.97,"playAt":97.48},{"text":"码头","at":125,"start":98.05,"end":98.43,"playAt":98.02},{"text":"等","at":127,"start":98.49,"end":98.63,"playAt":98.46},{"text":"信息","at":128,"start":98.69,"end":99.01,"playAt":98.66},{"text":"做","at":131,"start":99.63,"end":99.75,"playAt":99.6},{"text":"了","at":132,"start":99.81,"end":99.89,"playAt":99.78},{"text":"简要","at":133,"start":99.99,"end":100.41,"playAt":99.96},{"text":"介绍","at":135,"start":100.45,"end":100.87,"playAt":100.42},{"text":"之后","at":138,"start":102.03,"end":102.37,"playAt":102.0},{"text":"一度","at":141,"start":102.99,"end":103.23,"playAt":102.96},{"text":"引起","at":143,"start":103.49,"end":103.75,"playAt":103.46},{"text":"轰动","at":145,"start":103.85,"end":104.19,"playAt":103.82},{"text":"的","at":147,"start":104.21,"end":104.27,"playAt":104.18},{"text":"旅游","at":148,"start":104.31,"end":104.55,"playAt":104.28},{"text":"指南","at":150,"start":104.63,"end":105.01,"playAt":104.6},{"text":"要","at":152,"start":105.35,"end":105.51,"playAt":105.32},{"text":"算","at":153,"start":105.55,"end":105.75,"playAt":105.52},{"text":"北平","at":155,"start":105.99,"end":106.51,"playAt":105.96},{"text":"旅行指南","at":157,"start":106.69,"end":107.51,"playAt":106.66},{"text":"了","at":162,"start":107.55,"end":107.63,"playAt":107.52},{"text":"它","at":164,"start":108.99,"end":109.07,"playAt":108.96},{"text":"趣味性","at":165,"start":109.25,"end":109.75,"playAt":109.22},{"text":"强","at":168,"start":109.77,"end":110.05,"playAt":109.74},{"text":"实用","at":170,"start":110.51,"end":110.89,"playAt":110.48},{"text":"价值","at":172,"start":110.95,"end":111.27,"playAt":110.92},{"text":"高","at":174,"start":111.35,"end":111.51,"playAt":111.32},{"text":"这","at":176,"start":112.35,"end":112.43,"playAt":112.32},{"text":"本书","at":177,"start":112.47,"end":112.79,"playAt":112.44},{"text":"是","at":179,"start":113.25,"end":113.35,"playAt":113.22},{"text":"在","at":180,"start":113.41,"end":113.57,"playAt":113.38},{"text":"中外","at":181,"start":113.67,"end":114.01,"playAt":113.64},{"text":"人士","at":183,"start":114.05,"end":114.35,"playAt":114.02},{"text":"的","at":185,"start":114.39,"end":114.45,"playAt":114.36},{"text":"共同","at":186,"start":114.53,"end":114.85,"playAt":114.5},{"text":"努力","at":188,"start":114.87,"end":115.11,"playAt":114.84},{"text":"下","at":190,"start":115.19,"end":115.27,"playAt":115.16},{"text":"完成","at":191,"start":115.35,"end":115.73,"playAt":115.32},{"text":"的","at":193,"start":115.77,"end":115.87,"playAt":115.74},{"text":"中","at":195,"start":116.65,"end":116.83,"playAt":116.62},{"text":"外文","at":197,"start":116.87,"end":117.17,"playAt":116.84},{"text":"版本","at":199,"start":117.23,"end":117.55,"playAt":117.2},{"text":"同时","at":201,"start":117.87,"end":118.23,"playAt":117.84},{"text":"发行","at":203,"start":118.31,"end":118.75,"playAt":118.28},{"text":"真正","at":206,"start":119.09,"end":119.49,"playAt":119.06},{"text":"方便","at":208,"start":119.65,"end":120.01,"playAt":119.62},{"text":"了","at":210,"start":120.05,"end":120.11,"playAt":120.02},{"text":"读者","at":211,"start":120.15,"end":120.46,"playAt":120.12}],[{"text":"改革开放","at":0,"start":122.21,"end":122.91,"playAt":122.18},{"text":"前","at":4,"start":122.95,"end":123.19,"playAt":122.92},{"text":"旅游","at":6,"start":123.93,"end":124.27,"playAt":123.9},{"text":"是","at":8,"start":124.49,"end":124.57,"playAt":124.46},{"text":"中国","at":9,"start":124.65,"end":124.95,"playAt":124.62},{"text":"外交","at":11,"start":125.29,"end":125.69,"playAt":125.26},{"text":"事业","at":13,"start":125.77,"end":126.03,"playAt":125.74},{"text":"的","at":15,"start":126.07,"end":126.13,"playAt":126.04},{"text":"延伸","at":16,"start":126.21,"end":126.59,"playAt":126.18},{"text":"和","at":18,"start":126.65,"end":126.73,"playAt":126.62},{"text":"补充","at":19,"start":126.79,"end":127.15,"playAt":126.76},{"text":"改革开放","at":22,"start":128.09,"end":128.65,"playAt":128.06},{"text":"以后","at":26,"start":128.69,"end":129.01,"playAt":128.66},{"text":"旅游","at":29,"start":129.49,"end":129.83,"playAt":129.46},{"text":"真正","at":31,"start":130.07,"end":130.49,"playAt":130.04},{"text":"作为","at":33,"start":130.53,"end":130.81,"playAt":130.5},{"text":"经济型","at":35,"start":130.87,"end":131.47,"playAt":130.84},{"text":"产业","at":38,"start":131.51,"end":131.89,"playAt":131.48},{"text":"受到","at":40,"start":132.21,"end":132.51,"playAt":132.18},{"text":"重视","at":42,"start":132.55,"end":132.91,"playAt":132.52},{"text":"旅游","at":45,"start":133.67,"end":133.91,"playAt":133.64},{"text":"指南","at":47,"start":133.97,"end":134.33,"playAt":133.94},{"text":"也","at":49,"start":134.65,"end":134.73,"playAt":134.62},{"text":"随着","at":50,"start":134.81,"end":135.03,"playAt":134.78},{"text":"旅游业","at":52,"start":135.11,"end":135.53,"playAt":135.08},{"text":"的","at":55,"start":135.59,"end":135.65,"playAt":135.56},{"text":"振兴","at":56,"start":135.71,"end":136.15,"playAt":135.68},{"text":"变得","at":58,"start":136.39,"end":136.63,"playAt":136.36},{"text":"越来越","at":60,"start":136.73,"end":137.09,"playAt":136.7},{"text":"丰富","at":63,"start":137.19,"end":137.55,"playAt":137.16},{"text":"越来越","at":66,"start":137.89,"end":138.25,"playAt":137.86},{"text":"全面","at":69,"start":138.35,"end":138.8,"playAt":138.32}],[{"text":"开始","at":0,"start":140.44,"end":140.82,"playAt":140.41},{"text":"由于","at":3,"start":141.64,"end":141.84,"playAt":141.61},{"text":"游客","at":5,"start":141.98,"end":142.32,"playAt":141.95},{"text":"主要","at":7,"start":142.7,"end":143.02,"playAt":142.67},{"text":"是","at":9,"start":143.1,"end":143.18,"playAt":143.07},{"text":"外国人","at":10,"start":143.26,"end":143.74,"playAt":143.23},{"text":"旅游类","at":14,"start":144.7,"end":145.16,"playAt":144.67},{"text":"书籍","at":17,"start":145.24,"end":145.54,"playAt":145.21},{"text":"便","at":19,"start":145.84,"end":145.96,"playAt":145.81},{"text":"把","at":20,"start":145.98,"end":146.06,"playAt":145.95},{"text":"服务","at":21,"start":146.16,"end":146.36,"playAt":146.13},{"text":"对象","at":23,"start":146.44,"end":146.84,"playAt":146.41},{"text":"锁定","at":25,"start":147.06,"end":147.38,"playAt":147.03},{"text":"为","at":27,"start":147.42,"end":147.52,"playAt":147.39},{"text":"他们","at":28,"start":147.56,"end":147.92,"playAt":147.53},{"at":31,"text":"1999","kind":"number","start":149.36,"end":150.04,"playAt":149.33,"spoken":"一九九九","units":[{"start":149.36,"end":149.53},{"start":149.53,"end":149.7},{"start":149.7,"end":149.87},{"start":149.87,"end":150.04}]},{"text":"年","at":35,"start":150.14,"end":150.28,"playAt":150.11},{"text":"以后","at":36,"start":150.32,"end":150.66,"playAt":150.29},{"text":"中国","at":39,"start":151.3,"end":151.58,"playAt":151.27},{"text":"人","at":41,"start":151.64,"end":151.78,"playAt":151.61},{"text":"逐渐","at":42,"start":152.14,"end":152.46,"playAt":152.11},{"text":"成为","at":44,"start":152.5,"end":152.82,"playAt":152.47},{"text":"游客","at":46,"start":153.08,"end":153.4,"playAt":153.05},{"text":"中","at":48,"start":153.48,"end":153.6,"playAt":153.45},{"text":"的","at":49,"start":153.62,"end":153.68,"playAt":153.59},{"text":"主流","at":50,"start":153.78,"end":154.22,"playAt":153.75},{"text":"国内","at":53,"start":154.9,"end":155.18,"playAt":154.87},{"text":"旅游","at":55,"start":155.22,"end":155.54,"playAt":155.19},{"text":"和","at":57,"start":155.78,"end":155.86,"playAt":155.75},{"text":"出国","at":58,"start":155.96,"end":156.28,"playAt":155.93},{"text":"旅游","at":60,"start":156.36,"end":156.68,"playAt":156.33},{"text":"都","at":62,"start":156.9,"end":157.02,"playAt":156.87},{"text":"变得","at":63,"start":157.04,"end":157.36,"playAt":157.01},{"text":"犹如","at":65,"start":157.64,"end":157.9,"playAt":157.61},{"text":"家常便饭","at":67,"start":158.02,"end":158.9,"playAt":157.99},{"text":"旅游","at":72,"start":159.8,"end":160.06,"playAt":159.77},{"text":"书籍","at":74,"start":160.14,"end":160.46,"playAt":160.11},{"text":"也","at":76,"start":160.86,"end":160.94,"playAt":160.83},{"text":"就","at":77,"start":161.0,"end":161.1,"playAt":160.97},{"text":"扩大","at":78,"start":161.18,"end":161.5,"playAt":161.15},{"text":"了","at":80,"start":161.6,"end":161.68,"playAt":161.57},{"text":"服务","at":81,"start":161.76,"end":161.98,"playAt":161.73},{"text":"对象","at":83,"start":162.06,"end":162.5,"playAt":162.03},{"text":"调整","at":86,"start":162.84,"end":163.24,"playAt":162.81},{"text":"了","at":88,"start":163.26,"end":163.34,"playAt":163.23},{"text":"服务","at":89,"start":163.4,"end":163.62,"playAt":163.37},{"text":"宗旨","at":91,"start":163.72,"end":164.06,"playAt":163.69},{"text":"增加","at":94,"start":164.42,"end":164.74,"playAt":164.39},{"text":"了","at":96,"start":164.82,"end":164.88,"playAt":164.79},{"text":"相关","at":97,"start":164.96,"end":165.3,"playAt":164.93},{"text":"栏目","at":99,"start":165.34,"end":165.66,"playAt":165.31},{"text":"变得","at":102,"start":166.06,"end":166.38,"playAt":166.03},{"text":"越来越","at":104,"start":166.68,"end":167.22,"playAt":166.65},{"text":"接地气","at":107,"start":167.32,"end":167.84,"playAt":167.29},{"text":"越来越","at":111,"start":168.24,"end":168.76,"playAt":168.21},{"text":"人性化","at":114,"start":168.86,"end":169.44,"playAt":168.83},{"text":"了","at":117,"start":169.54,"end":169.64,"playAt":169.51}],[{"text":"现在","at":0,"start":171.51,"end":171.87,"playAt":171.48},{"text":"最","at":3,"start":172.23,"end":172.37,"playAt":172.2},{"text":"受欢迎","at":4,"start":172.43,"end":172.87,"playAt":172.4},{"text":"的","at":7,"start":172.89,"end":172.97,"playAt":172.86},{"text":"是","at":8,"start":173.03,"end":173.11,"playAt":173.0},{"text":"自助游","at":9,"start":173.21,"end":173.79,"playAt":173.18},{"text":"背包客","at":13,"start":174.51,"end":174.99,"playAt":174.48},{"text":"自由行","at":17,"start":175.39,"end":175.93,"playAt":175.36},{"text":"已","at":20,"start":176.29,"end":176.35,"playAt":176.26},{"text":"成为","at":21,"start":176.41,"end":176.67,"playAt":176.38},{"text":"中国","at":23,"start":176.73,"end":176.99,"playAt":176.7},{"text":"人","at":25,"start":177.05,"end":177.19,"playAt":177.02},{"text":"旅游","at":26,"start":177.25,"end":177.59,"playAt":177.22},{"text":"最","at":28,"start":177.79,"end":177.921,"playAt":177.76},{"text":"主要","at":29,"start":177.921,"end":178.31,"playAt":177.891},{"text":"的","at":31,"start":178.33,"end":178.39,"playAt":178.3},{"text":"方式","at":32,"start":178.45,"end":178.75,"playAt":178.42},{"text":"之一","at":34,"start":178.81,"end":179.06,"playAt":178.78},{"text":"和","at":37,"start":180.23,"end":180.29,"playAt":180.2},{"text":"过去","at":38,"start":180.39,"end":180.65,"playAt":180.36},{"text":"相比","at":40,"start":180.75,"end":181.09,"playAt":180.72},{"text":"游客","at":43,"start":181.55,"end":181.85,"playAt":181.52},{"text":"不再","at":45,"start":182.17,"end":182.55,"playAt":182.14},{"text":"仅","at":47,"start":182.61,"end":182.75,"playAt":182.58},{"text":"关注","at":48,"start":182.83,"end":183.17,"playAt":182.8},{"text":"著名","at":50,"start":183.2,"end":183.93,"playAt":183.17},{"text":"旅游","at":52,"start":183.99,"end":184.23,"playAt":183.96},{"text":"城市","at":54,"start":184.31,"end":184.71,"playAt":184.28},{"text":"偏僻","at":57,"start":185.45,"end":185.71,"playAt":185.42},{"text":"省份","at":59,"start":185.83,"end":186.25,"playAt":185.8},{"text":"沿海","at":62,"start":186.77,"end":187.17,"playAt":186.74},{"text":"城市","at":64,"start":187.23,"end":187.63,"playAt":187.2},{"text":"秀美","at":67,"start":188.23,"end":188.55,"playAt":188.2},{"text":"的","at":69,"start":188.59,"end":188.65,"playAt":188.56},{"text":"乡镇","at":70,"start":188.69,"end":189.09,"playAt":188.66},{"text":"都","at":73,"start":189.53,"end":189.67,"playAt":189.5},{"text":"成","at":74,"start":189.73,"end":189.89,"playAt":189.7},{"text":"了","at":75,"start":189.91,"end":189.99,"playAt":189.88},{"text":"游客","at":76,"start":190.05,"end":190.37,"playAt":190.02},{"text":"感兴趣","at":78,"start":190.65,"end":191.23,"playAt":190.62},{"text":"的","at":81,"start":191.27,"end":191.33,"playAt":191.24},{"text":"地方","at":82,"start":191.39,"end":191.73,"playAt":191.36},{"text":"旅游","at":85,"start":192.87,"end":193.13,"playAt":192.84},{"text":"指南","at":87,"start":193.17,"end":193.51,"playAt":193.14},{"text":"不仅","at":89,"start":193.79,"end":194.05,"playAt":193.76},{"text":"介绍","at":91,"start":194.11,"end":194.45,"playAt":194.08},{"text":"地理","at":93,"start":194.51,"end":194.69,"playAt":194.48},{"text":"环境","at":95,"start":194.79,"end":195.25,"playAt":194.76},{"text":"风土人情","at":98,"start":195.63,"end":196.37,"playAt":195.6},{"text":"人文特色","at":103,"start":196.91,"end":197.63,"playAt":196.88},{"text":"著名","at":108,"start":198.16,"end":198.47,"playAt":198.13},{"text":"风景","at":110,"start":198.51,"end":198.95,"playAt":198.48},{"text":"还","at":113,"start":199.39,"end":199.51,"playAt":199.36},{"text":"会","at":114,"start":199.55,"end":199.67,"playAt":199.52},{"text":"介绍","at":115,"start":199.69,"end":200.09,"playAt":199.66},{"text":"当地","at":117,"start":200.45,"end":200.73,"playAt":200.42},{"text":"饮食","at":119,"start":200.83,"end":201.25,"playAt":200.8},{"text":"宗教","at":122,"start":201.79,"end":202.25,"playAt":201.76},{"text":"考古","at":125,"start":202.63,"end":202.99,"playAt":202.6},{"text":"新","at":127,"start":203.17,"end":203.33,"playAt":203.14},{"text":"发现","at":128,"start":203.39,"end":203.77,"playAt":203.36},{"text":"等","at":130,"start":203.83,"end":203.99,"playAt":203.8},{"text":"青年旅社","at":132,"start":204.97,"end":205.67,"playAt":204.94},{"text":"经济型","at":137,"start":206.23,"end":206.77,"playAt":206.2},{"text":"酒店","at":140,"start":206.81,"end":207.23,"playAt":206.78},{"text":"当地","at":143,"start":207.89,"end":208.13,"playAt":207.86},{"text":"交通","at":145,"start":208.25,"end":208.63,"playAt":208.22},{"text":"等","at":147,"start":208.67,"end":208.79,"playAt":208.64},{"text":"内容","at":148,"start":208.83,"end":209.17,"playAt":208.8},{"text":"更是","at":150,"start":209.49,"end":209.87,"playAt":209.46},{"text":"必不可少","at":152,"start":210.03,"end":210.81,"playAt":210.0},{"text":"帮助","at":157,"start":212.03,"end":212.27,"playAt":212.0},{"text":"读者","at":159,"start":212.35,"end":212.63,"playAt":212.32},{"text":"选择","at":161,"start":212.99,"end":213.35,"playAt":212.96},{"text":"最佳","at":163,"start":213.69,"end":214.09,"playAt":213.66},{"text":"旅游","at":165,"start":214.25,"end":214.51,"playAt":214.22},{"text":"时间","at":167,"start":214.61,"end":214.99,"playAt":214.58},{"text":"甚至","at":170,"start":215.53,"end":215.81,"playAt":215.5},{"text":"为","at":172,"start":215.87,"end":215.99,"playAt":215.84},{"text":"游客","at":173,"start":216.03,"end":216.37,"playAt":216.0},{"text":"提供","at":175,"start":216.73,"end":217.09,"playAt":216.7},{"text":"经费","at":177,"start":217.23,"end":217.65,"playAt":217.2},{"text":"预算","at":179,"start":217.73,"end":218.13,"playAt":217.7},{"text":"方面","at":181,"start":218.19,"end":218.49,"playAt":218.16},{"text":"的","at":183,"start":218.51,"end":218.57,"playAt":218.48},{"text":"信息","at":184,"start":218.63,"end":218.95,"playAt":218.6},{"text":"旅游","at":187,"start":219.77,"end":220.05,"playAt":219.74},{"text":"指南","at":189,"start":220.11,"end":220.47,"playAt":220.08},{"text":"绝对","at":191,"start":220.77,"end":221.17,"playAt":220.74},{"text":"是","at":193,"start":221.27,"end":221.39,"playAt":221.24},{"text":"游客","at":194,"start":221.67,"end":222.01,"playAt":221.64},{"text":"的","at":196,"start":222.07,"end":222.13,"playAt":222.04},{"text":"好","at":197,"start":222.19,"end":222.35,"playAt":222.16},{"text":"参谋","at":198,"start":222.39,"end":222.84,"playAt":222.36}],[{"text":"如今","at":0,"start":224.99,"end":225.35,"playAt":224.96},{"text":"繁体字","at":3,"start":225.83,"end":226.41,"playAt":225.8},{"text":"简体字","at":7,"start":226.79,"end":227.39,"playAt":226.76},{"text":"旅游","at":10,"start":227.67,"end":227.99,"playAt":227.64},{"text":"网站","at":12,"start":228.05,"end":228.39,"playAt":228.02},{"text":"的","at":14,"start":228.41,"end":228.45,"playAt":228.38},{"text":"开通","at":15,"start":228.49,"end":228.91,"playAt":228.46},{"text":"更","at":18,"start":229.51,"end":229.67,"playAt":229.48},{"text":"大","at":19,"start":229.71,"end":229.79,"playAt":229.68},{"text":"范围","at":20,"start":229.89,"end":230.21,"playAt":229.86},{"text":"地","at":22,"start":230.25,"end":230.33,"playAt":230.22},{"text":"方便","at":23,"start":230.63,"end":230.99,"playAt":230.6},{"text":"了","at":25,"start":231.01,"end":231.07,"playAt":230.98},{"text":"游客","at":26,"start":231.13,"end":231.45,"playAt":231.1},{"text":"卫星","at":29,"start":232.69,"end":233.01,"playAt":232.66},{"text":"导航","at":31,"start":233.05,"end":233.37,"playAt":233.02},{"text":"系统","at":33,"start":233.41,"end":233.67,"playAt":233.38},{"text":"的","at":35,"start":233.69,"end":233.75,"playAt":233.66},{"text":"广泛","at":36,"start":233.79,"end":234.13,"playAt":233.76},{"text":"应用","at":38,"start":234.17,"end":234.55,"playAt":234.14},{"text":"使得","at":41,"start":234.99,"end":235.19,"playAt":234.96},{"text":"人们","at":43,"start":235.25,"end":235.51,"playAt":235.22},{"text":"不管","at":45,"start":235.79,"end":236.15,"playAt":235.76},{"text":"走","at":47,"start":236.23,"end":236.39,"playAt":236.2},{"text":"到","at":48,"start":236.41,"end":236.55,"playAt":236.38},{"text":"哪儿","at":49,"start":236.57,"end":236.65,"playAt":236.54},{"text":"都","at":52,"start":237.17,"end":237.31,"playAt":237.14},{"text":"犹如","at":53,"start":237.37,"end":237.67,"playAt":237.34},{"text":"有","at":55,"start":237.99,"end":238.09,"playAt":237.96},{"text":"位","at":56,"start":238.13,"end":238.25,"playAt":238.1},{"text":"随身","at":57,"start":238.33,"end":238.69,"playAt":238.3},{"text":"的","at":59,"start":238.73,"end":238.77,"playAt":238.7},{"text":"向导","at":60,"start":238.83,"end":239.29,"playAt":238.8},{"text":"说","at":63,"start":240.29,"end":240.39,"playAt":240.26},{"text":"得","at":64,"start":240.45,"end":240.51,"playAt":240.42},{"text":"夸张","at":65,"start":240.55,"end":240.89,"playAt":240.52},{"text":"点儿","at":67,"start":240.93,"end":241.07,"playAt":240.9},{"text":"到","at":70,"start":241.65,"end":241.79,"playAt":241.62},{"text":"汽车","at":71,"start":241.85,"end":242.13,"playAt":241.82},{"text":"租赁","at":73,"start":242.21,"end":242.47,"playAt":242.18},{"text":"公司","at":75,"start":242.51,"end":242.85,"playAt":242.48},{"text":"租","at":77,"start":243.19,"end":243.29,"playAt":243.16},{"text":"上","at":78,"start":243.39,"end":243.495,"playAt":243.36},{"text":"辆","at":79,"start":243.495,"end":243.62,"playAt":243.465},{"text":"汽车","at":80,"start":243.67,"end":243.97,"playAt":243.64},{"text":"带上","at":83,"start":244.57,"end":244.91,"playAt":244.54},{"text":"顶","at":85,"start":244.93,"end":245.07,"playAt":244.9},{"text":"帐篷","at":86,"start":245.13,"end":245.61,"playAt":245.1},{"text":"就算","at":89,"start":246.11,"end":246.49,"playAt":246.08},{"text":"走","at":91,"start":246.75,"end":246.87,"playAt":246.72},{"text":"到","at":92,"start":246.89,"end":247.01,"playAt":246.86},{"text":"天边","at":93,"start":247.05,"end":247.45,"playAt":247.02},{"text":"你","at":96,"start":248.03,"end":248.15,"playAt":248.0},{"text":"都","at":97,"start":248.33,"end":248.47,"playAt":248.3},{"text":"不用","at":98,"start":248.57,"end":248.93,"playAt":248.54},{"text":"发愁","at":100,"start":248.97,"end":249.46,"playAt":248.94}]]</script>
 <script id="sgk11-word-follow">
 (()=>{'use strict';
  const root=document.getElementById('sgk-listen-app');
@@ -3199,7 +3238,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
  }return html+enc(zh.slice(pos));}
  function cueIndex(seconds,arr){let lo=0,hi=arr.length-1,idx=-1;while(lo<=hi){const m=(lo+hi)>>1;
   if(arr[m].start<=seconds){idx=m;lo=m+1;}else hi=m-1;
- }return idx>=0&&seconds<arr[idx].end+.08?idx:-1;}
+ }return idx>=0&&seconds<arr[idx].end+.20?idx:-1;}
  function sync(force=false){const n=getParagraph(),arr=cues[n]||[];
   if(lastPara!==n){clear();lastPara=n;}
   const i=audio.paused&&!force?-1:cueIndex(audio.currentTime,arr);
@@ -3227,7 +3266,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
    // when the saved word cue no longer fits a manually edited boundary.
    const validation=window.sgkDirectWordPlayback?.validate(para,entry);
    if(validation!==true){status.textContent=validation||'Không thể xác nhận mốc của từ trong khổ này.';return;}
-   const target=Number(entry.start),request=++wordJumpSerial;
+   const target=Math.max(0,Number(entry.playAt??(entry.start-.03))),request=++wordJumpSerial;
    window.sgkDirectWordPlayback?.begin();
    let seekDone=false;
    const jump=()=>{
@@ -3271,7 +3310,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
   const data=JSON.parse($('lessonData').textContent);
   const defaultMap=JSON.parse($('sl-listen-map').textContent);
   const transcript=data.paragraphs;
-  const storageId='sgk-thuong-listen-bai13-v2';
+  const storageId='sgk-thuong-listen-bai13-v3';
   const trackDefs=Array.isArray(defaultMap.tracks)&&defaultMap.tracks.length?defaultMap.tracks:[{id:(defaultMap.segments[0]&&defaultMap.segments[0].track)||'11-1'}];
   const trackHint=trackDefs.map(t=>t.id+'.mp3').join(', ');
   const lessonLabel='Bài 13';
@@ -3520,7 +3559,7 @@ pop.addEventListener('pointercancel',completePopupDrag);
     title.textContent='Bài 13 · Chọn phần học';listenMenu.appendChild(title);
     const current=document.createElement('button');current.type='button';current.className='sl-menu-current';
     current.setAttribute('role','menuitem');current.setAttribute('aria-current','page');
-    current.innerHTML='<span class="v10-menu-zh">听写</span><span class="v10-menu-main"><strong>Nghe – chép</strong><small>Đang học · 7 khổ</small></span>';
+    current.innerHTML='<span class="v10-menu-zh">听写</span><span class="v10-menu-main"><strong>Nghe – chép</strong><small>Đang học · 8 đoạn</small></span>';
     current.addEventListener('click',()=>setListenMenu(false));listenMenu.appendChild(current);
     if(source){for(const originalButton of source.querySelectorAll('[data-open-section]')){
       const item=originalButton.cloneNode(true);item.removeAttribute('aria-current');
@@ -3553,12 +3592,12 @@ pop.addEventListener('pointercancel',completePopupDrag);
   divider.addEventListener('pointermove',e=>{if(!drag)return;const box=$('sl-divider').parentElement.getBoundingClientRect();let width=Math.max(315,Math.min(box.width-327,e.clientX-box.left));app.style.setProperty('--sl-left',width+'px')});
   divider.addEventListener('pointerup',()=>{drag=false});divider.addEventListener('pointercancel',()=>{drag=false});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('sl-timeline-overlay').hidden)editTimeline(false)});
-  getSaved();newNav();$('sl-edit-timeline').textContent='Nhập / sửa timeline '+segments.length+' khổ';setStatus('Chưa có MP3 hoặc timeline HSK6; có thể tải MP3 và TXT trong ⋯.');select(0);openTrans(false);document.body.classList.add('sgk-listening-mode');
+  getSaved();newNav();$('sl-edit-timeline').textContent='Nhập / sửa timeline '+segments.length+' khổ';setStatus('Chưa có MP3 hoặc timeline HSK6; có thể tải MP3 và TXT trong ⋯.');select(0);openTrans(true);document.body.classList.add('sgk-listening-mode');
   // Restore any previously imported MP3 for the first visible segment without prompting.
   // Packaged MP3; single SGK audio element, no duplicate stream.
   const packaged=trackDefs[0]?.path;
   if(packaged){
-    aud.src=packaged;aud.dataset.trackId=trackDefs[0].id;aud.preload='auto';aud.load();
+    aud.dataset.trackId=trackDefs[0].id;aud.preload='auto';if(aud.getAttribute('src')!==packaged){aud.src=packaged;aud.load();}
     sourceReady=true;setStatus('MP3 sẵn có: '+trackDefs[0].id+' · bấm chữ Hán để nghe');
     aud.addEventListener('loadedmetadata',updateClock,{once:true});
     aud.addEventListener('error',()=>{sourceReady=false;setStatus('Không tìm thấy '+packaged+'. Kiểm tra thư mục audio, hoặc nhập MP3 ở ⋯.');});
@@ -4214,5 +4253,98 @@ html body .workspace #split.vocab-open .pane-glossary .selected-note:not([hidden
 })();</script>
 <script data-hsk6-hidden-audio-stop="v1">
 (function(){const button=document.getElementById('sl-stop-hidden-audio');if(button)button.addEventListener('click',()=>window.sgkPlayback?.pause());})();
-</script><script src="../../../hsk6-search-target.js" defer></script></body>
+</script>
+<style id="sgk-b13-reader-audio-style">
+html body #reader .reader-audio-word {
+  cursor:text!important; background:transparent!important; color:inherit!important;
+  border:0!important; box-shadow:none!important; text-decoration:none!important;
+}
+html body #reader .reader-audio-word.reader-audio-current {
+  text-decoration:underline solid currentColor 1px!important;
+  text-decoration-thickness:1px!important; text-underline-offset:3px!important;
+}
+</style>
+<script id="sgk-b13-reader-audio">
+(()=>{
+  'use strict';
+  const reader=document.getElementById('reader'),audio=document.getElementById('sl-audio');
+  const cues=JSON.parse(document.getElementById('sgk11-word-cues').textContent);
+  if(!reader||!audio)return;
+  let current=null,frame=0,serial=0,lastPaint=0;
+  function decorate(){
+    for(const para of reader.querySelectorAll('.para[data-para]')){
+      const n=Number(para.dataset.para)-1,words=cues[n]||[];
+      let offset=0;
+      for(const line of para.querySelectorAll('.para-grid .zh')){
+        if(line.dataset.audioDecorated){offset+=line.textContent.length;continue;}
+        const text=line.textContent,limit=offset+text.length,frag=document.createDocumentFragment();
+        let pos=offset;
+        words.forEach((word,i)=>{
+          const a=Math.max(offset,word.at),b=Math.min(limit,word.at+word.text.length);
+          if(a>=b)return;
+          if(a>pos)frag.append(document.createTextNode(text.slice(pos-offset,a-offset)));
+          const span=document.createElement('span');
+          span.className='reader-audio-word';span.dataset.paraIndex=String(n);span.dataset.wordIndex=String(i);
+          span.setAttribute('role','button');span.tabIndex=0;
+          span.setAttribute('aria-label','Phát từ '+word.text);
+          span.textContent=text.slice(a-offset,b-offset);frag.append(span);pos=b;
+        });
+        if(pos<limit)frag.append(document.createTextNode(text.slice(pos-offset)));
+        line.replaceChildren(frag);line.dataset.audioDecorated='1';offset=limit;
+      }
+    }
+  }
+  function clear(){
+    if(current){current.classList.remove('reader-audio-current');current=null;}
+  }
+  function paint(){
+    if(audio.paused){clear();return;}
+    const time=audio.currentTime;
+    let found=null;
+    for(const word of reader.querySelectorAll('.reader-audio-word')){
+      const cue=cues[Number(word.dataset.paraIndex)]?.[Number(word.dataset.wordIndex)];
+      if(cue&&time>=cue.start&&time<cue.end+.20)found=word;
+      if(found&&found.dataset.paraIndex!==word.dataset.paraIndex)break;
+    }
+    if(found!==current){clear();current=found;if(current)current.classList.add('reader-audio-current');}
+  }
+  function tick(t){
+    if(audio.paused){frame=0;clear();return;}
+    if(t-lastPaint>48){lastPaint=t;paint();}
+    frame=requestAnimationFrame(tick);
+  }
+  function start(){if(!frame){lastPaint=0;frame=requestAnimationFrame(tick);}paint();}
+  function stop(){serial++;if(frame)cancelAnimationFrame(frame);frame=0;clear();}
+  function play(span){
+    const cue=cues[Number(span.dataset.paraIndex)]?.[Number(span.dataset.wordIndex)];
+    if(!cue||!Number.isFinite(cue.playAt))return;
+    const ticket=++serial,target=Math.max(0,cue.playAt);
+    window.sgkDirectWordPlayback?.begin();
+    const seek=()=>{if(ticket===serial){try{audio.currentTime=target;paint();}catch(_){}}};
+    if(audio.readyState>=1)seek();
+    else audio.addEventListener('loadedmetadata',seek,{once:true});
+    try{
+      Promise.resolve(audio.play()).then(()=>{if(ticket===serial)start();}).catch(err=>{
+        const status=document.getElementById('sl-audio-status');
+        if(status)status.textContent='Không phát được MP3: '+err.message;
+      });
+    }catch(_){}
+  }
+  reader.addEventListener('click',e=>{
+    const span=e.target.closest('.reader-audio-word');if(span){e.stopPropagation();play(span);}
+  });
+  reader.addEventListener('keydown',e=>{
+    const span=e.target.closest('.reader-audio-word');
+    if(span&&(e.key==='Enter'||e.key===' ')){e.preventDefault();span.click();}
+  });
+  audio.addEventListener('play',start);audio.addEventListener('pause',stop);
+  audio.addEventListener('ended',stop);audio.addEventListener('sgk-audio-stop',stop);
+  audio.addEventListener('seeked',paint);
+  decorate();
+  new MutationObserver(records=>{
+    if(records.some(r=>Array.from(r.addedNodes).some(n=>n.nodeType===1&&(n.matches?.('.para')||n.querySelector?.('.para')))))decorate();
+  }).observe(reader,{childList:true});
+})();
+</script>
+<script src="../../../hsk6-search-target.js" defer></script></body>
 </html>
