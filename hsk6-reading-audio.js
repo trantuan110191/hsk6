@@ -9,7 +9,100 @@
   const cues = data("sgk11-word-cues");
   if (!lesson?.paragraphs || !map?.segments || !Array.isArray(cues)) return;
 
+  // Use the same edited timeline as the original listening panel, if present.
+  const playbackScript = [...document.querySelectorAll("script:not([src]):not([type])")]
+    .find(s => s.textContent.includes("window.sgkPlayback="));
+  const storageId = playbackScript?.textContent.match(/\bconst storageId\s*=\s*['"]([^'"]+)['"]/u)?.[1];
+  function timeline() {
+    let segments = map.segments;
+    try {
+      const saved = storageId && JSON.parse(localStorage.getItem(storageId + "-timeline") || "null");
+      if (Array.isArray(saved) && saved.length === segments.length &&
+          saved.every(s => Number.isFinite(s.start) && Number.isFinite(s.end) && s.end > s.start)) segments = saved;
+    } catch (_) {}
+    return segments.length === lesson.paragraphs.length && segments.every((s, i) =>
+      Number.isFinite(s.start) && Number.isFinite(s.end) && s.start >= 0 && s.end > s.start &&
+      (!i || s.start >= segments[i - 1].end)) ? segments : null;
+  }
+
+  // The original word player can continue past a paragraph without selecting
+  // the next one. Reuse its own navigation and playback controls to keep them aligned.
+  function followListening() {
+    const media = document.getElementById("sl-audio");
+    const nav = document.getElementById("sl-paging");
+    if (!media || !nav) return;
+    let segments, index = -1, following = false, advancing = false, frame = 0, transition = 0;
+    function cancel() {
+      transition++;
+      following = false;
+      advancing = false;
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+    }
+    function tick() {
+      frame = 0;
+      check();
+      if (following && !advancing && !media.paused) frame = requestAnimationFrame(tick);
+    }
+    function check() {
+      if (!following || advancing || !document.body.classList.contains("sgk-listening-mode")) return;
+      if (document.getElementById("sl-loop")?.checked) { cancel(); return; }
+      const part = segments?.[index];
+      if (!part || media.currentTime < part.end - 0.015) return;
+      const buttons = [...nav.querySelectorAll("button")];
+      let next = index + 1;
+      // A background tab may have passed more than one boundary.
+      while (next < segments.length && segments[next].track === part.track &&
+             media.currentTime >= segments[next].end) next++;
+      if (next >= segments.length || !buttons[next] || !window.sgkPlayback) {
+        cancel();
+        window.sgkPlayback?.pause();
+        return;
+      }
+      const target = segments[next];
+      const resumeAt = target.track === part.track ? Math.max(target.start, media.currentTime) : target.start;
+      advancing = true;
+      const ticket = ++transition;
+      buttons[next].click();
+      index = next;
+      Promise.resolve(window.sgkPlayback.seekAndPlay(resumeAt)).then(ok => {
+        if (ticket !== transition) return;
+        advancing = false;
+        if (!ok) { cancel(); return; }
+        if (following && !frame) frame = requestAnimationFrame(tick);
+      }).catch(() => { if (ticket === transition) cancel(); });
+    }
+    media.addEventListener("play", () => {
+      if (advancing) return;
+      if (document.getElementById("sl-loop")?.checked) { cancel(); return; }
+      segments = timeline();
+      index = [...nav.querySelectorAll("button")].findIndex(b => b.getAttribute("aria-current") === "true");
+      if (!segments || index < 0) { cancel(); return; }
+      following = true;
+      if (!frame) frame = requestAnimationFrame(tick);
+    });
+    media.addEventListener("timeupdate", check);
+    media.addEventListener("pause", () => {
+      if (!media.paused || advancing || !following) return;
+      if (segments?.[index] && media.currentTime >= segments[index].end - 0.06) check();
+      else cancel();
+    });
+    media.addEventListener("ended", cancel);
+    media.addEventListener("sgk-audio-stop", () => { if (!advancing) cancel(); });
+    document.addEventListener("click", event => {
+      if (!event.isTrusted || !(event.target instanceof Element)) return;
+      if (event.target.closest("#sl-stop, #sl-prev, #sl-next, #sl-paging button, #sl-original, #sl-study") ||
+          (event.target.closest("#sl-play") && !media.paused)) cancel();
+    }, true);
+    document.addEventListener("change", event => {
+      if (event.target.id === "sl-loop" && event.target.checked) cancel();
+    });
+    window.addEventListener("pagehide", cancel);
+  }
+  followListening();
+
   let audio, control, label, frame = 0, end = null, request = 0, active = false;
+  let readerSegments, readerIndex = -1;
   function makeControl() {
     if (control) return;
     const style = document.createElement("style");
@@ -38,14 +131,34 @@
     request++;
     active = false;
     end = null;
+    readerIndex = -1;
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     audio?.pause();
     if (control) control.hidden = true;
   }
+  function showReaderParagraph(i) {
+    const step = document.querySelector(`#steps [data-step="${i + 1}"]`);
+    if (step && step.getAttribute("aria-current") !== "step") step.click();
+  }
+  function advanceReader() {
+    if (audio.ended) { stop(); return; }
+    if (end === null || audio.currentTime < end) return;
+    let next = readerIndex + 1;
+    while (readerSegments?.[next] && audio.currentTime >= readerSegments[next].end) next++;
+    const part = readerSegments?.[next];
+    const current = readerSegments?.[readerIndex];
+    if (!part || !current || part.track !== current.track) { stop(); return; }
+    readerIndex = next;
+    end = part.end;
+    showReaderParagraph(next);
+    label.textContent = `Đang phát khổ ${next + 1}`;
+  }
   function checkEnd() {
+    frame = 0;
     if (!active) return;
-    if (audio.ended || (end !== null && audio.currentTime >= end)) { stop(); return; }
+    advanceReader();
+    if (!active) return;
     frame = requestAnimationFrame(checkEnd);
   }
   function fail(ticket) {
@@ -71,7 +184,8 @@
   window.hsk6PlayReadingAudio = (cell, index) => {
     const para = cell.closest(".para");
     const i = Number(para?.dataset.para) - 1;
-    const paragraph = lesson.paragraphs[i], segment = map.segments[i];
+    const paragraph = lesson.paragraphs[i], savedSegments = timeline();
+    const segment = (savedSegments || map.segments)[i];
     if (!paragraph || !segment) return;
     const offset = paragraphOffset(cell, paragraph);
     const position = offset === null ? -1 : offset + index;
@@ -91,12 +205,15 @@
       audio.hidden = true;
       document.body.append(audio);
       audio.addEventListener("timeupdate", () => {
-        if (active && end !== null && audio.currentTime >= end) stop();
+        if (active) advanceReader();
       });
       audio.addEventListener("ended", stop);
     }
     stop();
     const ticket = request;
+    readerSegments = savedSegments;
+    readerIndex = i;
+    showReaderParagraph(i);
     makeControl();
     label.textContent = validCue ? `Đang phát từ ${cue.text}` : timed ?
       `Phát từ đầu khổ ${i + 1} (chưa có mốc từng từ)` : "Phát từ đầu MP3 (chưa có mốc)";
@@ -119,7 +236,8 @@
     if (active && event.target instanceof HTMLMediaElement && event.target !== audio) stop();
   }, true);
   document.addEventListener("click", event => {
-    if (active && event.target instanceof Element && event.target.closest("button, a") && !control?.contains(event.target)) stop();
+    if (active && event.isTrusted && event.target instanceof Element &&
+        event.target.closest("button, a") && !control?.contains(event.target)) stop();
   }, true);
   document.addEventListener("keydown", event => { if (active && event.key === "Escape") stop(); });
   window.addEventListener("pagehide", stop);
