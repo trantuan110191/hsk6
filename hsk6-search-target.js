@@ -12,6 +12,32 @@
   }
 })();
 
+// Switching questions replaces the transcript table but keeps its zoom label.
+// Reapply the displayed scale to the new cells before the next paint.
+(() => {
+  const pane = document.getElementById("im-transcript-pane");
+  const body = pane?.querySelector(".im-transcript-body");
+  const label = document.getElementById("im-trans-scale-label");
+  if (!body || !label) return;
+
+  function applyTranscriptZoom() {
+    const match = label.textContent.trim().match(/^(\d+(?:\.\d+)?)%$/);
+    if (!match) return;
+    const size = 14.2 * Number(match[1]) / 100 + "px";
+    for (const cell of body.querySelectorAll(".tri td")) {
+      if (cell.style.getPropertyValue("font-size") !== size ||
+          cell.style.getPropertyPriority("font-size") !== "important") {
+        cell.style.setProperty("font-size", size, "important");
+      }
+    }
+  }
+
+  const observer = new MutationObserver(applyTranscriptZoom);
+  observer.observe(body, { childList: true, subtree: true });
+  observer.observe(label, { childList: true, characterData: true, subtree: true });
+  applyTranscriptZoom();
+})();
+
 // Place each SGK answer toggle immediately after the Chinese question text.
 (() => {
   const questions = document.getElementById("studyLeft");
