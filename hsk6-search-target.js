@@ -186,6 +186,87 @@
   syncMode();
 })();
 
+// The SBT player pauses when a question is selected. If it was playing,
+// resume through the native Play control after the new cue has been selected.
+(() => {
+  if (!document.getElementById("im-pane") || !document.getElementById("im-audio")) return;
+  let lastMedia = null, playedQuestion = "";
+  const question = () => document.getElementById("im-number")?.textContent.trim() || "";
+  window.sbt12NativeAudio?.audio.addEventListener("play", () => { playedQuestion = question(); });
+  // Older lessons keep preloaded audio elements off the DOM and do not expose
+  // the active player. Track only their play calls; leave playback to the lesson.
+  if (!window.sbt12NativeAudio?.audio) {
+    const nativePlay = HTMLMediaElement.prototype.play;
+    const watched = new WeakSet();
+    function reflectPlayback(player) {
+      if (lastMedia !== player) return;
+      const button = document.getElementById("im-play");
+      if (!button) return;
+      const playing = !player.paused && !player.ended;
+      const glyph = playing
+        ? '<span class="im-glyph im-pause-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="4.6" width="4.2" height="17.8" rx=".6"/><rect x="13.8" y="4.6" width="4.2" height="17.8" rx=".6"/></svg></span>'
+        : '<span class="im-glyph im-play-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.1 3.7 19.2 12 6.1 20.3Z"/></svg></span>';
+      if (!button.querySelector(playing ? ".im-pause-glyph" : ".im-play-glyph")) button.innerHTML = glyph;
+      button.setAttribute("aria-label", playing ? "Tạm dừng MP3" : "Phát MP3");
+    }
+    HTMLMediaElement.prototype.play = function (...args) {
+      if (this instanceof HTMLAudioElement && (this.id === "im-audio" || (!this.isConnected && this.src))) {
+        lastMedia = this;
+        playedQuestion = question();
+        if (!watched.has(this)) {
+          watched.add(this);
+          for (const event of ["play", "pause", "ended"]) this.addEventListener(event, () => reflectPlayback(this));
+        }
+      }
+      return nativePlay.apply(this, args);
+    };
+  }
+  const media = () => window.sbt12NativeAudio?.audio || lastMedia;
+  const navigation = "#v10-global-nav .v10-qbtn, #v13-bottom-dock .v13-num, " +
+    "#v13-bottom-dock .v13-arrow, #im-prev, #im-next";
+  const requests = new WeakMap();
+  let serial = 0, timer = 0, pending = false;
+
+  function reachedCueEnd(player) {
+    if (!playedQuestion || playedQuestion !== question()) return false;
+    const text = document.getElementById("im-end-time")?.textContent.trim();
+    if (!text || !/^\d+(?::\d+)*(?:\.\d+)?$/.test(text)) return false;
+    const end = text.split(":").reduce((total, part) => total * 60 + Number(part), 0);
+    return end > 0 && player.currentTime >= end - 0.15;
+  }
+  function resume(ticket) {
+    if (!pending || ticket !== serial) return;
+    pending = false;
+    clearTimeout(timer);
+    const button = document.getElementById("im-play");
+    if (!document.body.classList.contains("im-active") || !button || button.disabled) return;
+    if (media() && !media().paused && !media().ended) return;
+    button.click();
+  }
+  document.addEventListener("click", event => {
+    if (!(event.target instanceof Element)) return;
+    if (event.target.closest("#im-play, #im-stop")) {
+      pending = false;
+      serial++;
+      clearTimeout(timer);
+      return;
+    }
+    if (!event.target.closest(navigation)) return;
+    const player = media();
+    if (!pending && (!player || (player.paused && !reachedCueEnd(player)))) return;
+    pending = true;
+    const ticket = ++serial;
+    requests.set(event, ticket);
+    clearTimeout(timer);
+    // Also covers controls whose click handler stops propagation.
+    timer = setTimeout(() => resume(ticket), 0);
+  }, true);
+  document.addEventListener("click", event => {
+    const ticket = requests.get(event);
+    if (ticket) queueMicrotask(() => resume(ticket));
+  });
+})();
+
 // Switching questions replaces the transcript table but keeps its zoom label.
 // Reapply the displayed scale to the new cells before the next paint.
 (() => {
