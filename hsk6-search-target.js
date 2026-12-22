@@ -276,7 +276,13 @@
   `;
   document.head.append(style);
 
-  let zoom = 100;
+  // Some lessons initialize a native CSS scale from storage. Measure at 100%
+  // before applying our scale so it is never multiplied twice.
+  const root = document.documentElement;
+  if (root.style.getPropertyValue("--im-source-scale")) {
+    root.style.setProperty("--im-source-scale", "1");
+  }
+  let zoom = 150;
   const sizes = new WeakMap();
   function applyZoom() {
     if (zoom !== 100) {
@@ -303,16 +309,56 @@
       if (button.dataset.zoom === "0") button.textContent = `${zoom}%`;
     }
   }
-  for (const button of buttons) {
-    button.onclick = () => {
-      const step = Number(button.dataset.zoom);
-      zoom = step ? Math.max(70, Math.min(180, zoom + step * 10)) : 100;
-      applyZoom();
-    };
-  }
+  tools.addEventListener("click", event => {
+    const button = event.target.closest("button[data-zoom]");
+    if (!button || !tools.contains(button)) return;
+    // Prevent the lesson's delegated handler from applying a second scale.
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    const step = Number(button.dataset.zoom);
+    zoom = step ? Math.max(70, Math.min(180, zoom + step * 10)) : 100;
+    applyZoom();
+  }, true);
   new MutationObserver(() => {
     if (zoom !== 100) applyZoom();
   }).observe(reader, { childList: true, subtree: true });
+  applyZoom();
+})();
+
+// Listening transcripts and answer panes have separate native zoom controls.
+// Initialize both once, including lessons that create the controls at runtime.
+(() => {
+  if (!document.getElementById("im-pane")) return;
+  const initialized = new Set();
+
+  function setDefault(name, label, minus, plus) {
+    if (initialized.has(name) || !label || !minus || !plus) return;
+    const value = () => Number(label.textContent.trim().replace("%", ""));
+    for (let i = 0; i < 12 && value() !== 150; i++) {
+      const current = value();
+      if (!Number.isFinite(current)) break;
+      (current < 150 ? plus : minus).click();
+      if (value() === current) break;
+    }
+    if (value() === 150) initialized.add(name);
+  }
+
+  function initialize() {
+    const transcript = document.getElementById("im-trans-scale-label");
+    const actions = transcript?.parentElement;
+    setDefault("transcript", transcript,
+      actions?.querySelector('[title="Giảm chữ transcript"]'),
+      actions?.querySelector('[title="Tăng chữ transcript"]'));
+    setDefault("answers", document.getElementById("im-quiz-scale-label"),
+      document.getElementById("im-font-down"), document.getElementById("im-font-up"));
+    return initialized.size === 2;
+  }
+
+  if (initialize()) return;
+  const observer = new MutationObserver(() => {
+    if (initialize()) observer.disconnect();
+  });
+  observer.observe(document.body, { childList: true, subtree: true });
 })();
 
 (() => {
