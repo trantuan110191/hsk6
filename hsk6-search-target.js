@@ -12,6 +12,180 @@
   }
 })();
 
+// Start listening with the audio panel collapsed and only Chinese visible.
+// Use the lesson's own controls so its layout and playback state stay in sync.
+(() => {
+  const body = document.body;
+  const sgk = document.getElementById("sgk-listen-app");
+  if (sgk) {
+    let initialized = false;
+    function applySgkDefault() {
+      if (initialized || !body.classList.contains("sgk-listening-mode")) return;
+      initialized = true;
+      const zh = document.getElementById("sl-zh");
+      const en = document.getElementById("sl-en");
+      const vi = document.getElementById("sl-vi");
+      if (zh && en && vi) {
+        zh.checked = true;
+        en.checked = vi.checked = false;
+        zh.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+      document.getElementById("sl-hide-audio")?.click();
+    }
+    new MutationObserver(applySgkDefault).observe(body, { attributes: true, attributeFilter: ["class"] });
+    applySgkDefault();
+    return;
+  }
+
+  const languages = [...document.querySelectorAll("#langPanel input[data-lang]")];
+  if (!document.getElementById("im-pane") || languages.length !== 3) return;
+
+  // Some SBT layouts only collapse Audio through question 14. Keep the same
+  // behavior for the shared listening passage in questions 15-17 as well.
+  const hide12 = document.getElementById("sbt12-hide-audio");
+  const show12 = document.getElementById("sbt12-show-audio");
+  const actions = document.querySelector("#im-transcript-pane .im-transcript-actions");
+  const nav = document.getElementById("v10-global-nav");
+  let syncFallback = () => {};
+  if (hide12 && show12 && actions && nav) {
+    const style = document.createElement("style");
+    style.textContent = `
+      body.im-active.im-transcript-open.hsk6-sbt-compact #study23to28 .study-long-source,
+      body.im-active.im-transcript-open.hsk6-sbt-compact #study23to28 .im-divide-one { display:none!important; }
+      body.im-active.im-transcript-open.hsk6-sbt-compact #v10-fixed-area #study23to28.study-long {
+        display:grid!important; grid-template-columns:minmax(0,var(--hsk6-listen-width,50%)) 10px minmax(0,1fr)!important;
+        grid-template-rows:minmax(0,1fr)!important;
+      }
+      body.hsk6-sbt-compact #study23to28 #im-transcript-pane { grid-column:1!important; grid-row:1!important; }
+      body.hsk6-sbt-compact #study23to28 .im-divide-two { grid-column:2!important; grid-row:1!important; cursor:col-resize!important; }
+      body.hsk6-sbt-compact #study23to28 .study-long-quiz { grid-column:3!important; grid-row:1!important; }
+      @media(max-width:620px) {
+        body.im-active.im-transcript-open.hsk6-sbt-compact #v10-fixed-area #study23to28.study-long {
+          grid-template-columns:minmax(0,1fr)!important;
+          grid-template-rows:minmax(0,var(--hsk6-listen-width,50%)) 9px minmax(0,1fr)!important;
+        }
+        body.hsk6-sbt-compact #study23to28 .im-divide-two { grid-column:1!important; grid-row:2!important; cursor:row-resize!important; }
+        body.hsk6-sbt-compact #study23to28 .study-long-quiz { grid-column:1!important; grid-row:3!important; }
+      }
+      #hsk6-listen-show-audio { display:inline-flex; align-items:center; flex:none; white-space:nowrap;
+        padding:4px 7px; border:1px solid var(--hsk-line,#ddd); border-radius:6px;
+        background:var(--hsk-paper,#fff); color:var(--hsk-ink,#444); font:inherit; cursor:pointer; }
+      #hsk6-listen-show-audio[hidden] { display:none!important; }
+    `;
+    document.head.append(style);
+    const show = document.createElement("button");
+    show.id = "hsk6-listen-show-audio";
+    show.type = "button";
+    show.textContent = "Hiện Audio";
+    show.hidden = true;
+    actions.prepend(show);
+    let collapsed = true;
+    syncFallback = () => {
+      const question = Number(nav.querySelector('.v10-qbtn[aria-current="true"]')?.dataset.q || 0);
+      const compact = collapsed && question >= 15 && question <= 17 &&
+        body.classList.contains("im-active") && body.classList.contains("im-transcript-open");
+      if (body.classList.contains("hsk6-sbt-compact") !== compact) body.classList.toggle("hsk6-sbt-compact", compact);
+      show.hidden = !compact;
+    };
+    hide12.addEventListener("click", () => { collapsed = true; syncFallback(); });
+    show12.addEventListener("click", () => { collapsed = false; syncFallback(); });
+    show.addEventListener("click", () => show12.click());
+    const desk = document.getElementById("study23to28");
+    const divider = desk?.querySelector(".im-transcript-divider.im-divide-two");
+    if (divider) {
+      let pointer = null, width = 50;
+      function resize(value) {
+        width = Math.min(76, Math.max(24, value));
+        desk.style.setProperty("--hsk6-listen-width", width + "%");
+        divider.setAttribute("aria-valuenow", String(Math.round(width)));
+      }
+      divider.addEventListener("pointerdown", event => {
+        if (!body.classList.contains("hsk6-sbt-compact") || (event.pointerType === "mouse" && event.button !== 0)) return;
+        event.preventDefault(); event.stopImmediatePropagation();
+        pointer = event.pointerId;
+        divider.setPointerCapture(pointer);
+      }, true);
+      divider.addEventListener("pointermove", event => {
+        if (pointer !== event.pointerId) return;
+        event.preventDefault(); event.stopImmediatePropagation();
+        const rect = desk.getBoundingClientRect();
+        const fraction = innerWidth <= 620 ? (event.clientY - rect.top) / rect.height : (event.clientX - rect.left) / rect.width;
+        resize(fraction * 100);
+      }, true);
+      const finish = event => {
+        if (pointer !== event.pointerId) return;
+        event.stopImmediatePropagation();
+        pointer = null;
+      };
+      divider.addEventListener("pointerup", finish, true);
+      divider.addEventListener("pointercancel", finish, true);
+      divider.addEventListener("keydown", event => {
+        if (!body.classList.contains("hsk6-sbt-compact")) return;
+        const step = ["ArrowLeft", "ArrowUp"].includes(event.key) ? -2 : ["ArrowRight", "ArrowDown"].includes(event.key) ? 2 : 0;
+        if (!step) return;
+        event.preventDefault(); event.stopImmediatePropagation();
+        resize(width + step);
+      }, true);
+    }
+    new MutationObserver(syncFallback).observe(nav, { subtree: true, attributes: true, attributeFilter: ["aria-current"] });
+    new MutationObserver(syncFallback).observe(body, { attributes: true, attributeFilter: ["class"] });
+    syncFallback();
+  }
+
+  let listening = null;
+  let listeningLanguages = languages.map(input => input.dataset.lang === "zh");
+  let otherLanguages = languages.map(input => input.checked);
+  const languageKey = [...document.scripts].map(script =>
+    script.textContent.match(/\bconst key\s*=\s*['"]([^'"]+language-choice-v\d+)['"]/)
+  ).find(Boolean)?.[1];
+  // The native selector saves every change globally. Keep listening changes
+  // separate from the reader's saved language preference.
+  for (const input of languages) {
+    let saved;
+    input.addEventListener("change", event => {
+      saved = undefined;
+      if (languageKey && (listening || !event.isTrusted)) {
+        try { saved = localStorage.getItem(languageKey); } catch (_) {}
+      }
+    }, true);
+    input.addEventListener("change", event => {
+      if (saved !== undefined) {
+        try {
+          if (saved === null) localStorage.removeItem(languageKey);
+          else localStorage.setItem(languageKey, saved);
+        } catch (_) {}
+      }
+      if (event.isTrusted) {
+        const values = languages.map(item => item.checked);
+        if (listening) listeningLanguages = values;
+        else otherLanguages = values;
+      }
+    });
+  }
+  function setLanguages(values) {
+    if (languages.every((input, i) => input.checked === values[i])) return;
+    languages.forEach((input, i) => { input.checked = values[i]; });
+    languages[0].dispatchEvent(new Event("change", { bubbles: true }));
+  }
+  function syncMode() {
+    const next = body.classList.contains("im-active");
+    if (next === listening) return;
+    listening = next;
+    if (!next) {
+      setLanguages(otherLanguages);
+      return;
+    }
+    setLanguages(listeningLanguages);
+    const hide = document.getElementById("sbt11-hide-audio") || document.getElementById("sbt12-hide-audio");
+    if (!hide) return;
+    const transcript = document.getElementById("im-transcript-toggle");
+    if (transcript && transcript.getAttribute("aria-pressed") !== "true") transcript.click();
+    hide.click();
+  }
+  new MutationObserver(syncMode).observe(body, { attributes: true, attributeFilter: ["class"] });
+  syncMode();
+})();
+
 // Switching questions replaces the transcript table but keeps its zoom label.
 // Reapply the displayed scale to the new cells before the next paint.
 (() => {
