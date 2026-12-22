@@ -12,6 +12,34 @@
   }
 })();
 
+// Present the complete SGK reading as prose while keeping paragraph IDs for
+// audio, search, and the separate paragraph navigation mode.
+(() => {
+  if (!document.querySelector("#reader") || !document.getElementById("modeBtn")) return;
+  const style = document.createElement("style");
+  style.textContent = `
+    html body #reader .para-top { display:none!important; }
+    html body:has(#modeBtn[aria-pressed="false"]) #readerSubtitle { display:none!important; }
+    html body:has(#modeBtn[aria-pressed="false"]) #reader .para {
+      margin:0!important; padding:0!important; border:0!important; border-radius:0!important;
+      background:transparent!important; box-shadow:none!important; transition:none!important;
+    }
+    html body:has(#modeBtn[aria-pressed="false"]) #reader .para + .para {
+      margin-top:.7em!important;
+    }
+    html body:has(#modeBtn[aria-pressed="false"]) #reader .para-grid:has(> [data-lang="en"][hidden]):has(> [data-lang="vi"][hidden]) {
+      display:inline!important; min-width:0!important; width:auto!important;
+      margin:0!important; padding:0!important; border:0!important;
+    }
+    html body:has(#modeBtn[aria-pressed="false"]) #reader .para-grid:has(> [data-lang="en"][hidden]):has(> [data-lang="vi"][hidden]) > [data-lang="zh"],
+    html body:has(#modeBtn[aria-pressed="false"]) #reader .para-grid:has(> [data-lang="en"][hidden]):has(> [data-lang="vi"][hidden]) > [data-lang="zh"] .zh {
+      display:inline!important; min-width:0!important; width:auto!important;
+      margin:0!important; padding:0!important; border:0!important;
+    }
+  `;
+  document.head.append(style);
+})();
+
 // Start listening with the audio panel collapsed and only Chinese visible.
 // Use the lesson's own controls so its layout and playback state stay in sync.
 (() => {
