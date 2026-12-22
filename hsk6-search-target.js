@@ -267,6 +267,65 @@
   });
 })();
 
+// Numeric text is not included in the Han-character alignment. Use the gap
+// between its adjacent timed words, without changing the saved timeline.
+(() => {
+  const numbers = /[0-9０-９]+(?:[.,，．:：][0-9０-９]+)*[%％‰]?(?:[~～–—/、-][0-9０-９]+(?:[.,，．:：][0-9０-９]+)*[%％‰]?)*/gu;
+  const speech = /[\p{Script=Han}0-9０-９]/u;
+  const withoutSpeaker = text => text.replace(/^[男女]\s*[：:]\s*/, "");
+  function clock(id) {
+    const text = document.getElementById(id)?.textContent.trim();
+    if (!text || !/^\d+(?::\d+)*(?:\.\d+)?$/.test(text)) return NaN;
+    return text.split(":").reduce((total, part) => total * 60 + Number(part), 0);
+  }
+  const validGap = (start, end) => Number.isFinite(start) && Number.isFinite(end) &&
+    end - start >= 0.04 && end - start <= 4;
+
+  const transcript = document.querySelector("#im-transcript-pane .im-transcript-body");
+  if (transcript) {
+    function anchor(nodes, index, direction) {
+      for (let i = index + direction; i >= 0 && i < nodes.length; i += direction) {
+        const node = nodes[i];
+        if (node.nodeType === Node.ELEMENT_NODE && node.matches("[data-track][data-start][data-end]")) return node;
+        if (speech.test(withoutSpeaker(node.textContent))) return null;
+      }
+      return null;
+    }
+    function decorate() {
+      const nodes = [...transcript.querySelectorAll("td.zh")].flatMap(cell => [...cell.childNodes]);
+      nodes.forEach((node, index) => {
+        if (node.nodeType !== Node.TEXT_NODE) return;
+        const text = node.textContent;
+        const matches = [...text.matchAll(numbers)];
+        if (matches.length !== 1) return;
+        const match = matches[0];
+        if (speech.test(withoutSpeaker(text.slice(0, match.index))) || speech.test(text.slice(match.index + match[0].length))) return;
+        const before = anchor(nodes, index, -1), after = anchor(nodes, index, 1);
+        const template = before || after;
+        if (!template || (before && after && before.dataset.track !== after.dataset.track)) return;
+        const start = before ? Number(before.dataset.end) : clock("im-start-time");
+        const end = after ? Number(after.dataset.start) : clock("im-end-time");
+        if (!validGap(start, end)) return;
+        const span = template.cloneNode(false);
+        span.className = [...template.classList].filter(name => !name.endsWith("-active")).join(" ");
+        for (const attr of [...span.attributes]) {
+          if (attr.name !== "class" && !/^data-(?:sbt-bai\d+-word|q|track)$/.test(attr.name)) span.removeAttribute(attr.name);
+        }
+        span.dataset.start = start.toFixed(3);
+        span.dataset.end = end.toFixed(3);
+        span.dataset.seekStart = start.toFixed(3);
+        if (template.hasAttribute("data-play-end")) span.dataset.playEnd = end.toFixed(3);
+        span.textContent = match[0];
+        const fragment = document.createDocumentFragment();
+        fragment.append(text.slice(0, match.index), span, text.slice(match.index + match[0].length));
+        node.replaceWith(fragment);
+      });
+    }
+    new MutationObserver(decorate).observe(transcript, { childList: true, subtree: true });
+    decorate();
+  }
+})();
+
 // Switching questions replaces the transcript table but keeps its zoom label.
 // Reapply the displayed scale to the new cells before the next paint.
 (() => {
