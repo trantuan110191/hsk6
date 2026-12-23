@@ -1,0 +1,732 @@
+{
+  "reading": [
+    [
+      {
+        "zh": "(`任何一个民族的`) **饮食** / (`都`) (`不仅仅`) **为** / **饮食**，**它** / **蕴藏着** / (`这个民族的`) **精神与特征**，**传达着** / (`这个民族的`) **文化传统**。",
+        "vi": "*(Của bất kỳ dân tộc nào)* **ẩm thực** / *(đều)* *(không chỉ)* **là** / **ẩm thực**, **nó** / **ẩn chứa** / *(của dân tộc này)* **tinh thần và đặc trưng**, **truyền tải** / *(của dân tộc này)* **truyền thống văn hóa**",
+        "en": "The cuisine of any ethnic group is more than food alone. It embodies that people’s spirit and characteristics and conveys their cultural traditions.",
+        "natural": "Ẩm thực của bất kỳ dân tộc nào cũng không chỉ đơn thuần là chuyện ăn uống, mà nó ẩn chứa tinh thần cùng đặc trưng của dân tộc đó, truyền tải truyền thống văn hóa của dân tộc ấy."
+      },
+      {
+        "zh": "(`中国的`) **饮食文化** / **历经** / **数千年**，(`始终`) **具有** / **魅力**，**是** / (`因为`) **它** / (`不仅`) **民族特性** / **鲜明**，(`而且`) **善于** / **吸收** / (`不同国家、不同区域、不同民族的`) **优异之处**，(`以至`) **辉煌** (`至今`)。",
+        "vi": "*(Của Trung Quốc)* **văn hóa ẩm thực** / **trải qua** / **hàng nghìn năm**, *(luôn)* **có** / **sức hút**, **là** / *(bởi vì)* **nó** / *(không chỉ)* **đặc tính dân tộc** / **rõ nét**, *(mà còn)* **giỏi** / **tiếp thu** / *(của các quốc gia, khu vực, dân tộc khác nhau)* **điểm ưu tú**, *(đến mức)* **rực rỡ** *(tới nay)*",
+        "en": "Chinese culinary culture has remained captivating through thousands of years because it not only has a distinctive national character but also excels at absorbing the best elements from different countries, regions and peoples, allowing it to flourish to this day.",
+        "natural": "Văn hóa ẩm thực Trung Quốc trải qua hàng nghìn năm mà vẫn luôn giữ được sức hút là bởi nó không chỉ có bản sắc dân tộc rõ nét, mà còn khéo léo tiếp thu những điểm ưu tú của các quốc gia, khu vực và dân tộc khác nhau, để rồi rực rỡ cho đến tận ngày nay."
+      }
+    ],
+    [
+      {
+        "zh": "(`中国文化的`) **核心** / **是** / (`一个`) **“和”字**。",
+        "vi": "*(Của văn hóa Trung Quốc)* **cốt lõi** / **là** / *(một)* **chữ \"Hòa\"**",
+        "en": "At the heart of Chinese culture lies the character “harmony” (和).",
+        "natural": "Cốt lõi của văn hóa Trung Hoa là một chữ \"Hòa\"."
+      },
+      {
+        "zh": "**“和”** / **包含** / **“中和”“和谐”** (`之意`)。",
+        "vi": "**\"Hòa\"** / **bao hàm** / **\"trung hòa\", \"hài hòa\"** *(ý nghĩa)*",
+        "en": "“Harmony” encompasses the meanings of “balance and moderation” and “harmonious coexistence.”",
+        "natural": "Chữ \"Hòa\" bao hàm ý nghĩa \"trung hòa\" và \"hài hòa\"."
+      },
+      {
+        "zh": "(`“中和”的`) **意思** / (`就`) **是** / **折中、调和** / (`性质不同的`) **事物**。",
+        "vi": "*(Của \"trung hòa\")* **ý nghĩa** / *(chính)* **là** / **dung hòa, điều tiết** / *(có tính chất khác nhau)* **sự vật**",
+        "en": "“Balance and moderation” means finding a middle ground and harmonizing things with different qualities.",
+        "natural": "Ý nghĩa của \"trung hòa\" chính là dung hòa, điều tiết những sự vật có tính chất khác nhau."
+      }
+    ],
+    [
+      {
+        "zh": "(`原本`) (`中华饮食中的大量`) **食物** / **来自** / (`辽阔的`) **土地**，(`高山上的`) **飞禽走兽**，(`湖泊、小溪中的一条`) **鱼**，(`丘陵上种植的一棵`) **菜**，(`经过精心构思，巧妙烹饪`)，(`即便`) **仅** / **为** / (`一餐`) **素食**，(`也`) (`可以`) **让** / **你** / (`尽`) **享** / (`人间`) **美味**。",
+        "vi": "*(Vốn dĩ)* *(lượng lớn trong ẩm thực Trung Hoa)* **thực phẩm** / **đến từ** / *(bao la)* **vùng đất**, *(trên núi cao)* **chim bay thú chạy**, *(một con trong hồ nước, khe suối)* **cá**, *(một ngọn trồng trên đồi núi)* **rau**, *(trải qua thiết kế tinh tế, nấu nướng khéo léo)*, *(ngay cả khi)* **chỉ** / **là** / *(một bữa)* **món chay**, *(cũng)* *(có thể)* **giúp** / **bạn** / *(tận)* **hưởng** / *(nhân gian)* **mỹ vị**",
+        "en": "Originally, much of the food in Chinese cuisine came from its vast land: birds and animals in the mountains, fish in lakes and streams, and vegetables grown on hillsides. With thoughtful planning and skillful cooking, even a simple vegetarian meal can let you savor the finest delicacies of the world.",
+        "natural": "Vốn dĩ lượng lớn thực phẩm trong ẩm thực Trung Hoa đến từ vùng đất bao la rộng lớn: chim bay thú chạy trên núi cao, một con cá dưới hồ nước hay khe suối, một ngọn rau trồng trên vùng đồi núi; trải qua sự thiết kế tinh tế và chế biến khéo léo, ngay cả khi chỉ là một bữa cơm chay cũng có thể giúp bạn thưởng thức trọn vẹn mỹ vị nhân gian."
+      },
+      {
+        "zh": "(`汉唐以后`)，(`中亚及东南亚的`) **食物** / **进入** (`了`) / (`中华饮食`) **体系**，(`极大地`) **丰富** (`了`) / (`中国食物的`) **品种**；(`近代`)，(`西方饮食`) **思想与方式** / **得到** / **认可**，(`具有现代特征的中华饮食`) **形态** / (`逐渐`) **形成**。",
+        "vi": "*(Sau thời Hán Đường)*, *(của Trung Á và Đông Nam Á)* **thực phẩm** / **du nhập** *(rồi)* / *(ẩm thực Trung Hoa)* **hệ thống**, *(một cách cực lớn)* **làm phong phú** *(rồi)* / *(của thực phẩm Trung Quốc)* **chủng loại**; *(thời cận đại)*, *(ẩm thực phương Tây)* **tư tưởng và phương thức** / **nhận được** / **sự công nhận**, *(hình thái ẩm thực Trung Hoa mang đặc trưng hiện đại)* **hình thái** / *(dần dần)* **hình thành**",
+        "en": "After the Han and Tang dynasties, foods from Central and Southeast Asia entered Chinese cuisine, greatly enriching its varieties; in modern times, Western culinary ideas and practices gained acceptance, gradually shaping a form of Chinese cuisine with modern characteristics.",
+        "natural": "Sau thời Hán Đường, thực phẩm của Trung Á và Đông Nam Á đã du nhập vào hệ thống ẩm thực Trung Hoa, làm phong phú vô cùng chủng loại thực phẩm của Trung Quốc; thời cận đại, tư tưởng và phương thức ẩm thực phương Tây được công nhận, hình thái ẩm thực Trung Hoa mang đặc trưng hiện đại dần dần hình thành."
+      }
+    ],
+    [
+      {
+        "zh": "(`在食材栽培方面`)，(`中华`) **饮食** / **坚持** / (`以本国物产`) **为** / (`基本`) **原料**，(`同时`) (`合理`) **引进、培育** / (`外来`) **品种**，(`比如`) **咖啡、柠檬、芒果** (`等`)，(`凡是历史不够悠久的外来`) **食品**，**人们** / (`一般`) (`从食物名称上`) (`就`) (`能`) (`立即`) (`清晰地`) **分辨** (`出`) / (`它的`) **洋身份**。",
+        "vi": "*(Về phương diện trồng trọt nguyên liệu)*, *(Trung Hoa)* **ẩm thực** / **kiên trì** / *(lấy sản vật trong nước)* **làm** / *(cơ bản)* **nguyên liệu**, *(đồng thời)* *(hợp lý)* **du nhập, lai tạo** / *(ngoại lai)* **giống loài**, *(ví dụ)* **cà phê, chanh, xoài** *(v.v.)*, *(hễ là ngoại nhập có lịch sử chưa đủ lâu đời)* **thực phẩm**, **mọi người** / *(thông thường)* *(từ tên món ăn)* *(thì)* *(có thể)* *(lập tức)* *(rõ ràng)* **phân biệt** *(ra)* / *(của nó)* **thân phận ngoại lai**",
+        "en": "In cultivating ingredients, Chinese cuisine has maintained locally produced foods as its foundation while reasonably introducing and breeding imported varieties such as coffee, lemons and mangoes. For foreign foods introduced only relatively recently, people can generally recognize their foreign origins immediately from their names.",
+        "natural": "Về phương diện trồng trọt nguyên liệu nấu ăn, ẩm thực Trung Hoa kiên trì lấy sản vật trong nước làm nguyên liệu cơ bản, đồng thời hợp lý du nhập và lai tạo các giống ngoại nhập như cà phê, chanh, xoài, v.v.; hễ là thực phẩm ngoại nhập có lịch sử chưa đủ lâu đời, mọi người thông thường chỉ cần nhìn vào tên món ăn là có thể lập tức phân biệt rõ ràng thân phận \"ngoại lai\" của nó."
+      },
+      {
+        "zh": "(`至于中餐中使用频率最高的葱、姜、蒜等调料`)，(`因其进入中华饮食年代久远`)，(`许多`) **中国人** / (`甚至`) (`把它`) **当成** (`了`) / (`正宗的中国`) **食材**。",
+        "vi": "*(Còn đối với các gia vị dùng tần suất cao nhất trong món Trung như hành, gừng, tỏi)*, *(do niên đại chúng vào ẩm thực Trung Hoa đã lâu đời)*, *(nhiều)* **người Trung Quốc** / *(thậm chí)* *(đem chúng)* **coi thành** *(rồi)* / *(chính gốc Trung Quốc)* **nguyên liệu nấu ăn**",
+        "en": "As for seasonings used most frequently in Chinese food, such as scallions, ginger and garlic, they arrived so long ago that many Chinese people even regard them as authentically Chinese ingredients.",
+        "natural": "Còn đối với các loại gia vị có tần suất sử dụng cao nhất trong món Trung như hành, gừng, tỏi, do niên đại du nhập vào ẩm thực Trung Hoa đã quá lâu đời nên nhiều người Trung Quốc thậm chí còn coi chúng là nguyên liệu chính gốc của Trung Quốc."
+      },
+      {
+        "zh": "(`在加工过程中`)，**中国人** / (`照样`) (`可以`) (`用中国方式`) **烹饪** / (`外来`) **食材**，**使** / **它** / **美味诱人**。",
+        "vi": "*(Trong quá trình chế biến)*, **người Trung Quốc** / *(vẫn như thường)* *(có thể)* *(dùng phương pháp Trung Hoa)* **nấu nướng** / *(ngoại lai)* **nguyên liệu**, **khiến** / **nó** / **thơm ngon hấp dẫn**",
+        "en": "During preparation, Chinese cooks can still use Chinese methods to prepare foreign ingredients, making them delicious and appealing.",
+        "natural": "Trong quá trình chế biến, người Trung Quốc vẫn có thể dùng phương pháp Trung Hoa để nấu nướng các nguyên liệu ngoại nhập, khiến chúng trở nên thơm ngon hấp dẫn."
+      },
+      {
+        "zh": "(`而`) **这一切** / **得力于** / **中国人** / (`能够`) (`充分`) **认识** / (`异域食物的`) **内在价值**，(`以开放性的思维和灵感`)，(`创新式地`) (`把外来食物`) **改变为** / (`中国饮食`) **成分**。",
+        "vi": "*(Mà)* **tất cả điều này** / **nhờ vào** / **người Trung Quốc** / *(có thể)* *(đầy đủ)* **nhận thức** / *(của thực phẩm xứ lạ)* **giá trị nội tại**, *(bằng tư duy cởi mở và nguồn cảm hứng)*, *(một cách sáng tạo)* *(đem thực phẩm ngoại lai)* **cải biến thành** / *(ẩm thực Trung Quốc)* **thành phần**",
+        "en": "All this is possible because Chinese people fully appreciate the intrinsic value of foods from other regions and, with open-minded thinking and inspiration, creatively transform foreign ingredients into parts of Chinese cuisine.",
+        "natural": "Và tất cả những điều này có được là nhờ người Trung Quốc có thể nhận thức đầy đủ giá trị nội tại của thực phẩm xứ lạ, dùng tư duy cởi mở và nguồn cảm hứng để cải biến thực phẩm ngoại nhập thành thành phần của ẩm thực Trung Hoa một cách đầy sáng tạo."
+      }
+    ],
+    [
+      {
+        "zh": "(`在就餐方式上`)，(`中华`) **饮食文化** / (`同样`) **显示着** / (`不排斥异域文化的`) **态度**，(`比如`) (`中餐“合餐制”的`) **形成**。",
+        "vi": "*(Về phương thức dùng bữa)*, *(Trung Hoa)* **văn hóa ẩm thực** / *(cũng)* **thể hiện** / *(không bài xích văn hóa ngoại lai)* **thái độ**, *(ví dụ)* *(của \"chế độ ăn chung mâm\" món Trung)* **sự hình thành**",
+        "en": "In dining customs, Chinese cuisine likewise demonstrates an attitude of not rejecting foreign cultures, as seen in the emergence of the Chinese custom of eating together from shared dishes.",
+        "natural": "Về phương thức dùng bữa, văn hóa ẩm thực Trung Hoa cũng thể hiện thái độ không bài xích văn hóa ngoại lai, chẳng hạn như sự hình thành của \"chế độ ăn chung mâm\" trong ẩm thực Trung Hoa."
+      },
+      {
+        "zh": "(`先秦至唐代`)，**中国** / **采用** / (`分餐式`) **方式** / **就餐**。",
+        "vi": "*(Từ Tiên Tần đến đời Đường)*, **Trung Quốc** / **áp dụng** / *(chia phần riêng)* **phương thức** / **dùng bữa**",
+        "en": "From the pre-Qin era to the Tang dynasty, people in China ate from individually served portions.",
+        "natural": "Từ thời Tiên Tần đến đời Đường, Trung Quốc áp dụng phương thức chia phần riêng để dùng bữa."
+      },
+      {
+        "zh": "(`南北朝时期`)，(`一种可随意折起来、称作胡床的`) **坐具** (`和`) (`一种较大的`) **餐桌** / **开始** / (`在中原地区`) **流行**，(`这些器具的`) **推广**，**打破** (`了`) / (`跪坐而食的`) **局限**，**形成** (`了`) / (`围坐合餐的`) **形式**。",
+        "vi": "*(Thời kỳ Nam Bắc triều)*, *(một loại có thể gập lại tùy ý, gọi là hồ sàng)* **ghế ngồi** *(và)* *(một loại khá lớn)* **bàn ăn** / **bắt đầu** / *(ở vùng Trung Nguyên)* **thịnh hành**, *(của những dụng cụ này)* **sự phổ biến**, **phá vỡ** *(rồi)* / *(của việc ngồi quỳ mà ăn)* **giới hạn**, **hình thành** *(rồi)* / *(của việc ngồi quây quần ăn chung)* **hình thức**",
+        "en": "During the Northern and Southern Dynasties, a foldable seat known as a hu-chuang and a larger dining table began spreading in the Central Plains. Their adoption broke the constraints of kneeling while eating and led to the custom of sitting together around a table for a shared meal.",
+        "natural": "Thời kỳ Nam Bắc triều, một loại ghế ngồi có thể gập lại tùy ý gọi là \"hồ sàng\" cùng một loại bàn ăn khá lớn bắt đầu thịnh hành ở vùng Trung Nguyên; sự phổ biến của những vật dụng này đã phá vỡ giới hạn của việc ngồi quỳ mà ăn, hình thành nên hình thức ngồi quây quần ăn chung."
+      },
+      {
+        "zh": "(`当然`)，(`对“合餐制”的全面接受与文化认同`)，(`根本上`) (`与“和”文化`) **是** / **相通** (`的`)。",
+        "vi": "*(Đương nhiên)*, *(sự tiếp nhận toàn diện và đồng thuận văn hóa đối với \"chế độ ăn chung mâm\")*, *(về căn bản)* *(với văn hóa chữ \"Hòa\")* **là** / **tương thông** *(đấy)*",
+        "en": "Of course, the widespread acceptance and cultural recognition of communal dining are fundamentally consistent with the Chinese culture of “harmony.”",
+        "natural": "Đương nhiên, việc tiếp nhận toàn diện và đồng thuận về mặt văn hóa đối với \"chế độ ăn chung mâm\" về căn bản là tương thông với văn hóa chữ \"Hòa\"."
+      }
+    ],
+    [
+      {
+        "zh": "(`可以`) **说**，(`中华`) **饮食文化** / (`自诞生之日起`)，(`就`) **面向** / **世界**，(`边`) **继承**，(`边`) **改革**，(`不断`) **引进** / (`新`) **元素**，**这** / (`也`) **是** / (`其充满活力的`) **奥秘所在**。",
+        "vi": "*(Có thể)* **nói**, *(Trung Hoa)* **văn hóa ẩm thực** / *(kể từ ngày ra đời)*, *(đã)* **hướng ra** / **thế giới**, *(vừa)* **kế thừa**, *(vừa)* **cải cách**, *(không ngừng)* **du nhập** / *(mới)* **yếu tố**, **đây** / *(cũng)* **là** / *(của sự tràn đầy sức sống ấy)* **bí quyết cốt lõi**",
+        "en": "It can be said that from the day Chinese culinary culture emerged, it has been open to the world, inheriting and reforming at the same time while continually introducing new elements. This is the very secret of its vitality.",
+        "natural": "Có thể nói, văn hóa ẩm thực Trung Hoa kể từ ngày ra đời đã hướng ra thế giới, vừa kế thừa vừa cải cách, không ngừng du nhập các yếu tố mới, đây cũng chính là bí quyết giúp nền ẩm thực này luôn tràn đầy sức sống."
+      }
+    ]
+  ],
+  "questions": {
+    "hsk6-b10-p1-1": [
+      {
+        "zh": "1. **朋友** / **告诉** / **我**，(`这所`) **商学院** / (`在北美`) **有** / (`相当的`) **知名度**，**________**。",
+        "vi": "2. **Bạn bè** / **nói với** / **tôi**, *(ngôi này)* **trường kinh doanh** / *(ở Bắc Mỹ)* **có** / *(khá cao)* **danh tiếng**, **________**"
+      }
+    ],
+    "hsk6-b10-p1-2": [
+      {
+        "zh": "2. (`科学技术的发展`) **实在** / **是** / (`太`) **快** (`了`)，**________**，(`如今`) **变为** (`了`) / **现实**。",
+        "vi": "3. *(Sự phát triển của khoa học kỹ thuật)* **thực sự** / **là** / *(quá)* **nhanh** *(rồi)*, **________**, *(ngày nay)* **biến thành** *(rồi)* / **hiện thực**"
+      }
+    ],
+    "hsk6-b10-p1-3": [
+      {
+        "zh": "3. **走** (`在路上`)，(`他`) **脑子里** / (`一直`) (`在`) **想** / (`别的`) **事**，**________**。",
+        "vi": "4. **Đi** *(trên đường)*, *(trong đầu của anh ấy)* *(luôn)* *(đang)* **nghĩ** / *(khác)* **chuyện**, **________**"
+      }
+    ],
+    "hsk6-b10-p2-1": [
+      {
+        "zh": "1. (`即便`) **我们** / **拿** (`了`) / **冠军**，**________**。",
+        "vi": "2. *(Cho dù)* **chúng ta** / **giành được** *(rồi)* / **chức vô địch**, **________**"
+      }
+    ],
+    "hsk6-b10-p2-2": [
+      {
+        "zh": "2. **大家** / **________**，(`即便`) **说** (`错了`) / (`也`) **没关系**。",
+        "vi": "3. **Mọi người** / **________**, *(cho dù)* **nói** *(sai)* / *(cũng)* **không sao**"
+      }
+    ],
+    "hsk6-b10-p2-3": [
+      {
+        "zh": "3. (`即便`) **________**，**你** / (`也`) (`应该`) (`严格`) **要求** / **自己**。",
+        "vi": "4. *(Cho dù)* **________**, **bạn** / *(cũng)* *(nên)* *(nghiêm khắc)* **yêu cầu** / **bản thân**"
+      }
+    ],
+    "hsk6-b10-p3-1": [
+      {
+        "zh": "1. (`大家的`) **支持A** / **是** / (`我们的`) **力量B**，**我们** / (`一定`) (`会`) (`尽心尽力`) **做好C** / **工作**，(`不`) **辜负** / (`大家的`) **期望D**。（ ）",
+        "vi": "2. *(Của mọi người)* **sự ủng hộ A** / **là** / *(của chúng ta)* **sức mạnh B**, **chúng tôi** / *(nhất định)* *(sẽ)* *(dốc hết tâm sức)* **làm tốt C** / **công việc**, *(không)* **phụ lòng** / *(của mọi người)* **sự kỳ vọng D**.( )"
+      }
+    ],
+    "hsk6-b10-p3-2": [
+      {
+        "zh": "2. **找** (`不到`) / **问题A** / **在** / **哪儿**，**解决问题B** / (`就`) **无从谈起**，(`只有`) **找到** / **问题C**，(`才`) **谈** (`得上`) / **解决问题D**。（ ）",
+        "vi": "3. **Tìm** *(không ra)* / **vấn đề A** / **ở** / **đâu**, **giải quyết vấn đề B** / *(thì)* **không thể bàn tới**, *(chỉ khi)* **tìm thấy** / **vấn đề C**, *(mới)* **nói** *(đến được)* / **giải quyết vấn đề D**.( )"
+      }
+    ],
+    "hsk6-b10-p3-3": [
+      {
+        "zh": "3. (`给A孩子们B`) **创造** / (`幸福美好的`) **生活C**，**是** / (`父亲一生为之奋斗的`) **动力D**。（ ）",
+        "vi": "4. *(Cho A các con B)* **tạo dựng** / *(hạnh phúc tươi đẹp)* **cuộc sống C**, **là** / *(mà người cha cả đời phấn đấu vì nó)* **động lực D**.( )"
+      }
+    ],
+    "hsk6-b10-p4-1": [
+      {
+        "zh": "1. (`凡是`) **建筑工人**，(`一律`) (`都`) (`要`) **穿** / **工作服** / **上班**。（ ）",
+        "vi": "2. *(Hễ là)* **công nhân xây dựng**, *(nhất loạt)* *(đều)* *(phải)* **mặc** / **đồng phục bảo hộ** / **đi làm**.( )"
+      }
+    ],
+    "hsk6-b10-p4-2": [
+      {
+        "zh": "2. (`凡是`) **人才**，(`都`) (`要`) **让** / **他们** / **有** / (`发挥自己才能的`) **机会**。（ ）",
+        "vi": "3. *(Hễ là)* **nhân tài**, *(đều)* *(phải)* **để** / **họ** / **có** / *(phát huy tài năng của bản thân)* **cơ hội**.( )"
+      }
+    ],
+    "hsk6-b10-p4-3": [
+      {
+        "zh": "3. (`所有从那个地区来的`) **人**，(`都`) (`要`) **接受** / **检查**。（ ）",
+        "vi": "4. *(Tất cả đến từ khu vực đó)* **người**, *(đều)* *(phải)* **tiếp nhận** / **kiểm tra**.( )"
+      }
+    ],
+    "hsk6-b10-p4-4": [
+      {
+        "zh": "4. (`所有收到这个标题的`) **邮件**，(`请`) (`不要`) **打开**，(`已经`) **证实** / **这是** / (`个`) **病毒**。（ ）",
+        "vi": "5. *(Tất cả nhận được tiêu đề này)* **email**, *(xin hãy)* *(đừng)* **mở ra**, *(đã)* **chứng thực** / **đây là** / *(một)* **virus**.( )"
+      }
+    ],
+    "hsk6-b10-p5-1": [
+      {
+        "zh": "1. **例**：**就餐**（**餐**）：**合餐、分餐、餐桌、餐具**。",
+        "vi": "2. **Ví dụ**: **dùng bữa** (**bữa**): **ăn chung mâm, chia phần ăn, bàn ăn, bộ đồ ăn**"
+      },
+      {
+        "zh": "**优异**（**优**）：**________**",
+        "vi": "**Ưu tú** (**ưu**): **________**"
+      }
+    ],
+    "hsk6-b10-p5-2": [
+      {
+        "zh": "2. **品种**（**种**）：**________**",
+        "vi": "3. **Chủng loại** (**loại**): **________**"
+      }
+    ],
+    "hsk6-b10-p5-3": [
+      {
+        "zh": "3. **形态**（**态**）：**________**",
+        "vi": "4. **Hình thái** (**thái**): **________**"
+      }
+    ],
+    "hsk6-b10-p5-4": [
+      {
+        "zh": "4. **调料**（**料**）：**________**",
+        "vi": "5. **Gia vị** (**liệu**): **________**"
+      }
+    ],
+    "hsk6-b10-p6-1": [
+      {
+        "zh": "1. (`她的`) **变化** / (`太`) **大** (`了`)，**我** / (`跟她面对面`) (`都`) (`没`) **认** (`出来`)。（`以至`）",
+        "vi": "2. *(Của cô ấy)* **sự thay đổi** / *(quá)* **lớn** *(rồi)*, **tôi** / *(với cô ấy đối mặt)* *(đều)* *(không)* **nhận** *(ra)* *(đến mức)*"
+      }
+    ],
+    "hsk6-b10-p6-2": [
+      {
+        "zh": "2. (`就是`) (`我们的`) **工作** / **取得** (`了`) / (`很大的`) **成绩**，(`也`) (`不能`) **骄傲**。（`即便……也……`）",
+        "vi": "3. *(Cho dù)* *(của chúng ta)* **công việc** / **đạt được** *(rồi)* / *(rất lớn)* **thành tích**, *(cũng)* *(không được)* **kiêu ngạo** *(cho dù... cũng...)*"
+      }
+    ],
+    "hsk6-b10-p6-3": [
+      {
+        "zh": "3. (`所有见过她的`) **人**，**没有** / (`不`) **称赞** / **她** / **漂亮** (`的`)。（`凡是`）",
+        "vi": "4. *(Tất cả từng gặp cô ấy)* **người**, **không có** / *(không)* **khen ngợi** / **cô ấy** / **xinh đẹp** *(đâu)* *(hễ là)*"
+      }
+    ],
+    "hsk6-b10-p6-4": [
+      {
+        "zh": "4. (`一个国家的`) **希望** / (`就`) **在** / **青少年身上**。（`所在`）",
+        "vi": "5. *(Của một đất nước)* **hy vọng** / *(chính)* **ở** / **trên vai thanh thiếu niên** *(nơi hội tụ)*"
+      }
+    ],
+    "hsk6-b10-p6-5": [
+      {
+        "zh": "5. (`虽然`) (`不是`) **上下班高峰期**，**这里** / (`还是`) **堵车**。（`照样`）",
+        "vi": "6. *(Tuy)* *(không phải)* **giờ cao điểm đi làm tan tầm**, **ở đây** / *(vẫn)* **tắc đường** *(vẫn như thường)*"
+      }
+    ],
+    "hsk6-b10-p6-6": [
+      {
+        "zh": "6. **他** / (`能`) **取得** / (`这么好的`) **成绩**，**是** / (`因为`) (`平时的`) **勤学苦练**。（`得力于`）",
+        "vi": "7. **Anh ấy** / *(có thể)* **đạt được** / *(tốt như vậy)* **thành tích**, **là** / *(bởi vì)* *(ngày thường)* **sự chăm chỉ khổ luyện** *(nhờ vào)*"
+      }
+    ],
+    "hsk6-b10-p7-1": [
+      {
+        "zh": "1. **正宗 凡是 烹饪 就餐 创新**",
+        "vi": "2. **Chính gốc Hễ là Nấu nướng Dùng bữa Sáng tạo**"
+      },
+      {
+        "zh": "**妈妈** / **是** / (`个＿＿`) **高手**，(`能`) **做出** / (`各种各样的`) **美味佳肴**。",
+        "vi": "**Mẹ** / **là** / *(một ____)* **cao thủ**, *(có thể)* **làm ra** / *(đủ loại)* **món ngon mỹ vị**"
+      },
+      {
+        "zh": "(`不管多么普通的`) **食材**，(`只要经过妈妈的手`)，(`就`) (`能`) **变成** / (`人间`) **美味**，**＿＿** / (`吃过的`) **人** / **没有** / (`不`) **称赞** (`的`)。",
+        "vi": "*(Bất kể bình thường đến đâu)* **nguyên liệu**, *(chỉ cần qua tay mẹ)*, *(thì)* *(có thể)* **biến thành** / *(nhân gian)* **mỹ vị**, **____** / *(từng ăn qua)* **người** / **không có** / *(không)* **khen ngợi** *(đâu)*"
+      },
+      {
+        "zh": "**妈妈** / **是** / **山东人**，(`不但`) (`能`) **做出** / (`＿＿的传统`) **鲁菜**，(`更`) (`能`) (`＿＿式地`) **发明** / (`新的`) **吃法**，**让** / **我们全家人** / (`在＿＿时`)，(`常常`) **充满** (`了`) / **惊喜**。",
+        "vi": "**Mẹ** / **là** / **người Sơn Đông**, *(không chỉ)* *(có thể)* **làm ra** / *(____ truyền thống)* **món Sơn Đông**, *(mà còn)* *(có thể)* *(một cách ____)* **phát minh** / *(mới)* **cách ăn**, **khiến** / **cả nhà chúng tôi** / *(lúc ____)*, *(thường)* **tràn ngập** *(rồi)* / **niềm bất ngờ**"
+      }
+    ],
+    "hsk6-b10-p7-2": [
+      {
+        "zh": "2. **区域 局限 品种 辽阔 鲜明**",
+        "vi": "3. **Khu vực Giới hạn Chủng loại Bao la Rõ nét**"
+      },
+      {
+        "zh": "**中国** / **历史** / **悠久**，**土地** / **＿＿**，(`不同＿＿，不同民族的`) **饮食** / (`不但`) **特色** / **＿＿**，(`而且`) **＿＿** / **丰富**。",
+        "vi": "**Trung Quốc** / **lịch sử** / **lâu đời**, **đất đai** / **____**, *(của các ____ khác nhau, dân tộc khác nhau)* **ẩm thực** / *(không chỉ)* **đặc sắc** / **____**, *(mà còn)* **____** / **phong phú**"
+      },
+      {
+        "zh": "(`比如`)：**南方人** / **爱** / **吃** / **米饭**，**北方人** / **爱** / **吃** / **面食**；**山西人** / **喜欢** / **吃** / **醋**，**四川人** / **喜欢** / **辣椒**，(`等等`)，(`不过`)，(`随着各地人员流动的增加`)，(`这种`) **＿＿** / (`逐渐`) (`被`) **打破** (`了`)。",
+        "vi": "*(Ví dụ)*: **người miền Nam** / **thích** / **ăn** / **cơm**, **người miền Bắc** / **thích** / **ăn** / **đồ bột mì**; **người Sơn Tây** / **thích** / **ăn** / **giấm**, **người Tứ Xuyên** / **thích** / **ăn** / **ớt**, *(v.v.)*, *(tuy nhiên)*, *(cùng với sự gia tăng di chuyển nhân khẩu các nơi)*, *(này)* **____** / *(dần dần)* *(bị)* **phá vỡ** *(rồi)*"
+      },
+      {
+        "zh": "(`在全国各地的大小城市`)，**你** / (`都`) (`能`) **吃到** / (`来自各处的各种`) **美食**。",
+        "vi": "*(Ở các thành phố lớn nhỏ khắp cả nước)*, **bạn** / *(đều)* *(có thể)* **ăn được** / *(đủ loại đến từ khắp nơi)* **món ngon**"
+      }
+    ],
+    "hsk6-b10-p8-1": [
+      {
+        "zh": "(`中国的`) **饮食文化** / **历经** / **数千年**，(`始终`) **具有** / **魅力**，**是** / (`因为`) **它** / (`不仅`) **民族特性** / **鲜明**，(`而且`) **善于** / **吸收** / (`不同国家、不同区域、不同民族的`) **优异之处**，(`以至`) **辉煌** (`至今`)。",
+        "vi": "*(Của Trung Quốc)* **văn hóa ẩm thực** / **trải qua** / **hàng nghìn năm**, *(luôn)* **có** / **sức hút**, **là** / *(bởi vì)* **nó** / *(không chỉ)* **đặc tính dân tộc** / **rõ nét**, *(mà còn)* **giỏi** / **tiếp thu** / *(của các quốc gia, khu vực, dân tộc khác nhau)* **điểm ưu tú**, *(đến mức)* **rực rỡ** *(tới nay)*"
+      },
+      {
+        "zh": "1. **他们两个人** / **结婚** (`三十多年`)，(`始终`) **相亲相爱**，**是** / (`因为`) **他们** / (`不仅`) **________**，(`而且`) **________**，(`以至`) **________**。",
+        "vi": "2. **Hai người họ** / **kết hôn** *(hơn ba mươi năm)*, *(luôn)* **yêu thương nhau thắm thiết**, **là** / *(bởi vì)* **họ** / *(không chỉ)* **________**, *(mà còn)* **________**, *(đến mức)* **________**"
+      }
+    ],
+    "hsk6-b10-p8-2": [
+      {
+        "zh": "(`在食材栽培方面`)，(`中华`) **饮食** / **坚持** / (`以本国物产`) **为** / (`基本`) **原料**，(`同时`) (`合理`) **引进、培育** / (`外来`) **品种**，(`比如`) **咖啡、柠檬、芒果** (`等`)，(`凡是历史不够悠久的外来`) **食品**，**人们** / (`一般`) (`从食物名称上`) (`就`) (`能`) (`立即`) (`清晰地`) **分辨** (`出`) / (`它的`) **洋身份**。",
+        "vi": "*(Về phương diện trồng trọt nguyên liệu)*, *(Trung Hoa)* **ẩm thực** / **kiên trì** / *(lấy sản vật trong nước)* **làm** / *(cơ bản)* **nguyên liệu**, *(đồng thời)* *(hợp lý)* **du nhập, lai tạo** / *(ngoại lai)* **giống loài**, *(ví dụ)* **cà phê, chanh, xoài** *(v.v.)*, *(hễ là ngoại nhập có lịch sử chưa đủ lâu đời)* **thực phẩm**, **mọi người** / *(thông thường)* *(từ tên món ăn)* *(thì)* *(có thể)* *(lập tức)* *(rõ ràng)* **phân biệt** *(ra)* / *(của nó)* **thân phận ngoại lai**"
+      },
+      {
+        "zh": "2. (`在学习汉语方面`)，**我** / **坚持** / **________**，(`同时`) **________**，(`比如`) **________**，(`凡是`) **________**。",
+        "vi": "3. *(Về phương diện học tiếng Hán)*, **tôi** / **kiên trì** / **________**, *(đồng thời)* **________**, *(ví dụ)* **________**, *(hễ là)* **________**"
+      }
+    ],
+    "hsk6-b10-p9-1": [
+      {
+        "zh": "1. (`中国`) **饮食文化** / (`为什么`) **具有** / **魅力**？",
+        "vi": "2. *(Trung Quốc)* **văn hóa ẩm thực** / *(tại sao)* **có** / **sức hút**?"
+      }
+    ],
+    "hsk6-b10-p9-2": [
+      {
+        "zh": "2. (`中国文化的`) **核心** / **是** / **什么**？",
+        "vi": "3. *(Của văn hóa Trung Quốc)* **cốt lõi** / **là** / **gì**?"
+      }
+    ],
+    "hsk6-b10-p9-3": [
+      {
+        "zh": "3. (`中华饮食的`) **发展历程**：**食物** / **来自** / **……**；(`汉唐以后`) **……**",
+        "vi": "4. *(Của ẩm thực Trung Hoa)* **quá trình phát triển**: **thực phẩm** / **đến từ** / **...**; *(sau thời Hán Đường)* **...**"
+      }
+    ],
+    "hsk6-b10-p9-4": [
+      {
+        "zh": "4. **食材**：(`以……`) **为** / (`基本`) **原料**；(`同时`) **……**；(`凡是`) **……**",
+        "vi": "5. **Nguyên liệu**: *(lấy...)* **làm** / *(cơ bản)* **nguyên liệu**; *(đồng thời)* **...**; *(hễ là)* **...**"
+      }
+    ],
+    "hsk6-b10-p9-5": [
+      {
+        "zh": "5. (`中华饮食的`) **发展历程**：(`至于……`)，(`因其……`)，(`甚至`) **……**",
+        "vi": "6. *(Của ẩm thực Trung Hoa)* **quá trình phát triển**: *(còn đối với...)*, *(do nó...)*, *(thậm chí)* **...**"
+      }
+    ],
+    "hsk6-b10-p9-6": [
+      {
+        "zh": "6. **加工过程**：(`照样`) **……**，**得力于** / **……**",
+        "vi": "7. **Quá trình chế biến**: *(vẫn như thường)* **...**, **nhờ vào** / **...**"
+      }
+    ],
+    "hsk6-b10-p9-7": [
+      {
+        "zh": "7. **就餐方式**：(`南北朝时期`) **……**",
+        "vi": "8. **Phương thức dùng bữa**: *(thời kỳ Nam Bắc triều)* **...**"
+      }
+    ],
+    "hsk6-b10-p9-8": [
+      {
+        "zh": "8. **总结**：**面向** / **……**，(`边`) **……** (`边`) **……**",
+        "vi": "9. **Tổng kết**: **hướng ra** / **...**, *(vừa)* **...** *(vừa)* **...**"
+      }
+    ]
+  },
+  "study": [
+    {
+      "zh": "**视野、饮食、蕴藏、传达、鲜明、区域、优异、以至、辉煌、和谐、调和、辽阔、飞禽走兽、湖泊、溪、丘陵、种植、精心、构思、烹饪、即便、素食、人间、体系、品种、认可、形态、栽培、培育、凡是、清晰、分辨、频率、调料、正宗、加工、照样、得力、内在、灵感、创新、就餐、排斥、折、跪、局限、诞生、继承、元素、活力、奥秘**",
+      "vi": "**Tầm nhìn, ẩm thực, ẩn chứa, truyền tải, rõ nét, khu vực, ưu tú, đến mức, rực rỡ, hài hòa, điều hòa, bao la, chim bay thú chạy, hồ nước, khe suối, đồi núi, trồng trọt, tinh tế, thiết kế ý tưởng, nấu nướng, ngay cả, món chay, nhân gian, hệ thống, chủng loại, công nhận, hình thái, vun trồng, lai tạo, hễ là, rõ ràng, phân biệt, tần suất, gia vị, chính gốc, chế biến, vẫn như thường, nhờ vào, nội tại, cảm hứng, sáng tạo, dùng bữa, bài xích, gập lại, quỳ, giới hạn, ra đời, kế thừa, yếu tố, sức sống, bí quyết**",
+      "key": "视野饮食蕴藏传达鲜明区域优异以至辉煌和谐调和辽阔飞禽走兽湖泊溪丘陵种植精心构思烹饪即便素食人间体系品种认可形态栽培培育凡是清晰分辨频率调料正宗加工照样得力内在灵感创新就餐排斥折跪局限诞生继承元素活力奥秘"
+    },
+    {
+      "zh": "1. (`下面各种`) **食材** / **你** / **认识** (`吗`)？",
+      "vi": "2. *(Các loại dưới đây)* **nguyên liệu nấu ăn** / **bạn** / **nhận biết** *(không)*?",
+      "key": "下面各种食材你认识吗"
+    },
+    {
+      "zh": "(`从下列选项中`) **找出** / (`合适的`) **答案** / **填** (`在图片右边`) (`并`) (`给它们`) **归类**。",
+      "vi": "*(Từ trong các lựa chọn dưới đây)* **tìm ra** / *(phù hợp)* **đáp án** / **điền** *(ở bên phải hình ảnh)* *(và)* *(cho chúng)* **phân loại**",
+      "key": "从下列选项中找出合适的答案填在图片右边并给它们归类"
+    },
+    {
+      "zh": "① **柠檬** ② **蒜** ③ **鸡** ④ **葱** ⑤ **芒果** ⑥ **鱼** ⑦ **西红柿** ⑧ **姜** ⑨ **土豆**",
+      "vi": "① **Chanh** ② **Tỏi** ③ **Gà** ④ **Hành** ⑤ **Xoài** ⑥ **Cá** ⑦ **Cà chua** ⑧ **Gừng** ⑨ **Khoai tây**",
+      "key": "1柠檬2蒜3鸡4葱5芒果6鱼7西红柿8姜9土豆"
+    },
+    {
+      "zh": "**图片位置顺序**（`从上到下、每行从左到右`）：**⑧、②、⑥；⑤、④、⑦；③、①、⑨**。",
+      "vi": "**Thứ tự vị trí hình ảnh** *(từ trên xuống dưới, mỗi hàng từ trái sang phải)*: **⑧, ②, ⑥; ⑤, ④, ⑦; ③, ①, ⑨**",
+      "key": "图片位置顺序从上到下每行从左到右826547319"
+    },
+    {
+      "zh": "**水果**：**________** **蔬菜**：**________** **禽肉**：**________** **调料**：**________**",
+      "vi": "**Trái cây**: **________** **Rau củ**: **________** **Thịt gia cầm**: **________** **Gia vị**: **________**",
+      "key": "水果蔬菜禽肉调料"
+    },
+    {
+      "zh": "2. **想一想** / (`下列词语之间`) **有** / (`什么`) **联系**。",
+      "vi": "3. **Hãy suy nghĩ** / *(giữa các từ ngữ dưới đây)* **có** / *(gì)* **mối liên hệ**",
+      "key": "想一想下列词语之间有什么联系"
+    },
+    {
+      "zh": "**食**：**饮食、零食、面食、肉食、甜食、素食、进食、食物、食品、食堂、食用、丰衣足食**",
+      "vi": "**Thực**: **ẩm thực, đồ ăn vặt, đồ bột mì, đồ mặn, đồ ngọt, đồ chay, ăn uống, thức ăn, thực phẩm, nhà ăn, dùng để ăn, cơm no áo ấm**",
+      "key": "食饮食零食面食肉食甜食素食进食食物食品食堂食用丰衣足食"
+    },
+    {
+      "zh": "**明**：**明确、明显、明白、明明、明知、说明、证明、表明、指明、查明、问明、简明、鲜明**",
+      "vi": "**Minh**: **rõ ràng, rõ rệt, hiểu rõ, rành rành, biết rõ, giải thích, chứng minh, bày tỏ, chỉ rõ, điều tra rõ, hỏi rõ, ngắn gọn, tươi sáng rõ nét**",
+      "key": "明明确明显明白明明明知说明证明表明指明查明问明简明鲜明"
+    },
+    {
+      "zh": "**系**：**父系、母系、体系、派系、太阳系、水系、星系、系列、系统**",
+      "vi": "**Hệ**: **phụ hệ, mẫu hệ, hệ thống, phe phái, hệ Mặt Trời, hệ thống sông ngòi, thiên hà, loạt chuỗi, hệ thống**",
+      "key": "系父系母系体系派系太阳系水系星系系列系统"
+    },
+    {
+      "zh": "**品**：**食品、产品、药品、物品、奖品、礼品、商品、甜品、用品、纪念品、农产品、日用品、消费品**",
+      "vi": "**Phẩm**: **thực phẩm, sản phẩm, dược phẩm, vật phẩm, giải thưởng, quà tặng, hàng hóa, món tráng miệng, đồ dùng, quà lưu niệm, nông sản, đồ dùng hằng ngày, hàng tiêu dùng**",
+      "key": "品食品产品药品物品奖品礼品商品甜品用品纪念品农产品日用品消费品"
+    },
+    {
+      "zh": "**以至** / **以至于**",
+      "vi": "**Đến mức** / **Đến nỗi**",
+      "key": "以至以至于"
+    },
+    {
+      "zh": "**“以至”** / **是** / **连词**，**用** (`在后一分句开头`)，**表示** / (`前一分句的`) **情况** / **程度** / (`很`) **深**，(`从而`) **产生** / (`某种`) **结果**；(`也`) (`可`) **说** / **“以至于”**。",
+      "vi": "**\"以至\"** / **là** / **liên từ**, **dùng** *(ở đầu phân câu sau)*, **biểu thị** / *(của phân câu trước)* **tình huống** / **mức độ** / *(rất)* **sâu**, *(từ đó)* **tạo ra** / *(một loại)* **kết quả**; *(cũng)* *(có thể)* **nói** / **\"以至于\"**",
+      "key": "以至是连词用在后一分句开头表示前一分句的情况程度很深从而产生某种结果也可说以至于"
+    },
+    {
+      "zh": "(`那个`) **电影** / **她** / **看** (`了`) (`十来遍`)，(`以至于`) (`许多`) **台词** / (`都`) (`能`) **背诵** (`下来`)。",
+      "vi": "*(Bộ đó)* **phim** / **cô ấy** / **xem** *(rồi)* *(mười mấy lần)*, *(đến mức)* *(nhiều)* **lời thoại** / *(đều)* *(có thể)* **học thuộc** *(lòng)*",
+      "key": "那个电影她看了十来遍以至于许多台词都能背诵下来"
+    },
+    {
+      "zh": "(`著名作家`) **纪伯伦**（`Kahlil Gibran`） / (`曾`) **说**：“**我们** / (`已经`) **走** (`得太远`)，(`以至于`) **忘** (`了`) / (`为什么`) **出发**。”",
+      "vi": "*(Nhà văn nổi tiếng)* **Kahlil Gibran** / *(từng)* **nói**: \"**Chúng ta** / *(đã)* **đi** *(quá xa)*, *(đến mức)* **quên** *(rồi)* / *(tại sao)* **khởi hành**.\"",
+      "key": "著名作家纪伯伦曾说我们已经走得太远以至于忘了为什么出发"
+    },
+    {
+      "zh": "**即便**",
+      "vi": "**Cho dù**",
+      "key": "即便"
+    },
+    {
+      "zh": "**“即便”** / **是** / **连词**，**表示** / **“即使”**，(`常`) (`与“也、还”等`) **关联**，**强调** / **后项** / (`在让步情况下`) (`仍然`) **成立**。",
+      "vi": "**\"即便\"** / **là** / **liên từ**, **biểu thị** / **\"cho dù\"**, *(thường)* *(với \"也, 还\" v.v.)* **liên kết**, **nhấn mạnh** / **vế sau** / *(trong tình huống nhượng bộ)* *(vẫn)* **đứng vững**",
+      "key": "即便是连词表示即使常与也还等关联强调后项在让步情况下仍然成立"
+    },
+    {
+      "zh": "**她** / (`最近`) **心情** / (`不`) **好**，(`即便`) (`有些`) (`不`) **讲理**，**你** / (`也`) (`要`) **原谅** / **她**。",
+      "vi": "**Cô ấy** / *(gần đây)* **tâm trạng** / *(không)* **tốt**, *(cho dù)* *(có chút)* *(không)* **biết điều**, **bạn** / *(cũng)* *(phải)* **thông cảm** / **cô ấy**",
+      "key": "她最近心情不好即便有些不讲理你也要原谅她"
+    },
+    {
+      "zh": "**我** / **喜欢** / (`那个`) **工作**，(`即便`) **薪水** / **低**，**我** / (`还是`) (`要`) **去**。",
+      "vi": "**Tôi** / **thích** / *(công việc đó)* **công việc**, *(cho dù)* **tiền lương** / **thấp**, **tôi** / *(vẫn)* *(muốn)* **đi làm**",
+      "key": "我喜欢那个工作即便薪水低我还是要去"
+    },
+    {
+      "zh": "**所在**",
+      "vi": "**Nơi chốn / điểm cốt lõi**",
+      "key": "所在"
+    },
+    {
+      "zh": "**“所在”** / **作** / **名词**，**表示** / **处所、存在的地方**；(`在书面表达中`)，(`也`) (`常`) **指** / (`某种意义、根本或奥秘的`) **关键之处**。",
+      "vi": "**\"所在\"** / **làm** / **danh từ**, **biểu thị** / **nơi chốn, chỗ tồn tại**; *(trong diễn đạt văn viết)*, *(cũng)* *(thường)* **chỉ** / *(của một ý nghĩa, căn nguyên hay bí quyết)* **điểm mấu chốt**",
+      "key": "所在作名词表示处所存在的地方在书面表达中也常指某种意义根本或奥秘的关键之处"
+    },
+    {
+      "zh": "**他** / **选择** (`了`) / (`风景秀美、气候宜人的`) **所在**，**盖** (`了`) / **房子**，**安下** (`了`) / **家**。",
+      "vi": "**Ông ấy** / **chọn** *(rồi)* / *(phong cảnh tươi đẹp, khí hậu dễ chịu)* **nơi chốn**, **xây** *(rồi)* / **nhà**, **ổn định** *(rồi)* / **gia đình**",
+      "key": "他选择了风景秀美气候宜人的所在盖了房子安下了家"
+    },
+    {
+      "zh": "**培养人** / **是** / (`教育的`) **立足点**，**是** / (`教育价值的`) **根本所在**，**是** / (`教育的`) **本体功能**。",
+      "vi": "**Bồi dưỡng con người** / **là** / *(của giáo dục)* **điểm đứng chân**, **là** / *(của giá trị giáo dục)* **nơi hội tụ căn bản**, **là** / *(của giáo dục)* **chức năng bản thể**",
+      "key": "培养人是教育的立足点是教育价值的根本所在是教育的本体功能"
+    },
+    {
+      "zh": "**凡是** ↔ **所有**",
+      "vi": "**Hễ là** ↔ **Tất cả**",
+      "key": "凡是所有"
+    },
+    {
+      "zh": "**共同点**：(`都`) **表示** / (`一个范围内`) **没有** / **例外**。",
+      "vi": "**Điểm giống nhau**: *(đều)* **biểu thị** / *(trong một phạm vi)* **không có** / **ngoại lệ**",
+      "key": "共同点都表示一个范围内没有例外"
+    },
+    {
+      "zh": "**不同点**：**凡是** / **强调** / (`特定`) **范围或条件**；**所有** / (`可`) (`直接`) **修饰** / **名词**。",
+      "vi": "**Điểm khác nhau**: **凡是** / **nhấn mạnh** / *(đặc định)* **phạm vi hoặc điều kiện**; **所有** / *(có thể)* *(trực tiếp)* **bổ nghĩa** / **danh từ**",
+      "key": "不同点凡是强调特定范围或条件所有可直接修饰名词"
+    },
+    {
+      "zh": "**凡是** / (`还`) (`能`) **作** / **副词** / **放** (`在动词前`)，**所有** / (`通常`) **作** / **定语**。",
+      "vi": "**凡是** / *(còn)* *(có thể)* **làm** / **phó từ** / **đặt** *(trước động từ)*, **所有** / *(thông thường)* **làm** / **định ngữ**",
+      "key": "凡是还能作副词放在动词前所有通常作定语"
+    },
+    {
+      "zh": "(`凡是`) **教师**，(`都`) **有** / (`国家认定的`) **资格证书**。",
+      "vi": "*(Hễ là)* **giáo viên**, *(đều)* **có** / *(do nhà nước công nhận)* **chứng chỉ hành nghề**",
+      "key": "凡是教师都有国家认定的资格证书"
+    },
+    {
+      "zh": "(`所有`) **东西** / (`都`) **放** (`在这里`)。",
+      "vi": "*(Tất cả)* **đồ đạc** / *(đều)* **đặt** *(ở đây)*",
+      "key": "所有东西都放在这里"
+    },
+    {
+      "zh": "**小王** / (`酷`) **爱** / **美术**，(`市里`) (`凡是`) **有** / **画展**，(`再远`) **他** / (`也`) (`要`) (`去`) **参观学习**。",
+      "vi": "**Tiểu Vương** / *(cực kỳ)* **yêu** / **mỹ thuật**, *(trong thành phố)* *(hễ là)* **có** / **triển lãm tranh**, *(xa mấy)* **cậu ấy** / *(cũng)* *(phải)* *(đi)* **tham quan học hỏi**",
+      "key": "小王酷爱美术市里凡是有画展再远他也要去参观学习"
+    },
+    {
+      "zh": "(`所有`) **问题** / (`都`) **解决** (`了`)。",
+      "vi": "*(Tất cả)* **vấn đề** / *(đều)* **giải quyết** *(rồi)*",
+      "key": "所有问题都解决了"
+    },
+    {
+      "zh": "1. **朋友** / **告诉** / **我**，(`这所`) **商学院** / (`在北美`) **有** / (`相当的`) **知名度**，**________**。",
+      "vi": "2. **Bạn bè** / **nói với** / **tôi**, *(ngôi này)* **trường kinh doanh** / *(ở Bắc Mỹ)* **có** / *(khá cao)* **danh tiếng**, **________**",
+      "key": "朋友告诉我这所商学院在北美有相当的知名度"
+    },
+    {
+      "zh": "2. (`科学技术的发展`) **实在** / **是** / (`太`) **快** (`了`)，**________**，(`如今`) **变为** (`了`) / **现实**。",
+      "vi": "3. *(Sự phát triển của khoa học kỹ thuật)* **thực sự** / **là** / *(quá)* **nhanh** *(rồi)*, **________**, *(ngày nay)* **biến thành** *(rồi)* / **hiện thực**",
+      "key": "科学技术的发展实在是太快了如今变为了现实"
+    },
+    {
+      "zh": "3. **走** (`在路上`)，(`他的`) **脑子里** / (`一直`) (`在`) **想** / (`别的`) **事**，**________**。",
+      "vi": "4. **Đi** *(trên đường)*, *(trong đầu của anh ấy)* *(luôn)* *(đang)* **nghĩ** / *(khác)* **chuyện**, **________**",
+      "key": "走在路上他的脑子里一直在想别的事"
+    },
+    {
+      "zh": "1. (`即便`) **我们** / **拿** (`了`) / **冠军**，**________**。",
+      "vi": "2. *(Cho dù)* **chúng ta** / **giành được** *(rồi)* / **chức vô địch**, **________**",
+      "key": "即便我们拿了冠军"
+    },
+    {
+      "zh": "2. **大家** / **________**，(`即便`) **说** (`错了`) / (`也`) **没关系**。",
+      "vi": "3. **Mọi người** / **________**, *(cho dù)* **nói** *(sai)* / *(cũng)* **không sao**",
+      "key": "大家即便说错了也没关系"
+    },
+    {
+      "zh": "3. (`即便`) **________**，**你** / (`也`) (`应该`) (`严格`) **要求** / **自己**。",
+      "vi": "4. *(Cho dù)* **________**, **bạn** / *(cũng)* *(nên)* *(nghiêm khắc)* **yêu cầu** / **bản thân**",
+      "key": "即便你也应该严格要求自己"
+    },
+    {
+      "zh": "1. (`大家的`) **支持A** / **是** / (`我们的`) **力量B**，**我们** / (`一定`) (`会`) (`尽心尽力`) **做好C** / **工作**，(`不`) **辜负** / (`大家的`) **期望D**。（ ）",
+      "vi": "2. *(Của mọi người)* **sự ủng hộ A** / **là** / *(của chúng ta)* **sức mạnh B**, **chúng tôi** / *(nhất định)* *(sẽ)* *(dốc hết tâm sức)* **làm tốt C** / **công việc**, *(không)* **phụ lòng** / *(của mọi người)* **sự kỳ vọng D**.( )",
+      "key": "大家的支持是我们的力量我们一定会尽心尽力做好工作不辜负大家的期望"
+    },
+    {
+      "zh": "2. **找** (`不到`) / **问题A** / **在** / **哪儿**，**解决问题B** / (`就`) **无从谈起**，(`只有`) **找到** / **问题C**，(`才`) **谈** (`得上`) / **解决问题D**。（ ）",
+      "vi": "3. **Tìm** *(không ra)* / **vấn đề A** / **ở** / **đâu**, **giải quyết vấn đề B** / *(thì)* **không thể bàn tới**, *(chỉ khi)* **tìm thấy** / **vấn đề C**, *(mới)* **nói** *(đến được)* / **giải quyết vấn đề D**.( )",
+      "key": "找不到问题在哪儿解决问题就无从谈起只有找到问题才谈得上解决问题"
+    },
+    {
+      "zh": "3. (`给A孩子们B`) **创造** / (`幸福美好的`) **生活C**，**是** / (`父亲一生为之奋斗的`) **动力D**。（ ）",
+      "vi": "4. *(Cho A các con B)* **tạo dựng** / *(hạnh phúc tươi đẹp)* **cuộc sống C**, **là** / *(mà người cha cả đời phấn đấu vì nó)* **động lực D**.( )",
+      "key": "给孩子们创造幸福美好的生活是父亲一生为之奋斗的动力"
+    },
+    {
+      "zh": "1. (`凡是`) **建筑工人**，(`一律`) (`都`) (`要`) **穿** / **工作服** / **上班**。（ ）",
+      "vi": "2. *(Hễ là)* **công nhân xây dựng**, *(nhất loạt)* *(đều)* *(phải)* **mặc** / **đồng phục bảo hộ** / **đi làm**.( )",
+      "key": "凡是建筑工人一律都要穿工作服上班"
+    },
+    {
+      "zh": "2. (`凡是`) **人才**，(`都`) (`要`) **让** / **他们** / **有** / (`发挥自己才能的`) **机会**。（ ）",
+      "vi": "3. *(Hễ là)* **nhân tài**, *(đều)* *(phải)* **để** / **họ** / **có** / *(phát huy tài năng của bản thân)* **cơ hội**.( )",
+      "key": "凡是人才都要让他们有发挥自己才能的机会"
+    },
+    {
+      "zh": "3. (`所有从那个地区来的`) **人**，(`都`) (`要`) **接受** / **检查**。（ ）",
+      "vi": "4. *(Tất cả đến từ khu vực đó)* **người**, *(đều)* *(phải)* **tiếp nhận** / **kiểm tra**.( )",
+      "key": "所有从那个地区来的人都要接受检查"
+    },
+    {
+      "zh": "4. (`所有收到这个标题的`) **邮件**，(`请`) (`不要`) **打开**，(`已经`) **证实** / **这是** / (`个`) **病毒**。（ ）",
+      "vi": "5. *(Tất cả nhận được tiêu đề này)* **email**, *(xin hãy)* *(đừng)* **mở ra**, *(đã)* **chứng thực** / **đây là** / *(một)* **virus**.( )",
+      "key": "所有收到这个标题的邮件请不要打开已经证实这是个病毒"
+    },
+    {
+      "zh": "1. **例**：**就餐**（**餐**）：**合餐、分餐、餐桌、餐具**。",
+      "vi": "2. **Ví dụ**: **dùng bữa** (**bữa**): **ăn chung mâm, chia phần ăn, bàn ăn, bộ đồ ăn**",
+      "key": "例就餐餐合餐分餐餐桌餐具"
+    },
+    {
+      "zh": "**优异**（**优**）：**________**",
+      "vi": "**Ưu tú** (**ưu**): **________**",
+      "key": "优异优"
+    },
+    {
+      "zh": "2. **品种**（**种**）：**________**",
+      "vi": "3. **Chủng loại** (**loại**): **________**",
+      "key": "品种种"
+    },
+    {
+      "zh": "3. **形态**（**态**）：**________**",
+      "vi": "4. **Hình thái** (**thái**): **________**",
+      "key": "形态态"
+    },
+    {
+      "zh": "4. **调料**（**料**）：**________**",
+      "vi": "5. **Gia vị** (**liệu**): **________**",
+      "key": "调料料"
+    },
+    {
+      "zh": "1. (`她的`) **变化** / (`太`) **大** (`了`)，**我** / (`跟她面对面`) (`都`) (`没`) **认** (`出来`)。（`以至`）",
+      "vi": "2. *(Của cô ấy)* **sự thay đổi** / *(quá)* **lớn** *(rồi)*, **tôi** / *(với cô ấy đối mặt)* *(đều)* *(không)* **nhận** *(ra)* *(đến mức)*",
+      "key": "她的变化太大了我跟她面对面都没认出来以至"
+    },
+    {
+      "zh": "2. (`就是`) (`我们的`) **工作** / **取得** (`了`) / (`很大的`) **成绩**，(`也`) (`不能`) **骄傲**。（`即便……也……`）",
+      "vi": "3. *(Cho dù)* *(của chúng ta)* **công việc** / **đạt được** *(rồi)* / *(rất lớn)* **thành tích**, *(cũng)* *(không được)* **kiêu ngạo** *(cho dù... cũng...)*",
+      "key": "就是我们的工作取得了很大的成绩也不能骄傲即便也"
+    },
+    {
+      "zh": "3. (`所有见过她的`) **人**，**没有** / (`不`) **称赞** / **她** / **漂亮** (`的`)。（`凡是`）",
+      "vi": "4. *(Tất cả từng gặp cô ấy)* **người**, **không có** / *(không)* **khen ngợi** / **cô ấy** / **xinh đẹp** *(đâu)* *(hễ là)*",
+      "key": "所有见过她的人没有不称赞她漂亮的凡是"
+    },
+    {
+      "zh": "4. (`一个国家的`) **希望** / (`就`) **在** / **青少年身上**。（`所在`）",
+      "vi": "5. *(Của một đất nước)* **hy vọng** / *(chính)* **ở** / **trên vai thanh thiếu niên** *(nơi hội tụ)*",
+      "key": "一个国家的希望就在青少年身上所在"
+    },
+    {
+      "zh": "5. (`虽然`) (`不是`) **上下班高峰期**，**这里** / (`还是`) **堵车**。（`照样`）",
+      "vi": "6. *(Tuy)* *(không phải)* **giờ cao điểm đi làm tan tầm**, **ở đây** / *(vẫn)* **tắc đường** *(vẫn như thường)*",
+      "key": "虽然不是上下班高峰期这里还是堵车照样"
+    },
+    {
+      "zh": "6. **他** / (`能`) **取得** / (`这么好的`) **成绩**，**是** / (`因为`) (`平时的`) **勤学苦练**。（`得力于`）",
+      "vi": "7. **Anh ấy** / *(có thể)* **đạt được** / *(tốt như vậy)* **thành tích**, **là** / *(bởi vì)* *(ngày thường)* **sự chăm chỉ khổ luyện** *(nhờ vào)*",
+      "key": "他能取得这么好的成绩是因为平时的勤学苦练得力于"
+    },
+    {
+      "zh": "1. **正宗 凡是 烹饪 就餐 创新**",
+      "vi": "2. **Chính gốc Hễ là Nấu nướng Dùng bữa Sáng tạo**",
+      "key": "正宗凡是烹饪就餐创新"
+    },
+    {
+      "zh": "**妈妈** / **是** / (`个＿＿`) **高手**，(`能`) **做出** / (`各种各样的`) **美味佳肴**。",
+      "vi": "**Mẹ** / **là** / *(một ____)* **cao thủ**, *(có thể)* **làm ra** / *(đủ loại)* **món ngon mỹ vị**",
+      "key": "妈妈是个高手能做出各种各样的美味佳肴"
+    },
+    {
+      "zh": "(`不管多么普通的`) **食材**，(`只要经过妈妈的手`)，(`就`) (`能`) **变成** / (`人间`) **美味**，**＿＿** / (`吃过的`) **人** / **没有** / (`不`) **称赞** (`的`)。",
+      "vi": "*(Bất kể bình thường đến đâu)* **nguyên liệu**, *(chỉ cần qua tay mẹ)*, *(thì)* *(có thể)* **biến thành** / *(nhân gian)* **mỹ vị**, **____** / *(từng ăn qua)* **người** / **không có** / *(không)* **khen ngợi** *(đâu)*",
+      "key": "不管多么普通的食材只要经过妈妈的手就能变成人间美味吃过的人没有不称赞的"
+    },
+    {
+      "zh": "**妈妈** / **是** / **山东人**，(`不但`) (`能`) **做出** / (`＿＿的传统`) **鲁菜**，(`更`) (`能`) (`＿＿式地`) **发明** / (`新的`) **吃法**，**让** / **我们全家人** / (`在＿＿时`)，(`常常`) **充满** (`了`) / **惊喜**。",
+      "vi": "**Mẹ** / **là** / **người Sơn Đông**, *(không chỉ)* *(có thể)* **làm ra** / *(____ truyền thống)* **món Sơn Đông**, *(mà còn)* *(có thể)* *(một cách ____)* **phát minh** / *(mới)* **cách ăn**, **khiến** / **cả nhà chúng tôi** / *(lúc ____)*, *(thường)* **tràn ngập** *(rồi)* / **niềm bất ngờ**",
+      "key": "妈妈是山东人不但能做出的传统鲁菜更能式地发明新的吃法让我们全家人在时常常充满了惊喜"
+    },
+    {
+      "zh": "2. **区域 局限 品种 辽阔 鲜明**",
+      "vi": "3. **Khu vực Giới hạn Chủng loại Bao la Rõ nét**",
+      "key": "区域局限品种辽阔鲜明"
+    },
+    {
+      "zh": "**中国** / **历史** / **悠久**，**土地** / **＿＿**，(`不同＿＿，不同民族的`) **饮食** / (`不但`) **特色** / **＿＿**，(`而且`) **＿＿** / **丰富**。",
+      "vi": "**Trung Quốc** / **lịch sử** / **lâu đời**, **đất đai** / **____**, *(của các ____ khác nhau, dân tộc khác nhau)* **ẩm thực** / *(không chỉ)* **đặc sắc** / **____**, *(mà còn)* **____** / **phong phú**",
+      "key": "中国历史悠久土地不同不同民族的饮食不但特色而且丰富"
+    },
+    {
+      "zh": "(`比如`)：**南方人** / **爱** / **吃** / **米饭**，**北方人** / **爱** / **吃** / **面食**；**山西人** / **喜欢** / **吃** / **醋**，**四川人** / **喜欢** / **吃** / **辣椒**，(`等等`)，(`不过`)，(`随着各地人员流动的增加`)，(`这种`) **＿＿** / (`逐渐`) (`被`) **打破** (`了`)。",
+      "vi": "*(Ví dụ)*: **người miền Nam** / **thích** / **ăn** / **cơm**, **người miền Bắc** / **thích** / **ăn** / **đồ bột mì**; **người Sơn Tây** / **thích** / **ăn** / **giấm**, **người Tứ Xuyên** / **thích** / **ăn** / **ớt**, *(v.v.)*, *(tuy nhiên)*, *(cùng với sự gia tăng di chuyển nhân khẩu các nơi)*, *(này)* **____** / *(dần dần)* *(bị)* **phá vỡ** *(rồi)*",
+      "key": "比如南方人爱吃米饭北方人爱吃面食山西人喜欢吃醋四川人喜欢吃辣椒等等不过随着各地人员流动的增加这种逐渐被打破了"
+    },
+    {
+      "zh": "(`在全国各地的大小城市`)，**你** / (`都`) (`能`) **吃到** / (`来自各处的各种`) **美食**。",
+      "vi": "*(Ở các thành phố lớn nhỏ khắp cả nước)*, **bạn** / *(đều)* *(có thể)* **ăn được** / *(đủ loại đến từ khắp nơi)* **món ngon**",
+      "key": "在全国各地的大小城市你都能吃到来自各处的各种美食"
+    },
+    {
+      "zh": "1. **他们两个人** / **结婚** (`三十多年`)，(`始终`) **相亲相爱**，**是** / (`因为`) **他们** / (`不仅`) **________**，(`而且`) **________**，(`以至`) **________**。",
+      "vi": "2. **Hai người họ** / **kết hôn** *(hơn ba mươi năm)*, *(luôn)* **yêu thương nhau thắm thiết**, **là** / *(bởi vì)* **họ** / *(không chỉ)* **________**, *(mà còn)* **________**, *(đến mức)* **________**",
+      "key": "他们两个人结婚三十多年始终相亲相爱是因为他们不仅而且以至"
+    },
+    {
+      "zh": "2. (`在学习汉语方面`)，**我** / **坚持** / **________**，(`同时`) **________**，(`比如`) **________**，(`凡是`) **________**。",
+      "vi": "3. *(Về phương diện học tiếng Hán)*, **tôi** / **kiên trì** / **________**, *(đồng thời)* **________**, *(ví dụ)* **________**, *(hễ là)* **________**",
+      "key": "在学习汉语方面我坚持同时比如凡是"
+    },
+    {
+      "zh": "1. (`中国`) **饮食文化** / (`为什么`) **具有** / **魅力**？",
+      "vi": "2. *(Trung Quốc)* **văn hóa ẩm thực** / *(tại sao)* **có** / **sức hút**?",
+      "key": "中国饮食文化为什么具有魅力"
+    },
+    {
+      "zh": "2. (`中国文化的`) **核心** / **是** / **什么**？",
+      "vi": "3. *(Của văn hóa Trung Quốc)* **cốt lõi** / **là** / **gì**?",
+      "key": "中国文化的核心是什么"
+    },
+    {
+      "zh": "3. (`中华饮食的`) **发展历程**：**食物** / **来自** / **……**；(`汉唐以后`) **……**",
+      "vi": "4. *(Của ẩm thực Trung Hoa)* **quá trình phát triển**: **thực phẩm** / **đến từ** / **...**; *(sau thời Hán Đường)* **...**",
+      "key": "中华饮食的发展历程食物来自汉唐以后"
+    },
+    {
+      "zh": "4. **食材**：(`以……`) **为** / (`基本`) **原料**；(`同时`) **……**；(`凡是`) **……**",
+      "vi": "5. **Nguyên liệu**: *(lấy...)* **làm** / *(cơ bản)* **nguyên liệu**; *(đồng thời)* **...**; *(hễ là)* **...**",
+      "key": "食材以为基本原料同时凡是"
+    },
+    {
+      "zh": "5. (`中华饮食的`) **发展历程**：(`至于……`)，(`因其……`)，(`甚至`) **……**",
+      "vi": "6. *(Của ẩm thực Trung Hoa)* **quá trình phát triển**: *(còn đối với...)*, *(do nó...)*, *(thậm chí)* **...**",
+      "key": "中华饮食的发展历程至于因其甚至"
+    },
+    {
+      "zh": "6. **加工过程**：(`照样`) **……**，**得力于** / **……**",
+      "vi": "7. **Quá trình chế biến**: *(vẫn như thường)* **...**, **nhờ vào** / **...**",
+      "key": "加工过程照样得力于"
+    },
+    {
+      "zh": "7. **就餐方式**：(`南北朝时期`) **……**",
+      "vi": "8. **Phương thức dùng bữa**: *(thời kỳ Nam Bắc triều)* **...**",
+      "key": "就餐方式南北朝时期"
+    },
+    {
+      "zh": "8. **总结**：**面向** / **……**，(`边`) **……** (`边`) **……**",
+      "vi": "9. **Tổng kết**: **hướng ra** / **...**, *(vừa)* **...** *(vừa)* **...**",
+      "key": "总结面向边边"
+    },
+    {
+      "zh": "(`这篇`) **课文** / **介绍** (`了`) / (`富有魅力的中国`) **饮食文化**，(`分别`) (`从饮食文化的历史发展、食材栽培和选择、就餐方式等几个方面`) **进行** (`了`) / **介绍**，(`请`) **参考** / **练习5**，(`把课文`) **缩写成** / (`300字左右的`) **短文**。",
+      "vi": "*(Bài này)* **bài khóa** / **giới thiệu** *(rồi)* / *(giàu sức cuốn hút của Trung Quốc)* **văn hóa ẩm thực**, *(lần lượt)* *(từ mấy phương diện như lịch sử phát triển của văn hóa ẩm thực, trồng trọt và lựa chọn nguyên liệu, phương thức dùng bữa)* **tiến hành** *(rồi)* / **giới thiệu**, *(xin hãy)* **tham khảo** / **bài tập 5**, *(đem bài khóa)* **rút gọn thành** / *(khoảng 300 chữ)* **đoạn văn ngắn**",
+      "key": "这篇课文介绍了富有魅力的中国饮食文化分别从饮食文化的历史发展食材栽培和选择就餐方式等几个方面进行了介绍请参考练习5把课文缩写成300字左右的短文"
+    }
+  ]
+}
