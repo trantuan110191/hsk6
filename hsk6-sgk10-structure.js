@@ -39,6 +39,7 @@
       '.hsk6-sgk10-zh{font-size:var(--hs10-zh-size,1.1em)!important}',
       '.hsk6-sgk10-vi,.hsk6-sgk10-en{font-size:var(--hs10-vi-size,.9em)!important;color:inherit;opacity:.86}',
       '.hsk6-sgk10-flow > .hsk6-sgk10-vi{margin-top:2px;padding:0!important}',
+      'html body.hsk6-sgk10-structure-on .hsk6-sgk10-flow > .hsk6-sgk10-vi{display:block!important;visibility:visible!important}',
       '.hsk6-sgk10-en{margin-top:2px;opacity:.72}',
       '.hsk6-sgk10-flow.hsk6-sgk10-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px}',
       '.hsk6-sgk10-side > .hsk6-sgk10-vi{margin:0!important;border-inline-start:1px solid #87969d45;padding-inline-start:10px!important}',
@@ -91,15 +92,7 @@
       input.addEventListener('change', event => {
         event.stopPropagation();
         enabled = input.checked;
-        if (enabled) {
-          changingLanguages = true;
-          try {
-            for (const selector of ['#langMenu input[name="lang"][value="zh"]', '#langMenu input[name="lang"][value="vi"]', '#sl-zh', '#sl-vi']) {
-              const language = document.querySelector(selector);
-              if (language && !language.checked) language.click();
-            }
-          } finally { changingLanguages = false; }
-        }
+        if (enabled) ensureBilingual();
         try { localStorage.setItem('hsk6-sgk10-structure', String(enabled)); } catch (_) {}
         reset();
       });
@@ -107,6 +100,19 @@
     }
     addControl(menu, menu.querySelector('.lang-foot'));
     addControl(listenMenu, listenMenu.querySelector('.sl-language-menu-help'));
+
+    function ensureBilingual() {
+      changingLanguages = true;
+      try {
+        for (const selector of ['#langMenu input[name="lang"][value="zh"]', '#langMenu input[name="lang"][value="vi"]', '#sl-zh', '#sl-vi']) {
+          const language = document.querySelector(selector);
+          if (language && !language.checked) {
+            language.checked = true;
+            language.dispatchEvent(new Event('change', { bubbles:true }));
+          }
+        }
+      } finally { changingLanguages = false; }
+    }
 
     function updateControls() {
       document.body.classList.toggle('hsk6-sgk10-structure-on', enabled);
@@ -213,6 +219,7 @@
       return fragment;
     }
     function flow(row, { native = null, blanks = null, languages = ['zh', 'vi'], listening = false, size = null } = {}) {
+      languages = [...new Set(['zh', 'vi', ...languages])];
       const outer = make('div', 'hsk6-sgk10-flow' + (layout === 'side' && languages.includes('zh') && languages.includes('vi') ? ' hsk6-sgk10-side' : ''));
       if (size) {
         if (size.zh) outer.style.setProperty('--hs10-zh-size', size.zh);
@@ -340,12 +347,16 @@
     function schedule() {
       if (!frame) frame = requestAnimationFrame(() => { frame = 0; render(); });
     }
+    if (enabled) ensureBilingual();
     updateControls();
     render();
     const observer = new MutationObserver(schedule);
     for (const root of [reader, study, listen]) observer.observe(root, { childList:true, subtree:true });
     document.addEventListener('change', event => {
-      if (!changingLanguages && event.target.matches('input[name="lang"],#sl-zh,#sl-en,#sl-vi')) reset();
+      if (!changingLanguages && event.target.matches('input[name="lang"],#sl-zh,#sl-en,#sl-vi')) {
+        if (enabled) ensureBilingual();
+        reset();
+      }
     });
   }
 })();

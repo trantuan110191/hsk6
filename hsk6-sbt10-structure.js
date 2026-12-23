@@ -19,7 +19,7 @@
     const audioClass = "sbt-bai10-audio-word";
     const activeClass = "sbt-bai10-audio-word-active";
     const words = new Map(), proxies = new WeakMap();
-    let wordGroups = new WeakMap(), enabled = false, layout = "below", transcripts;
+    let wordGroups = new WeakMap(), enabled = false, layout = "below", transcripts, changingLanguages = false;
     try {
       enabled = localStorage.getItem(storageKey) === "true";
       if (localStorage.getItem(layoutKey) === "side") layout = "side";
@@ -33,6 +33,7 @@
       ".hsk-sbt10-zh,.hsk-sbt10-vi,.hsk-sbt10-en{line-height:1.55;white-space:normal;overflow-wrap:anywhere}",
       ".hsk-sbt10-zh{font-size:var(--sbt10-zh-size,1.1em)!important}",
       ".hsk-sbt10-vi{font-size:var(--sbt10-vi-size,.9em)!important;opacity:.88;margin-top:2px}",
+      "html body.hsk-sbt10-on .hsk-sbt10-block .hsk-sbt10-vi{display:block!important;visibility:visible!important}",
       ".hsk-sbt10-en{font-size:var(--sbt10-en-size,.9em)!important;opacity:.78;margin-top:5px}",
       "body:not(.hsk-sbt10-en-on) .hsk-sbt10-en{display:none!important}",
       ".hsk-sbt10-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}",
@@ -85,6 +86,19 @@
       picker.append(button);
     }
     panel.insertBefore(picker, help);
+
+    function ensureBilingual() {
+      changingLanguages = true;
+      try {
+        for (const lang of ["zh", "vi"]) {
+          const input = panel.querySelector('input[data-lang="' + lang + '"]');
+          if (input && !input.checked) {
+            input.checked = true;
+            input.dispatchEvent(new Event("change", { bubbles:true }));
+          }
+        }
+      } finally { changingLanguages = false; }
+    }
 
     function pieces(raw) {
       const tokens = /(\(\x60[^\x60]*\x60\)|\*\([^)]*\)\*|\*\*[^*]+\*\*|\x60[^\x60]+\x60)/gu;
@@ -283,9 +297,15 @@
         const rows = [...wrap.querySelectorAll("tr.transcript-row,tr.passage-row,tr.question-row,tr.option-row")];
         const entries = [];
         for (const row of rows) {
-          const zh = chineseCell(row), item = data.rows[key(zh?.textContent)];
-          if (!item) continue;
+          const zh = chineseCell(row);
+          let item = data.rows[key(zh?.textContent)];
           const vi = row.querySelector("td.vi");
+          // Questions and options already have native translations, even without annotated pairs.
+          if (!item && enabled && row.matches(".question-row,.option-row") &&
+              zh?.textContent.trim() && vi?.textContent.trim()) {
+            item = { pairs:[{ zh:"**" + zh.textContent.trim() + "**", vi:"**" + vi.textContent.trim() + "**" }] };
+          }
+          if (!item) continue;
           if (vi && item.vi && vi.textContent !== item.vi) vi.textContent = item.vi;
           entries.push({ row, zh, item });
         }
@@ -377,12 +397,17 @@
     }
     toggle.addEventListener("change", () => {
       enabled = toggle.checked;
+      if (enabled) ensureBilingual();
       try { localStorage.setItem(storageKey, String(enabled)); } catch (_) {}
       refresh();
     });
     panel.addEventListener("change", event => {
-      if (event.target.matches("input[data-lang]")) updateLabel();
+      if (event.target.matches("input[data-lang]")) {
+        if (enabled && !changingLanguages) ensureBilingual();
+        updateLabel();
+      }
     });
+    if (enabled) ensureBilingual();
     refresh();
 
     const resizeQueue = new Set();
