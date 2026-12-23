@@ -40,6 +40,194 @@
   document.head.append(style);
 })();
 
+// Full-reading controls stay outside the lesson data and preserve word spans.
+(() => {
+  const reader = document.getElementById("reader");
+  const mode = document.getElementById("modeBtn");
+  const pane = reader?.closest(".pane-reading");
+  const header = pane?.querySelector(".pane-head");
+  if (!reader || !mode || !header || !reader.querySelector(".para-grid")) return;
+
+  const style = document.createElement("style");
+  style.textContent = `
+    html body .hsk6-reader-font-tools { display:inline-flex; align-items:center; gap:4px; flex:none; margin-left:auto; }
+    html body .hsk6-reader-font-tools button {
+      border:1px solid #89959a55; border-radius:6px; background:transparent; color:inherit;
+      font:500 12px/1.2 system-ui,sans-serif; min-height:27px; min-width:27px; padding:3px 7px; cursor:pointer;
+    }
+    html body .hsk6-reader-font-tools button:disabled { opacity:.4; cursor:default; }
+    html body .hsk6-reader-font-tools[hidden], html body .hsk6-reader-divider[hidden] { display:none!important; }
+    html body .pane-reading .pane-head:has(.hsk6-reader-font-tools:not([hidden])) { flex-wrap:wrap; }
+    html body .pane-reading .pane-head:has(.hsk6-reader-font-tools:not([hidden])) > :is(#vocabOpenBtn,.hskv19-leading-tools) {
+      margin-left:0!important;
+    }
+    html body #reader.hsk6-reader-scaled .para-grid .zh {
+      font-size:calc(var(--hsk6-reader-zh-size) * var(--hsk6-reader-scale))!important;
+    }
+    html body #reader.hsk6-reader-scaled .para-grid .en {
+      font-size:calc(var(--hsk6-reader-en-size) * var(--hsk6-reader-scale))!important;
+    }
+    html body #reader.hsk6-reader-scaled .para-grid .vi {
+      font-size:calc(var(--hsk6-reader-vi-size) * var(--hsk6-reader-scale))!important;
+    }
+    html body #reader.hsk6-reader-scaled :is(.reader-audio-word,.inline-word) { font-size:inherit!important; }
+    html body .pane-reading:has(> .hsk6-reader-divider) { position:relative!important; }
+    html body #reader.hsk6-reader-split .para-grid,
+    html body #reader.hsk6-reader-split .para-grid:has(> .langcol[hidden]) {
+      display:grid!important; width:100%!important; min-width:0!important; box-sizing:border-box;
+      grid-template-columns:minmax(0,var(--hsk6-reader-zh-width)) minmax(0,1fr)!important;
+      margin:0!important; padding:0!important; border:0!important;
+    }
+    html body #reader.hsk6-reader-split .para-grid + .para-grid,
+    html body #reader.hsk6-reader-stacked .para-grid + .para-grid { margin-top:.18em!important; }
+    html body #reader.hsk6-reader-split .para-grid:has(> [data-lang="en"]:not([hidden])):has(> [data-lang="vi"]:not([hidden])) {
+      grid-template-columns:minmax(0,var(--hsk6-reader-zh-width)) minmax(0,1fr) minmax(0,1fr)!important;
+    }
+    html body #reader.hsk6-reader-split .para-grid > .langcol:not([hidden]),
+    html body #reader.hsk6-reader-split .para-grid:has(> .langcol[hidden]) > .langcol:not([hidden]) {
+      min-width:0!important; width:auto!important; padding:0 12px!important; border:0!important;
+    }
+    html body #reader.hsk6-reader-split .para-grid > [data-lang="zh"] { padding-left:4px!important; }
+    html body #reader.hsk6-reader-split .para-grid > [data-lang="en"]:not([hidden]) + [data-lang="vi"]:not([hidden]) {
+      border-left:1px solid rgba(120,120,120,.18)!important;
+    }
+    html body #reader.hsk6-reader-stacked .para-grid {
+      display:block!important; width:100%!important; min-width:0!important; margin:0!important; padding:0!important;
+    }
+    html body #reader.hsk6-reader-stacked .para-grid > .langcol:not([hidden]) {
+      display:block!important; width:auto!important; min-width:0!important; padding:0 4px!important; border:0!important;
+    }
+    html body .hsk6-reader-divider {
+      position:absolute; z-index:5; width:11px; transform:translateX(-50%); cursor:col-resize;
+      touch-action:none; outline-offset:1px;
+    }
+    html body .hsk6-reader-divider::before {
+      content:""; position:absolute; top:0; bottom:0; left:5px; width:1px; background:rgba(120,120,120,.38);
+    }
+    html body .hsk6-reader-divider::after {
+      content:""; position:absolute; top:50%; left:4px; width:3px; height:28px; border-radius:3px;
+      transform:translateY(-50%); background:#879397;
+    }
+    html body .hsk6-reader-divider:hover::after, html body .hsk6-reader-divider:focus-visible::after,
+    html body .hsk6-reader-divider.is-dragging::after { background:#536b72; }
+  `;
+  document.head.append(style);
+
+  const readSetting = key => { try { return localStorage.getItem(key); } catch (_) { return null; } };
+  const saveSetting = (key, value) => { try { localStorage.setItem(key, String(value)); } catch (_) {} };
+  const zoomKey = "hsk6-sgk-reader-zoom-v1", widthKey = "hsk6-sgk-reader-width-v1";
+  let zoom = Number(readSetting(zoomKey)) || 100;
+  zoom = Math.max(70, Math.min(200, Math.round(zoom / 10) * 10));
+  let fraction = Number(readSetting(widthKey)) || 0.4;
+  fraction = Math.max(0.22, Math.min(0.76, fraction));
+  for (const lang of ["zh", "en", "vi"]) {
+    const cell = reader.querySelector(lang === "zh" ? ".para-grid [data-lang=zh] .zh" : `.para-grid [data-lang=${lang}]`);
+    const size = cell && parseFloat(getComputedStyle(cell).fontSize);
+    reader.style.setProperty(`--hsk6-reader-${lang}-size`, `${Number.isFinite(size) ? size : lang === "zh" ? 15.6 : 12.9}px`);
+  }
+
+  const tools = document.createElement("div");
+  tools.className = "hsk6-reader-font-tools";
+  tools.setAttribute("role", "group");
+  tools.setAttribute("aria-label", "Cỡ chữ toàn bài");
+  function button(text, label) {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = text; b.title = label; b.setAttribute("aria-label", label);
+    tools.append(b); return b;
+  }
+  const minus = button("A−", "Giảm cỡ chữ toàn bài");
+  const value = button("100%", "Đặt lại cỡ chữ toàn bài");
+  const plus = button("A+", "Tăng cỡ chữ toàn bài");
+  header.insertBefore(tools, header.querySelector("#vocabOpenBtn"));
+  const full = () => mode.getAttribute("aria-pressed") === "false";
+  function setZoom(next, persist = true) {
+    zoom = Math.max(70, Math.min(200, next));
+    reader.style.setProperty("--hsk6-reader-scale", String(zoom / 100));
+    reader.classList.toggle("hsk6-reader-scaled", full() && zoom !== 100);
+    value.textContent = `${zoom}%`;
+    minus.disabled = zoom <= 70; plus.disabled = zoom >= 200;
+    if (persist) saveSetting(zoomKey, zoom);
+  }
+  minus.addEventListener("click", () => setZoom(zoom - 10));
+  plus.addEventListener("click", () => setZoom(zoom + 10));
+  value.addEventListener("click", () => setZoom(100));
+  setZoom(zoom, false);
+
+  const divider = document.createElement("div");
+  divider.className = "hsk6-reader-divider"; divider.hidden = true; divider.tabIndex = 0;
+  divider.setAttribute("role", "separator");
+  divider.setAttribute("aria-orientation", "vertical");
+  divider.setAttribute("aria-label", "Kéo chỉnh độ rộng chữ Hán và bản dịch");
+  divider.title = "Kéo để chỉnh độ rộng; nhấp đúp để đặt lại";
+  pane.append(divider);
+  let geometry = null, frame = 0, pointer = null;
+  function sync() {
+    frame = 0;
+    tools.hidden = !full();
+    reader.classList.toggle("hsk6-reader-scaled", full() && zoom !== 100);
+    const row = reader.querySelector(".para-grid");
+    const zh = row?.querySelector('[data-lang="zh"]:not([hidden])');
+    const translations = row?.querySelectorAll('[data-lang="en"]:not([hidden]), [data-lang="vi"]:not([hidden])').length || 0;
+    const rect = reader.getBoundingClientRect(), box = pane.getBoundingClientRect();
+    const css = getComputedStyle(reader);
+    const left = parseFloat(css.paddingLeft) || 0, right = parseFloat(css.paddingRight) || 0;
+    const width = reader.clientWidth - left - right;
+    const bilingual = full() && !!zh && translations > 0 && width > 0;
+    const room = bilingual && width >= 140 + translations * 150;
+    reader.classList.toggle("hsk6-reader-split", !!room);
+    reader.classList.toggle("hsk6-reader-stacked", !!bilingual && !room);
+    divider.hidden = !room;
+    geometry = null;
+    if (!room) return;
+    const min = Math.max(.22, 120 / width), max = Math.min(.76, 1 - 140 * translations / width);
+    const actual = Math.max(min, Math.min(max, fraction));
+    reader.style.setProperty("--hsk6-reader-zh-width", `${actual * 100}%`);
+    const origin = rect.left + reader.clientLeft + left;
+    geometry = { origin, width, min, max, actual };
+    divider.style.left = `${origin - box.left + width * actual - pane.clientLeft}px`;
+    divider.style.top = `${rect.top - box.top - pane.clientTop}px`;
+    divider.style.height = `${rect.height}px`;
+    divider.setAttribute("aria-valuemin", String(Math.round(min * 100)));
+    divider.setAttribute("aria-valuemax", String(Math.round(max * 100)));
+    divider.setAttribute("aria-valuenow", String(Math.round(actual * 100)));
+    divider.setAttribute("aria-valuetext", `Chữ Hán ${Math.round(actual * 100)}%, bản dịch ${Math.round((1 - actual) * 100)}%`);
+  }
+  function schedule() { if (!frame) frame = requestAnimationFrame(sync); }
+  function setWidth(next) {
+    if (!geometry) return;
+    fraction = Math.max(geometry.min, Math.min(geometry.max, next));
+    sync();
+  }
+  divider.addEventListener("pointerdown", event => {
+    if (!geometry || (event.pointerType === "mouse" && event.button !== 0)) return;
+    pointer = event.pointerId; divider.setPointerCapture(pointer);
+    divider.classList.add("is-dragging"); event.preventDefault();
+  });
+  divider.addEventListener("pointermove", event => {
+    if (pointer === event.pointerId && geometry) setWidth((event.clientX - geometry.origin) / geometry.width);
+  });
+  function finish(event) {
+    if (pointer !== event.pointerId) return;
+    pointer = null; divider.classList.remove("is-dragging"); saveSetting(widthKey, fraction);
+    try { divider.releasePointerCapture(event.pointerId); } catch (_) {}
+  }
+  divider.addEventListener("pointerup", finish); divider.addEventListener("pointercancel", finish);
+  divider.addEventListener("dblclick", () => { fraction = .4; saveSetting(widthKey, fraction); sync(); });
+  divider.addEventListener("keydown", event => {
+    if (!geometry || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+    event.preventDefault();
+    setWidth(event.key === "Home" ? geometry.min : event.key === "End" ? geometry.max :
+      geometry.actual + (event.key === "ArrowLeft" ? -.02 : .02));
+    saveSetting(widthKey, fraction);
+  });
+  mode.addEventListener("click", schedule);
+  document.addEventListener("change", event => { if (event.target.matches?.('input[name="lang"]')) schedule(); });
+  if (window.ResizeObserver) {
+    const resize = new ResizeObserver(schedule); resize.observe(reader); resize.observe(pane);
+  } else window.addEventListener("resize", schedule);
+  sync();
+})();
+
 // Start listening with the audio panel collapsed and only Chinese visible.
 // Use the lesson's own controls so its layout and playback state stay in sync.
 (() => {
