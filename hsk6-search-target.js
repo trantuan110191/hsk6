@@ -145,6 +145,17 @@
   }
 })();
 
+// Load the optional structure view only for SBT lesson 9.
+(() => {
+  const source = document.currentScript?.src;
+  let path;
+  try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
+  if (!source || !/\/SBT\/[^/]+\/Bài 09\//u.test(path)) return;
+  const script = document.createElement("script");
+  script.src = new URL("hsk6-sbt09-structure.js?v=1", source).href;
+  document.head.append(script);
+})();
+
 // Load the in-page dictionary control without changing individual lesson HTML.
 (() => {
   const source = document.currentScript?.src;
