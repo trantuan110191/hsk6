@@ -530,6 +530,10 @@ body.lang-one.lang-hide-en.lang-hide-vi .hskv30-dialogue-turn{
 })();
 </script>
 
+<style>
+  #tocWorkspace { scroll-margin-top: 96px; }
+  @media (max-width: 760px) { #tocWorkspace { scroll-margin-top: 180px; } }
+</style>
 </head>
 <body>
 <header class="appbar glass" aria-label="Thanh điều khiển">
@@ -618,11 +622,17 @@ function closeQuickMenu(){$('quickMenu').hidden=true;$('gridBtn').setAttribute('
 $('gridBtn').addEventListener('click',()=>{let willOpen=$('quickMenu').hidden;$('quickMenu').hidden=!willOpen;$('gridBtn').setAttribute('aria-expanded',String(willOpen))});
 document.addEventListener('pointerdown',event=>{if(!event.target.closest('.appbar'))closeQuickMenu()});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeQuickMenu();if(document.activeElement===$('searchInput'))$('searchInput').blur()};if(event.key==='/'&&!['INPUT','TEXTAREA'].includes(document.activeElement?.tagName)){event.preventDefault();$('searchInput').focus()}});
-function switchBook(next){if(!['SGK','SBT'].includes(next))return;currentBook=next;closeQuickMenu();renderToc()}
+function switchBook(next){
+ if(!['SGK','SBT'].includes(next))return;
+ currentBook=next;closeQuickMenu();renderToc();
+ try{const url=new URL(location.href);if(url.searchParams.has('book')){url.searchParams.set('book',next);history.replaceState(null,'',url)}}catch(_){}
+}
 document.querySelectorAll('[data-book-switch],[data-menu-book]').forEach(btn=>btn.addEventListener('click',()=>switchBook(btn.dataset.bookSwitch||btn.dataset.menuBook)));
 function createLesson(n){const btn=document.createElement('button');btn.className='lesson';btn.type='button';const no=document.createElement('span');no.className='lesson-number';no.textContent='BÀI '+String(n).padStart(2,'0');const ti=document.createElement('span');ti.className='lesson-title';ti.lang='zh-Hans';const phrase=LESSONS[n-1];ti.append(document.createTextNode(phrase.slice(0,-2)));const tail=document.createElement('span');tail.className='lesson-tail';tail.append(document.createTextNode(phrase.slice(-2)));const tag=document.createElement('sup');tag.className='lesson-inline-tag';tag.textContent=currentBook;tail.append(tag);ti.append(tail);btn.append(no,ti);btn.setAttribute('aria-label',`${currentBook} Bài ${String(n).padStart(2,'0')} ${phrase}`);btn.addEventListener('click',()=>{window.location.href=lessonHref(currentBook,n)});return btn}
 function renderToc(){document.documentElement.dataset.book=currentBook;const sbt=currentBook==='SBT';$('pageTitle').textContent=sbt?'Sách bài tập':'Sách giáo khoa';$('pageDescription').textContent=sbt?'Luyện tập và củng cố kiến thức · 40 bài':'Bài khóa và nội dung học tập · 40 bài';$('sectionTitle').textContent='Mục lục '+SOURCE_NAMES[currentBook].toLowerCase();$('footerNote').textContent=`Đang xem: ${currentBook} · Đã liên kết với HTML và MP3 gốc`;document.querySelectorAll('[data-book-switch]').forEach(b=>{const on=b.dataset.bookSwitch===currentBook;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1});document.querySelectorAll('[data-menu-book]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.menuBook===currentBook)));$('lessonLeft').replaceChildren(...Array.from({length:20},(_,i)=>createLesson(i+1)));$('lessonRight').replaceChildren(...Array.from({length:20},(_,i)=>createLesson(i+21)))}
 renderToc();
+const requestedBook=new URLSearchParams(location.search).get('book');
+if(requestedBook==='SGK'||requestedBook==='SBT')switchBook(requestedBook);
 const searchInput=$('searchInput');
 const searchBookSGK=$('searchSGK'),searchBookSBT=$('searchSBT');
 const fromSel=$('fromLesson'),toSel=$('toLesson');

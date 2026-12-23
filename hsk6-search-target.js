@@ -1,3 +1,18 @@
+// Resolve Home from the site script, not from the nested lesson directory.
+(() => {
+  const source = document.currentScript?.src;
+  if (!source) return;
+  const homeLinks = document.querySelectorAll("a.sgk-site-home, a.sbt-site-home, a#sbtSiteHome");
+  for (const link of homeLinks) {
+    const url = new URL("index.html", source);
+    url.searchParams.set("book", link.matches(".sbt-site-home, #sbtSiteHome") ? "SBT" : "SGK");
+    url.hash = "tocWorkspace";
+    link.href = url.href;
+    link.title = "Về mục lục chọn bài";
+    link.setAttribute("aria-label", "Về mục lục chọn bài");
+  }
+})();
+
 // Load the in-page dictionary control without changing individual lesson HTML.
 (() => {
   const source = document.currentScript?.src;
