@@ -152,7 +152,7 @@
   try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
   if (!source || !/\/SBT\/[^/]+\/Bài 09\//u.test(path)) return;
   const script = document.createElement("script");
-  script.src = new URL("hsk6-sbt09-structure.js?v=3", source).href;
+  script.src = new URL("hsk6-sbt09-structure.js?v=4", source).href;
   document.head.append(script);
 })();
 
