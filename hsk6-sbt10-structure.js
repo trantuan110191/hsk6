@@ -4,16 +4,19 @@
   const panel = document.getElementById("langPanel");
   if (!source || !panel) return;
 
-  fetch(new URL("hsk6-sbt10-structure-data.json?v=1", source))
-    .then(response => {
-      if (!response.ok) throw new Error("Translation data unavailable");
-      return response.json();
-    })
-    .then(init)
-    .catch(() => {});
+  const load = name => fetch(new URL(name, source)).then(response => {
+    if (!response.ok) throw new Error("Translation data unavailable");
+    return response.json();
+  });
+  Promise.all([
+    load("hsk6-sbt10-structure-data.json?v=1"),
+    load("hsk6-sbt10-answer-pairs.json?v=1").catch(() => [])
+  ]).then(([data, answers]) => init(data, answers)).catch(() => {});
 
-  function init(data) {
+  function init(data, answers) {
     const key = s => (s || "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+    const answerPairs = new Map(answers.map(pair => [key(pair[0]), pair]));
+    const answerSources = new Map();
     const storageKey = "hsk6-sbt10-structure-visible";
     const layoutKey = "hsk6-sbt10-structure-layout";
     const audioClass = "sbt-bai10-audio-word";
@@ -34,6 +37,11 @@
       ".hsk-sbt10-zh{font-size:var(--sbt10-zh-size,1.1em)!important}",
       ".hsk-sbt10-vi{font-size:var(--sbt10-vi-size,.9em)!important;opacity:.88;margin-top:2px}",
       "html body.hsk-sbt10-on .hsk-sbt10-block .hsk-sbt10-vi{display:block!important;visibility:visible!important}",
+      "html body.hsk-sbt10-on .hsk-sbt10-answer-text strong{font-weight:700!important;font-style:normal!important;font-synthesis:weight style!important}",
+      "html body.hsk-sbt10-on .hsk-sbt10-answer-text em{font-weight:400!important;font-style:italic!important;opacity:.72!important;font-synthesis:weight style!important}",
+      "html body.hsk-sbt10-on .hsk-sbt10-answer-below > td.vi{display:none!important}",
+      ".hsk-sbt10-answer-vi{display:block;margin-top:3px;line-height:1.55;opacity:.88}",
+      "body.lang-hide-en.hsk-sbt10-on .hsk-sbt10-answer-below > td.zh{width:100%!important}",
       ".hsk-sbt10-en{font-size:var(--sbt10-en-size,.9em)!important;opacity:.78;margin-top:5px}",
       "body:not(.hsk-sbt10-en-on) .hsk-sbt10-en{display:none!important}",
       ".hsk-sbt10-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}",
@@ -250,6 +258,42 @@
       return option || cell;
     }
 
+    function answerText(raw) {
+      const text = document.createElement("span");
+      text.className = "hsk-sbt10-answer-text";
+      raw.split("|").forEach((part, index) => {
+        if (index) text.append(document.createTextNode(" / "));
+        for (const [i, token] of (part.match(/\([^()]*\)|[^()]+/gu) || []).entries()) {
+          if (i) text.append(document.createTextNode(" "));
+          const el = document.createElement(token.startsWith("(") ? "em" : "strong");
+          el.textContent = token;
+          text.append(el);
+        }
+      });
+      return text;
+    }
+
+    function decorateAnswer(row) {
+      if (!enabled || answerSources.has(row)) return;
+      const zh = chineseCell(row), vi = row.querySelector("td.vi");
+      const pair = answerPairs.get(key(zh?.textContent));
+      if (!zh || !vi || !pair) return;
+      const zhContent = document.createDocumentFragment(), viContent = document.createDocumentFragment();
+      zhContent.append(...zh.childNodes);
+      viContent.append(...vi.childNodes);
+      answerSources.set(row, { zh, vi, zhContent, viContent });
+      zh.append(answerText(pair[0]));
+      vi.append(answerText(pair[1]));
+      if (layout === "below") {
+        const below = document.createElement("span");
+        below.className = "hsk-sbt10-answer-vi";
+        below.lang = "vi";
+        below.append(answerText(pair[1]));
+        zh.append(below);
+        row.classList.add("hsk-sbt10-answer-below");
+      }
+    }
+
     function sizeBlock(block, wrap) {
       for (const lang of ["zh", "vi", "en"]) {
         const cell = wrap.querySelector("td." + lang);
@@ -295,16 +339,17 @@
       wraps.push(...(root.querySelectorAll?.(".table-wrap") || []));
       for (const wrap of wraps) {
         const rows = [...wrap.querySelectorAll("tr.transcript-row,tr.passage-row,tr.question-row,tr.option-row")];
+        if (rows.some(row => row.matches(".question-row,.option-row"))) {
+          if (!wrap.closest('.qcard[aria-hidden="true"]')) {
+            for (const row of rows) if (row.matches(".question-row,.option-row")) decorateAnswer(row);
+          }
+          continue;
+        }
         const entries = [];
         for (const row of rows) {
           const zh = chineseCell(row);
-          let item = data.rows[key(zh?.textContent)];
+          const item = data.rows[key(zh?.textContent)];
           const vi = row.querySelector("td.vi");
-          // Questions and options already have native translations, even without annotated pairs.
-          if (!item && enabled && row.matches(".question-row,.option-row") &&
-              zh?.textContent.trim() && vi?.textContent.trim()) {
-            item = { pairs:[{ zh:"**" + zh.textContent.trim() + "**", vi:"**" + vi.textContent.trim() + "**" }] };
-          }
           if (!item) continue;
           if (vi && item.vi && vi.textContent !== item.vi) vi.textContent = item.vi;
           entries.push({ row, zh, item });
@@ -322,6 +367,12 @@
     }
 
     function clearRendered() {
+      for (const [row, { zh, vi, zhContent, viContent }] of answerSources) {
+        zh.replaceChildren(zhContent);
+        vi.replaceChildren(viContent);
+        row.classList.remove("hsk-sbt10-answer-below");
+      }
+      answerSources.clear();
       document.querySelectorAll(".hsk-sbt10-block").forEach(el => el.remove());
       document.querySelectorAll(".hsk-sbt10-source").forEach(el => el.classList.remove("hsk-sbt10-source"));
       for (const [word, group] of words) {
