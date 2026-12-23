@@ -13,6 +13,138 @@
   }
 })();
 
+// Copy source Chinese in lesson order, without translations or repeated shared passages.
+(() => {
+  const homes = [...document.querySelectorAll("a.sgk-site-home, a.sbt-site-home, a#sbtSiteHome")];
+  if (!homes.length) return;
+  const hasHan = text => /\p{Script=Han}/u.test(text || "");
+  const clean = text => String(text || "").replace(/\s+/g, " ").trim();
+  function cellText(cell) {
+    const copy = cell.cloneNode(true);
+    copy.querySelectorAll("button, input, select, script, .en, .vi").forEach(el => el.remove());
+    return clean(copy.textContent);
+  }
+  function sgkText() {
+    const read = id => JSON.parse(document.getElementById(id)?.textContent || "null");
+    const lesson = read("lessonData"), study = read("studyData");
+    if (!lesson?.paragraphs) return "";
+    const blocks = [], seen = new Set();
+    const add = text => {
+      const value = String(text || "").trim(), key = clean(value);
+      if (hasHan(value) && !seen.has(key)) { blocks.push(value); seen.add(key); }
+    };
+    for (const p of lesson.paragraphs) add(p.zh);
+    if (lesson.vocabulary?.length) add(lesson.vocabulary.map(w => w.zh).filter(hasHan).join("、"));
+    for (const line of study?.warmup || []) {
+      if (/\bZIP\b/i.test(line)) continue;
+      const text = line.replace(/[（(][^（）()]*[A-Za-zÀ-ỹ][^（）()]*[）)]/gu, "");
+      if (/[A-Za-zÀ-ỹ]/u.test(text)) {
+        for (const part of text.match(/[\p{Script=Han}，。！？；：、…“”‘’《》]+/gu) || []) add(part);
+      } else add(text);
+    }
+    for (const g of study?.grammar || []) {
+      add(String(g.term || "").replace(/[（(][^（）()]*\p{Script=Latin}[^（）()]*[）)]/gu, ""));
+      if (hasHan(g.tip) && !/[A-Za-zÀ-ỹ]/u.test(g.tip)) add(g.tip);
+      for (const ex of g.examples || []) add(ex.zh);
+    }
+    for (const c of study?.collocations || []) {
+      add([c.term, c.uses].filter(Boolean).join(" ↔ "));
+      if (c.exampleSentence && !/\p{Script=Latin}/u.test(c.exampleSentence)) add(c.exampleSentence);
+      for (const ex of c.translatedExamples || []) add(ex.zh);
+    }
+    const groups = study?.practice?.length ? study.practice.map(g => g.items || []) :
+      [study?.comparison, study?.ex1, study?.ex2, study?.ex3, study?.expand].filter(Array.isArray);
+    for (const group of groups) {
+      for (const q of group) {
+        const lines = [q.zh || q.sentence, q.term, ...(q.words || []),
+          ...(q.options || []).map(o => typeof o === "string" ? o : o.value)].filter(hasHan);
+        if (lines.length) {
+          add(`${q.n}. ${[...new Set(lines)].join("\n")}`);
+          for (const line of lines) seen.add(clean(line));
+        }
+      }
+      blocks.push("");
+    }
+    const apply = study?.apply;
+    if (apply) {
+      add(apply.zh);
+      for (const r of apply.retellTranslated || []) add(r.zh);
+      add(apply.writing);
+    }
+    return blocks.join("\n\n").trim();
+  }
+  function sbtText() {
+    const script = document.getElementById("hsk6-replace-text-runtime");
+    const raw = script?.textContent.match(/^const HSK6_DATA=(\{[^\r\n]*\});\s*$/m)?.[1];
+    let data;
+    try { data = raw ? JSON.parse(raw) : null; } catch (_) { return ""; }
+    if (!data?.transcripts) return "";
+    const cards = [...document.querySelectorAll(".qcard[id^=q]")]
+      .map(el => ({ el, n: Number(el.id.slice(1)) })).filter(q => q.n > 0).sort((a, b) => a.n - b.n);
+    const blocks = [], passages = new Set();
+    for (const { el, n } of cards) {
+      const lines = [...el.querySelectorAll(".zh")].map(cell => {
+        const letter = cell.closest(".option-row")?.querySelector("[data-letter]")?.dataset.letter;
+        const text = cellText(cell);
+        return text ? (letter ? `${letter}. ${text}` : text) : "";
+      }).filter(Boolean);
+      const template = document.createElement("template");
+      template.innerHTML = data?.transcripts?.[n] || "";
+      const passage = [...template.content.querySelectorAll(".zh")].map(cellText).filter(Boolean).join("\n");
+      const fresh = passage && !passages.has(passage) && !lines.includes(passage);
+      if (passage) passages.add(passage);
+      const parts = [`${n}.`];
+      if (fresh && n < 37) parts.push(passage);
+      parts.push(...lines);
+      if (fresh && n >= 37) parts.push(passage);
+      if (parts.length > 1) blocks.push(parts.join("\n"));
+    }
+    return blocks.join("\n\n");
+  }
+  async function copyText(text) {
+    if (navigator.clipboard?.writeText) {
+      try { await navigator.clipboard.writeText(text); return; } catch (_) {}
+    }
+    const focused = document.activeElement, field = document.createElement("textarea");
+    field.value = text; field.setAttribute("readonly", "");
+    field.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0";
+    document.body.append(field);
+    try {
+      field.select();
+      if (!document.execCommand("copy")) throw new Error("Copy failed");
+    } finally {
+      field.remove(); focused?.focus?.({ preventScroll:true });
+    }
+  }
+  const style = document.createElement("style");
+  style.textContent = `
+    html body .hsk6-copy-han { display:inline-flex; align-items:center; justify-content:center; flex:none;
+      border:1px solid #89959a55; border-radius:9px; background:transparent; color:inherit;
+      padding:6px 9px; min-height:31px; font:500 12px/1.2 system-ui,sans-serif; cursor:pointer; white-space:nowrap; }
+    html body .hsk6-copy-han:hover, html body .hsk6-copy-han:focus-visible { background:#89959a20; }
+  `;
+  document.head.append(style);
+  for (const home of homes) {
+    const button = document.createElement("button");
+    button.type = "button"; button.className = "hsk6-copy-han";
+    button.textContent = "Copy chữ Hán";
+    button.title = "Sao chép toàn bộ chữ Hán theo thứ tự bài";
+    button.setAttribute("aria-label", button.title);
+    let timer;
+    button.addEventListener("click", async () => {
+      try {
+        const text = document.getElementById("reader") ? sgkText() : sbtText();
+        if (!text) throw new Error("No Chinese text");
+        await copyText(text);
+        button.textContent = "Đã copy";
+      } catch (_) { button.textContent = "Không copy được"; }
+      clearTimeout(timer);
+      timer = setTimeout(() => { button.textContent = "Copy chữ Hán"; }, 2000);
+    });
+    home.after(button);
+  }
+})();
+
 // Load the in-page dictionary control without changing individual lesson HTML.
 (() => {
   const source = document.currentScript?.src;
@@ -22,7 +154,7 @@
   document.head.append(script);
   if (document.getElementById("reader") && document.getElementById("sgk11-word-cues")) {
     const audio = document.createElement("script");
-    audio.src = new URL("hsk6-reading-audio.js?v=3", source).href;
+    audio.src = new URL("hsk6-reading-audio.js?v=4", source).href;
     document.head.append(audio);
   }
 })();

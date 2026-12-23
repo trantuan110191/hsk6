@@ -304,7 +304,8 @@
   }, true);
   document.addEventListener("click", event => {
     if ((active || paused) && event.isTrusted && event.target instanceof Element &&
-        event.target.closest("button, a") && !control?.contains(event.target) && !readButton?.contains(event.target)) stop();
+        event.target.closest("button, a") && !event.target.closest(".hsk6-copy-han") &&
+        !control?.contains(event.target) && !readButton?.contains(event.target)) stop();
   }, true);
   document.addEventListener("keydown", event => { if ((active || paused) && event.key === "Escape") stop(); });
   window.addEventListener("pagehide", stop);
