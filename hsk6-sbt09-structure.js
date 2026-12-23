@@ -32,11 +32,10 @@
       "body.hsk-structure-on .hsk-structure-source{display:none!important}",
       ".hsk-structure-block{display:block;margin:4px 0 8px;padding:8px 10px;color:inherit;min-width:0}",
       ".hsk-structure-entry+.hsk-structure-entry,.hsk-structure-pair+.hsk-structure-pair{border-top:1px solid #87969d35;margin-top:8px;padding-top:8px}",
-      ".hsk-structure-units{display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px 6px}",
-      ".hsk-structure-unit{display:grid;grid-template-rows:auto auto;align-content:start;max-width:100%;min-width:0}",
-      ".hsk-structure-zh,.hsk-structure-vi,.hsk-structure-en-line{line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap}",
+      ".hsk-structure-zh,.hsk-structure-vi,.hsk-structure-en-line{line-height:1.55;overflow-wrap:anywhere;white-space:normal}",
       ".hsk-structure-zh{font-size:var(--hsk-structure-zh-size,1.1em)}",
       ".hsk-structure-vi{font-size:var(--hsk-structure-vi-size,.9em);opacity:.88}",
+      ".hsk-structure-below .hsk-structure-vi{margin-top:2px}",
       ".hsk-structure-en-line{font-size:var(--hsk-structure-en-size,.9em);opacity:.78;margin-top:5px}",
       "body:not(.hsk-structure-en) .hsk-structure-en-line{display:none}",
       ".hsk-structure-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}",
@@ -173,36 +172,17 @@
       const block = document.createElement("div");
       block.className = "hsk-structure-pair";
       const zh = pieces(pair.zh), vi = pieces(pair.vi);
-      if (layout === "below" && zh.length === vi.length) {
-        const units = document.createElement("div");
-        units.className = "hsk-structure-units";
-        units.lang = "zh-CN";
-        for (let i = 0; i < zh.length; i++) {
-          const unit = document.createElement("div");
-          unit.className = "hsk-structure-unit";
-          const chinese = document.createElement("div"), vietnamese = document.createElement("div");
-          chinese.className = "hsk-structure-zh";
-          vietnamese.className = "hsk-structure-vi";
-          vietnamese.lang = "vi";
-          appendPiece(chinese, zh[i], timing);
-          appendPiece(vietnamese, vi[i], null);
-          unit.append(chinese, vietnamese);
-          units.append(unit);
-        }
-        block.append(units);
-      } else {
-        const side = document.createElement("div");
-        side.className = "hsk-structure-side";
-        const chinese = document.createElement("div"), vietnamese = document.createElement("div");
-        chinese.className = "hsk-structure-zh";
-        chinese.lang = "zh-CN";
-        vietnamese.className = "hsk-structure-vi";
-        vietnamese.lang = "vi";
-        for (const p of zh) appendPiece(chinese, p, timing);
-        for (const p of vi) appendPiece(vietnamese, p, null);
-        side.append(chinese, vietnamese);
-        block.append(side);
-      }
+      const flow = document.createElement("div");
+      flow.className = layout === "side" ? "hsk-structure-side" : "hsk-structure-below";
+      const chinese = document.createElement("div"), vietnamese = document.createElement("div");
+      chinese.className = "hsk-structure-zh";
+      chinese.lang = "zh-CN";
+      vietnamese.className = "hsk-structure-vi";
+      vietnamese.lang = "vi";
+      for (const p of zh) appendPiece(chinese, p, timing);
+      for (const p of vi) appendPiece(vietnamese, p, null);
+      flow.append(chinese, vietnamese);
+      block.append(flow);
       entry.append(block);
     }
 
