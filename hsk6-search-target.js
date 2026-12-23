@@ -7,9 +7,26 @@
   document.head.append(script);
   if (document.getElementById("reader") && document.getElementById("sgk11-word-cues")) {
     const audio = document.createElement("script");
-    audio.src = new URL("hsk6-reading-audio.js?v=2", source).href;
+    audio.src = new URL("hsk6-reading-audio.js?v=3", source).href;
     document.head.append(audio);
   }
+})();
+
+// Make playback underlines a little clearer without changing text or layout.
+(() => {
+  const style = document.createElement("style");
+  style.textContent = `
+    html body #sgk-listen-app #sl-language-content .sl-zh .sgk-follow-word.sgk-follow-current,
+    html body #reader .para .zh .inline-word.marked,
+    html body :is(span,button)[class*="-audio-word-active"],
+    html body #v10-fixed-area :is(.sbt11-audio-fallback,.sbt11-long-audio-fallback,.sbt11-long-word-fallback,.sbt11-1522-word.sbt11-1522-lit) {
+      text-decoration-thickness:2px!important;
+    }
+    html body ::highlight(sbt11-audio-word), html body ::highlight(sbt11-long-audio-word) {
+      text-decoration-thickness:2px!important;
+    }
+  `;
+  document.head.append(style);
 })();
 
 // Present the complete SGK reading as prose while keeping paragraph IDs for

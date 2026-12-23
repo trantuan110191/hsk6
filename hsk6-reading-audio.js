@@ -101,8 +101,38 @@
   }
   followListening();
 
-  let audio, control, label, frame = 0, end = null, request = 0, active = false;
+  let audio, control, label, toggle, readButton, frame = 0, end = null, request = 0, active = false, paused = false;
+  let pendingSeek = null;
   let readerSegments, readerIndex = -1;
+  function syncButtons() {
+    const text = paused ? "Phát tiếp" : active ? "Tạm dừng" : "Phát bài";
+    if (toggle) toggle.textContent = paused ? "Phát tiếp" : "Tạm dừng";
+    if (readButton) {
+      readButton.textContent = text;
+      readButton.title = paused ? "Phát tiếp tại vị trí đã dừng" : active ? "Tạm dừng" : "Phát từ khổ đang xem";
+    }
+  }
+  const reader = document.getElementById("reader"), mode = document.getElementById("modeBtn");
+  const header = reader?.closest(".pane-reading")?.querySelector(".pane-head");
+  if (header && mode) {
+    const style = document.createElement("style");
+    style.textContent = ".hsk6-reader-play-all[hidden]{display:none!important}";
+    document.head.append(style);
+    readButton = document.createElement("button");
+    readButton.type = "button"; readButton.className = "btn hsk6-reader-play-all";
+    header.insertBefore(readButton, header.querySelector(".hsk6-reader-font-tools, #vocabOpenBtn"));
+    const syncMode = () => { readButton.hidden = mode.getAttribute("aria-pressed") !== "false"; };
+    new MutationObserver(syncMode).observe(mode, { attributes:true, attributeFilter:["aria-pressed"] });
+    syncMode(); syncButtons();
+    readButton.addEventListener("click", () => {
+      if (paused) { resume(); return; }
+      if (active) { pause(); return; }
+      const top = reader.getBoundingClientRect().top;
+      const para = [...reader.querySelectorAll(".para:not([hidden])")].find(p => p.getBoundingClientRect().bottom > top + 4);
+      const cell = para?.querySelector('.para-grid [data-lang="zh"] .zh');
+      if (cell) window.hsk6PlayReadingAudio(cell, null);
+    });
+  }
   function makeControl() {
     if (control) return;
     const style = document.createElement("style");
@@ -113,6 +143,7 @@
         box-shadow:0 3px 12px #0002; font:14px/1.4 system-ui,sans-serif; color-scheme:light dark; }
       .hsk6-reader-audio button { border:1px solid #89959a; border-radius:6px; padding:4px 9px;
         background:transparent; color:inherit; cursor:pointer; font:inherit; }
+      .hsk6-reader-audio button[hidden] { display:none; }
     `;
     document.head.append(style);
     control = document.createElement("div");
@@ -120,22 +151,55 @@
     control.hidden = true;
     label = document.createElement("span");
     label.setAttribute("role", "status");
-    const stopButton = document.createElement("button");
-    stopButton.type = "button";
-    stopButton.textContent = "Dừng";
-    stopButton.addEventListener("click", stop);
-    control.append(label, stopButton);
+    toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.textContent = "Tạm dừng";
+    toggle.addEventListener("click", () => paused ? resume() : pause());
+    const close = document.createElement("button");
+    close.type = "button"; close.textContent = "×";
+    close.setAttribute("aria-label", "Dừng và đóng trình phát");
+    close.addEventListener("click", stop);
+    control.append(label, toggle, close);
     document.body.append(control);
   }
   function stop() {
     request++;
     active = false;
+    paused = false;
+    pendingSeek = null;
     end = null;
     readerIndex = -1;
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     audio?.pause();
     if (control) control.hidden = true;
+    syncButtons();
+  }
+  function pause() {
+    if (!active) return;
+    request++;
+    active = false;
+    paused = true;
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    audio.pause();
+    label.textContent = end === null ? "Đã tạm dừng MP3" : `Đã tạm dừng khổ ${readerIndex + 1}`;
+    syncButtons();
+  }
+  function playCurrent(ticket) {
+    try {
+      Promise.resolve(audio.play()).then(() => {
+        if (ticket === request && active && !frame) frame = requestAnimationFrame(checkEnd);
+      }).catch(() => { if (active) fail(ticket); });
+    } catch (_) { if (active) fail(ticket); }
+  }
+  function resume() {
+    if (!paused || !audio) return;
+    paused = false;
+    active = true;
+    syncButtons();
+    label.textContent = end === null ? "Đang phát MP3" : `Đang phát khổ ${readerIndex + 1}`;
+    playCurrent(++request);
   }
   function showReaderParagraph(i) {
     const step = document.querySelector(`#steps [data-step="${i + 1}"]`);
@@ -166,6 +230,7 @@
     stop();
     makeControl();
     label.textContent = "Không phát được MP3 của bài này.";
+    toggle.hidden = true;
     control.hidden = false;
   }
   function paragraphOffset(cell, paragraph) {
@@ -188,7 +253,7 @@
     const segment = (savedSegments || map.segments)[i];
     if (!paragraph || !segment) return;
     const offset = paragraphOffset(cell, paragraph);
-    const position = offset === null ? -1 : offset + index;
+    const position = offset === null || !Number.isInteger(index) ? -1 : offset + index;
     const cue = (cues[i] || []).find(w => w.at <= position && position < w.at + w.text.length &&
       paragraph.zh.slice(w.at, w.at + w.text.length) === w.text);
     const timed = Number.isFinite(segment.start) && Number.isFinite(segment.end) && segment.end > segment.start;
@@ -208,6 +273,9 @@
         if (active) advanceReader();
       });
       audio.addEventListener("ended", stop);
+      audio.addEventListener("loadedmetadata", () => {
+        if (pendingSeek !== null) { audio.currentTime = pendingSeek; pendingSeek = null; }
+      });
     }
     stop();
     const ticket = request;
@@ -215,30 +283,29 @@
     readerIndex = i;
     showReaderParagraph(i);
     makeControl();
+    toggle.hidden = false;
+    toggle.textContent = "Tạm dừng";
     label.textContent = validCue ? `Đang phát từ ${cue.text}` : timed ?
       `Phát từ đầu khổ ${i + 1} (chưa có mốc từng từ)` : "Phát từ đầu MP3 (chưa có mốc)";
     control.hidden = false;
     active = true;
+    syncButtons();
     end = timed ? segment.end : null;
     const src = new URL(path, location.href).href;
     if (audio.src !== src) audio.src = src;
-    audio.onloadedmetadata = () => {
-      if (ticket === request && Math.abs(audio.currentTime - start) > 0.08) audio.currentTime = start;
-    };
+    pendingSeek = audio.readyState < 1 ? start : null;
     try {
       audio.currentTime = start;
-      Promise.resolve(audio.play()).then(() => {
-        if (ticket === request && active && !frame) frame = requestAnimationFrame(checkEnd);
-      }).catch(() => fail(ticket));
+      playCurrent(ticket);
     } catch (_) { fail(ticket); }
   };
   document.addEventListener("play", event => {
-    if (active && event.target instanceof HTMLMediaElement && event.target !== audio) stop();
+    if ((active || paused) && event.target instanceof HTMLMediaElement && event.target !== audio) stop();
   }, true);
   document.addEventListener("click", event => {
-    if (active && event.isTrusted && event.target instanceof Element &&
-        event.target.closest("button, a") && !control?.contains(event.target)) stop();
+    if ((active || paused) && event.isTrusted && event.target instanceof Element &&
+        event.target.closest("button, a") && !control?.contains(event.target) && !readButton?.contains(event.target)) stop();
   }, true);
-  document.addEventListener("keydown", event => { if (active && event.key === "Escape") stop(); });
+  document.addEventListener("keydown", event => { if ((active || paused) && event.key === "Escape") stop(); });
   window.addEventListener("pagehide", stop);
 })();
