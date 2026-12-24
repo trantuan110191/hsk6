@@ -32,6 +32,7 @@
     const style = document.createElement('style');
     style.textContent = [
       'html body.hsk6-sgk11-structure-on #reader .para-grid.hsk6-sgk11-original,html body.hsk6-sgk11-structure-on #addonStudy #studyLeft .hsk6-sgk11-original{display:none!important}',
+      'html body.hsk6-sgk11-structure-on #reader.hsk6-reader-split .para-grid.hsk6-sgk11-original:has(> .langcol[hidden]){display:none!important}',
       'body.hsk6-sgk11-structure-on #reader .hsk6-sgk11-ready > .para-top{display:none!important}',
       'body.hsk6-sgk11-structure-on #reader .hsk6-sgk11-ready{margin:0!important;padding:0 3px 5px!important;border:0!important}',
       '.hsk6-sgk11-flow{display:block;min-width:0;margin:0 0 7px;padding:0;line-height:var(--hskv19-leading,1.65)}',
