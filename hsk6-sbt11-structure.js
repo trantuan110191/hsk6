@@ -19,8 +19,8 @@
     const answerSources = new Map();
     const storageKey = "hsk6-sbt11-structure-visible";
     const layoutKey = "hsk6-sbt11-structure-layout";
-    const audioClass = "sbt-bai10-audio-word";
-    const activeClass = "sbt-bai10-audio-word-active";
+    const audioClass = "sbt-bai11-audio-word";
+    const activeClass = "sbt-bai11-audio-word-active";
     const words = new Map(), proxies = new WeakMap();
     let wordGroups = new WeakMap(), enabled = false, layout = "below", transcripts, changingLanguages = false;
     try {
@@ -132,7 +132,7 @@
       if (!zh) return null;
       const text = zh.textContent, ranges = [];
       let cursor = 0;
-      for (const word of zh.querySelectorAll("[data-sbt-bai10-word]")) {
+      for (const word of zh.querySelectorAll("[data-sbt-bai11-word]")) {
         const value = word.textContent, start = text.indexOf(value, cursor);
         if (!value || start < 0) continue;
         const a = key(text.slice(0, start)).length, b = a + key(value).length;
