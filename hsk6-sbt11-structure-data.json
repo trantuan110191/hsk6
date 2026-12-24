@@ -1,0 +1,562 @@
+{
+  "rows": {
+    "猫行动敏捷善跳跃嗅觉灵敏喜欢吃鱼鼠兔鸟等因为猫是夜行动物为了在夜间能看清事物需要大量的牛磺酸而鱼和老鼠的体内就含较多牛磺酸所以猫不仅仅是因为喜欢而吃鱼和老鼠也是因为自己的需要才吃": {
+      "vi": "Mèo di chuyển nhanh nhẹn và giỏi nhảy. Khứu giác của chúng nhạy bén; chúng thích ăn cá, chuột, thỏ, chim... Vì mèo là động vật hoạt động ban đêm nên muốn nhìn rõ vào ban đêm, chúng cần lượng lớn taurine. Cá và chuột chứa khá nhiều taurine, vì vậy mèo ăn chúng không chỉ do thích mà còn vì nhu cầu của cơ thể.",
+      "pairs": [
+        {
+          "zh": "**猫** / **行动** / (`敏捷`)，**善** / **跳跃**。",
+          "vi": "**Mèo** / **hành động** / *(nhanh nhẹn)*, **giỏi** / **nhảy cao**"
+        },
+        {
+          "zh": "**嗅觉** / **灵敏**，**喜欢** / **吃** / **鱼、鼠、兔、鸟等**。",
+          "vi": "**Khứu giác** / **nhạy bén**, **thích** / **ăn** / **cá, chuột, thỏ, chim...**"
+        },
+        {
+          "zh": "(`因为`) **猫** / **是** / (`夜行`) **动物**，(`为了`) (`在夜间`) (`能`) **看清** / **事物**，**需要** / (`大量的`) **牛磺酸**，(`而`) (`鱼和老鼠的`) **体内** / (`就`) **含** / (`较多`) **牛磺酸**，(`所以`) **猫** / (`不仅仅`) (`是因为喜欢`) (`而`) **吃** / **鱼和老鼠**，(`也`) (`是因为自己的需要`) (`才`) **吃**。",
+          "vi": "*(Vì)* **mèo** / **là** / *(sống về đêm)* **động vật**, *(để)* *(vào ban đêm)* *(có thể)* **nhìn rõ** / **mọi vật**, **cần** / *(một lượng lớn)* **taurine**, *(mà)* *(của cá và chuột)* **bên trong cơ thể** / *(lại)* **chứa** / *(khá nhiều)* **taurine**, *(vì vậy)* **mèo** / *(không chỉ)* *(là vì thích)* *(mà)* **ăn** / **cá và chuột**, *(cũng)* *(là vì nhu cầu của bản thân)* *(mới)* **ăn**"
+        }
+      ]
+    },
+    "我们常常看到猫趴在那儿睡觉这并不是因为它们懒惰而是为了补充精力猫每天的睡眠时间比较长在1216小时之间猫老鼠猪都喜欢睡懒觉蝙蝠沙鼠和狮子每天的睡眠时间更长它们一生之中有多达三分之二的时间在梦乡中度过": {
+      "vi": "Chúng ta thường thấy mèo nằm ngủ. Đó không phải vì chúng lười biếng, mà để bổ sung năng lượng. Mèo ngủ khá nhiều, khoảng 12–16 tiếng mỗi ngày. Mèo, chuột, lợn đều thích ngủ nướng. Dơi, chuột nhảy và sư tử ngủ còn lâu hơn, có thể dành tới hai phần ba cuộc đời trong giấc ngủ.",
+      "pairs": [
+        {
+          "zh": "**我们** / (`常常`) **看到** / **猫** / (`趴在那儿`) **睡觉**。",
+          "vi": "**Chúng ta** / *(thường)* **thấy** / **mèo** / *(nằm sấp ở đó)* **ngủ**"
+        },
+        {
+          "zh": "**这** / (`并`) **不是** / (`因为它们`) **懒惰**，(`而是`) (`为了`) **补充** / **精力**。",
+          "vi": "**Điều này** / *(vốn)* **không phải** / *(vì chúng)* **lười biếng**, *(mà là)* *(để)* **bổ sung** / **tinh lực**"
+        },
+        {
+          "zh": "(`猫`) (`每天的`) **睡眠时间** / (`比较`) **长**，**在** / (`12～16小时`) **之间**，**猫、老鼠、猪** / (`都`) **喜欢** / **睡懒觉**。",
+          "vi": "*(Của mèo)* *(mỗi ngày)* **thời gian ngủ** / *(tương đối)* **dài**, **ở** / *(12～16 tiếng)* **khoảng**, **mèo, chuột, lợn** / *(đều)* **thích** / **ngủ nướng**"
+        },
+        {
+          "zh": "(`蝙蝠、沙鼠和狮子`) (`每天的`) **睡眠时间** / (`更`) **长**，(`它们`) **一生之中** / **有** / (`多达`) (`三分之二的`) **时间** / (`在梦乡中`) **度过**。",
+          "vi": "*(Của dơi, chuột nhảy và sư tử)* *(mỗi ngày)* **thời gian ngủ** / *(càng)* **dài**, *(của chúng)* **trong suốt cuộc đời** / **có** / *(lên tới)* *(hai phần ba)* **thời gian** / *(trong giấc mộng)* **trôi qua**"
+        }
+      ]
+    },
+    "看到主人狗会快活地扑过来与人交往是狗的天性但程度常取决于37周龄时其与人接触的程度假如狗出生的头两个月只跟狗类在一起不是由人类饲养的或者说没有真正接触过人类那它一生都不会亲近人并难以训练": {
+      "vi": "Khi nhìn thấy chủ, chó vui vẻ lao tới. Giao tiếp với con người là bản năng của chúng, nhưng mức độ thân thiết phụ thuộc vào việc chúng tiếp xúc với người nhiều hay ít lúc 3–7 tuần tuổi. Nếu trong hai tháng đầu chó chỉ ở cùng chó khác, không được người nuôi hay thực sự tiếp xúc với người, thì cả đời nó khó gần gũi con người và khó huấn luyện.",
+      "pairs": [
+        {
+          "zh": "**看到** / **主人**，**狗** / (`会`) (`快活地`) **扑过来**，**与人交往** / **是** / (`狗的`) **天性**，(`但`) **程度** / (`常`) **取决于** / (`3～7周龄时`) (`其与人接触的`) **程度**。",
+          "vi": "**Nhìn thấy** / **chủ nhân**, **chó** / *(sẽ)* *(vui vẻ)* **lao tới**, **giao tiếp với người** / **là** / *(của chó)* **bản tính**, *(nhưng)* **mức độ** / *(thường)* **phụ thuộc vào** / *(lúc 3～7 tuần tuổi)* *(việc nó tiếp xúc với người)* **mức độ**"
+        },
+        {
+          "zh": "(`假如`) (`狗出生的`) **头两个月** / (`只`) (`跟狗类`) **在一起**，**不是** / (`由人类`) **饲养的**，(`或者说`) **没有** / (`真正`) **接触过** / **人类**，(`那`) **它** / (`一生`) (`都`) (`不会`) **亲近** / **人**，(`并`) (`难以`) **训练**。",
+          "vi": "*(Giả sử)* *(chó sinh ra)* **hai tháng đầu** / *(chỉ)* *(cùng đồng loại)* **ở bên nhau**, **không phải** / *(do con người)* **nuôi dưỡng**, *(hay nói cách khác)* **chưa từng** / *(thực sự)* **tiếp xúc qua** / **con người**, *(thì)* **nó** / *(cả đời)* *(đều)* *(sẽ không)* **gần gũi** / **người**, *(và)* *(khó)* **huấn luyện**"
+        }
+      ]
+    },
+    "天鹅体态优雅迷人好像高贵的君子白天鹅浑身雪白声音像喇叭一样洪亮小天鹅叫声清脆好像哨子声所以也叫口哨天鹅黑天鹅浑身长着卷曲的黑褐色羽毛嘴巴是红色的": {
+      "vi": "Thiên nga có dáng vẻ thanh nhã, quyến rũ như những quý ông cao quý. Thiên nga trắng toàn thân trắng như tuyết, tiếng kêu vang như kèn. Thiên nga nhỏ có tiếng kêu trong như còi nên còn gọi là “thiên nga huýt sáo”. Thiên nga đen có bộ lông xoăn màu nâu đen và chiếc mỏ màu đỏ.",
+      "pairs": [
+        {
+          "zh": "**天鹅** / **体态** / **优雅迷人**，**好像** / (`高贵的`) **君子**。",
+          "vi": "**Thiên nga** / **dáng vẻ** / **thanh tao quyến rũ**, **giống như** / *(cao quý)* **bậc quân tử**"
+        },
+        {
+          "zh": "**白天鹅** / **浑身** / **雪白**，**声音** / (`像喇叭一样`) **洪亮**。",
+          "vi": "**Thiên nga trắng** / **toàn thân** / **trắng muốt**, **tiếng kêu** / *(giống như kèn)* **vang dội**"
+        },
+        {
+          "zh": "**小天鹅** / **叫声** / **清脆**，**好像** / **哨子声**，(`所以`) (`也`) **叫** / **“口哨天鹅”**。",
+          "vi": "**Thiên nga nhỏ** / **tiếng kêu** / **thanh thót**, **giống như** / **tiếng còi**, *(vì vậy)* *(cũng)* **gọi là** / **“thiên nga huýt sáo”**"
+        },
+        {
+          "zh": "**黑天鹅** / **浑身** / **长着** / (`卷曲的`) (`黑褐色`) **羽毛**，**嘴巴** / **是** / **红色的**。",
+          "vi": "**Thiên nga đen** / **toàn thân** / **mọc** / *(xoăn tít)* *(màu nâu đen)* **lông vũ**, **mỏ** / **là** / **màu đỏ**"
+        }
+      ]
+    },
+    "鸽子的方向感极强特别是信鸽无论飞出去多远都能准确无误地飞回家好像身体里安装了一个遥控器一样常生活在山区的原鸽有很强的飞翔能力一天可以飞行十几个小时而不疲倦": {
+      "vi": "Bồ câu có khả năng định hướng rất tốt, nhất là bồ câu đưa thư: bay xa đến đâu cũng tìm về nhà chính xác, tựa như trong cơ thể có lắp bộ điều khiển từ xa. Bồ câu núi thường sống ở miền núi có khả năng bay khỏe, có thể bay hơn mười giờ mỗi ngày mà không mệt.",
+      "pairs": [
+        {
+          "zh": "(`鸽子的`) **方向感** / (`极`) **强**，(`特别是`) **信鸽**，(`无论`) **飞出去** / (`多`) **远**，(`都`) (`能`) (`准确无误地`) **飞回家**，**好像** / (`身体里`) **安装了** / (`一个`) **遥控器** (`一样`)。",
+          "vi": "*(Của bồ câu)* **khả năng định hướng** / *(cực kỳ)* **mạnh**, *(đặc biệt là)* **bồ câu đưa thư**, *(bất kể)* **bay ra ngoài** / *(bao nhiêu)* **xa**, *(đều)* *(có thể)* *(chuẩn xác không sai)* **bay về nhà**, **giống như** / *(trong cơ thể)* **lắp đặt** / *(một chiếc)* **điều khiển từ xa** *(vậy)*"
+        },
+        {
+          "zh": "(`常生活在山区的`) **原鸽** / **有** / (`很强的`) **飞翔能力**，(`一天`) (`可以`) **飞行** / (`十几个`) **小时** (`而不疲倦`)。",
+          "vi": "*(Thường sống ở vùng núi)* **bồ câu nguyên thủy** / **có** / *(rất mạnh)* **khả năng bay lượn**, *(một ngày)* *(có thể)* **bay** / *(mười mấy)* **tiếng đồng hồ** *(mà không mệt mỏi)*"
+        }
+      ]
+    },
+    "女今天我们请到了小朋友都非常喜欢的明明老师来跟大家谈谈关于动物的话题明明老师很多小朋友都想知道动物是怎么分类的您能跟我们说说吗": {
+      "vi": "Nữ: Hôm nay chúng tôi mời thầy Minh Minh, người được các em nhỏ rất yêu thích, đến nói chuyện về động vật. Nhiều em muốn biết động vật được phân loại như thế nào. Thầy có thể giải thích không?",
+      "pairs": [
+        {
+          "zh": "(`今天`) **我们** / **请到了** / (`小朋友都非常喜欢的`) **明明老师** / (`来`) (`跟大家`) **谈谈** / (`关于动物的`) **话题**。",
+          "vi": "*(Hôm nay)* **chúng tôi** / **đã mời được** / *(các bạn nhỏ đều vô cùng yêu mến)* **thầy Minh Minh** / *(đến)* *(cùng mọi người)* **trò chuyện** / *(về động vật)* **chủ đề**"
+        },
+        {
+          "zh": "**明明老师**，(`很多`) **小朋友** / (`都`) **想** / **知道** / **动物** / (`是怎么`) **分类的**。",
+          "vi": "**Thầy Minh Minh**, *(rất nhiều)* **bạn nhỏ** / *(đều)* **muốn** / **biết** / **động vật** / *(được như thế nào)* **phân loại**"
+        },
+        {
+          "zh": "**您** / (`能`) (`跟我们`) **说说** / **吗**？",
+          "vi": "**Thầy** / *(có thể)* *(với chúng cháu)* **nói** / **không**"
+        }
+      ],
+      "speaker": "女"
+    },
+    "男动物的分类标准有很多我先给小朋友们介绍一种超级简单的分类方法吧跟你们一样每种动物都有它们喜欢的食物爱吃肉的动物叫作肉食动物被它们吃的动物是猎物它们会跟踪并捕捉猎物你家里养的小猫和小狗都是肉食动物老虎也是注意啦老虎会很高兴吃掉你的猫吞下你的狗所以不能把它们关在一起": {
+      "vi": "Nam: Có nhiều tiêu chí phân loại động vật. Trước tiên tôi giới thiệu cách cực kỳ đơn giản. Giống các em, mỗi loài đều có món ăn yêu thích. Động vật thích ăn thịt gọi là động vật ăn thịt; con vật bị chúng ăn gọi là con mồi, chúng sẽ theo dõi và bắt mồi. Mèo và chó nhà các em nuôi cũng là loài ăn thịt, hổ cũng vậy. Chú ý nhé, hổ rất sẵn lòng ăn mèo và nuốt chó, nên không thể nhốt chung chúng!",
+      "pairs": [
+        {
+          "zh": "(`动物的`) **分类标准** / **有** / **很多**，**我** / (`先`) (`给小朋友们`) **介绍** / (`一种`) (`超级简单的`) **分类方法** / **吧**。",
+          "vi": "*(Của động vật)* **tiêu chuẩn phân loại** / **có** / **rất nhiều**, **thầy** / *(trước tiên)* *(cho các bạn nhỏ)* **giới thiệu** / *(một loại)* *(siêu đơn giản)* **cách phân loại** / **nhé**"
+        },
+        {
+          "zh": "(`跟你们一样`)，(`每种`) **动物** / (`都`) **有** / (`它们喜欢的`) **食物**。",
+          "vi": "*(Giống như các con)*, *(mỗi loài)* **động vật** / *(đều)* **có** / *(mà chúng thích)* **thức ăn**"
+        },
+        {
+          "zh": "(`爱吃肉的`) **动物** / **叫作** / **肉食动物**，(`被它们吃的`) **动物** / **是** / **猎物**，**它们** / (`会`) **跟踪** (`并`) **捕捉** / **猎物**。",
+          "vi": "*(Thích ăn thịt)* **động vật** / **gọi là** / **động vật ăn thịt**, *(bị chúng ăn)* **động vật** / **là** / **con mồi**, **chúng** / *(sẽ)* **theo dõi** *(và)* **săn bắt** / **con mồi**"
+        },
+        {
+          "zh": "(`你家里养的`) **小猫和小狗** / (`都`) **是** / **肉食动物**，**老虎** / (`也`) **是**。",
+          "vi": "*(Nuôi ở nhà con)* **mèo con và chó con** / *(đều)* **là** / **động vật ăn thịt**, **hổ** / *(cũng)* **vậy**"
+        },
+        {
+          "zh": "**注意** / **啦**，**老虎** / (`会`) (`很高兴`) **吃掉** / (`你的`) **猫**、**吞下** / (`你的`) **狗**，(`所以`) (`不能`) (`把它们`) **关在一起**。",
+          "vi": "**Chú ý** / **nhé**, **hổ** / *(sẽ)* *(rất vui vẻ)* **ăn thịt** / *(của con)* **mèo**, **nuốt chửng** / *(của con)* **chó**, *(vì vậy)* *(không thể)* *(đem chúng)* **nhốt cùng nhau**"
+        }
+      ],
+      "speaker": "男"
+    },
+    "女这么说爱吃草的动物就是草食动物了": {
+      "vi": "Nữ: Vậy các con vật thích ăn cỏ là động vật ăn cỏ đúng không?",
+      "pairs": [
+        {
+          "zh": "**这么说**，(`爱吃草的`) **动物** / (`就`) **是** / **草食动物** / **了**？",
+          "vi": "**Nói như vậy**, *(thích ăn cỏ)* **động vật** / *(chính)* **là** / **động vật ăn cỏ** / **rồi**"
+        }
+      ],
+      "speaker": "女"
+    },
+    "男没错以植物为主要食物的动物统统归入草食动物包括大象马牛羊等等": {
+      "vi": "Nam: Đúng vậy. Tất cả loài lấy thực vật làm thức ăn chính đều thuộc nhóm ăn cỏ, gồm voi, ngựa, bò, cừu...",
+      "pairs": [
+        {
+          "zh": "**没错**，(`以植物为主要食物的`) **动物** / (`统统`) **归入** / **草食动物**，**包括** / **大象、马、牛、羊等等**。",
+          "vi": "**Đúng vậy**, *(lấy thực vật làm thức ăn chính)* **động vật** / *(toàn bộ)* **xếp vào** / **động vật ăn cỏ**, **bao gồm** / **voi, ngựa, trâu bò, dê cừu v.v.**"
+        }
+      ],
+      "speaker": "男"
+    },
+    "女还有的动物既吃动物也吃植物应该属于哪一类呢": {
+      "vi": "Nữ: Cũng có động vật ăn cả động vật lẫn thực vật, vậy chúng thuộc nhóm nào?",
+      "pairs": [
+        {
+          "zh": "(`还有的`) **动物** / (`既`) **吃** / **动物** (`也`) **吃** / **植物**，(`应该`) **属于** / (`哪一`) **类** / **呢**？",
+          "vi": "*(Còn có)* **động vật** / *(vừa)* **ăn** / **động vật** *(vừa)* **ăn** / **thực vật**, *(nên)* **thuộc** / *(nào)* **loại** / **nhỉ**"
+        }
+      ],
+      "speaker": "女"
+    },
+    "男动植物都吃的动物被称为杂食动物比如小猪熊等等希望小朋友也是杂食动物啊这样营养才会全面还有吃昆虫的动物是食虫动物这类动物包括食蚁兽等": {
+      "vi": "Nam: Loài ăn cả động vật lẫn thực vật gọi là động vật ăn tạp, như lợn, gấu... Tôi mong các em nhỏ cũng ăn tạp để dinh dưỡng toàn diện. Còn nhóm ăn côn trùng gồm các loài như thú ăn kiến.",
+      "pairs": [
+        {
+          "zh": "(`动植物都吃的`) **动物**，**被称为** / **杂食动物**。",
+          "vi": "*(Động thực vật đều ăn)* **động vật**, **được gọi là** / **động vật ăn tạp**"
+        },
+        {
+          "zh": "**比如** / **小猪、熊等等**。",
+          "vi": "**Ví dụ như** / **lợn con, gấu v.v.**"
+        },
+        {
+          "zh": "**希望** / **小朋友** / (`也`) **是** / **杂食动物** / **啊**，(`这样`) **营养** / (`才会`) **全面**。",
+          "vi": "**Hy vọng** / **các bạn nhỏ** / *(cũng)* **là** / **động vật ăn tạp** / **nhé**, *(như vậy)* **dinh dưỡng** / *(mới có thể)* **toàn diện**"
+        },
+        {
+          "zh": "(`还有`) (`吃昆虫的`) **动物** / **是** / **食虫动物**，(`这类`) **动物** / **包括** / **食蚁兽等**。",
+          "vi": "*(Còn có)* *(ăn côn trùng)* **động vật** / **là** / **động vật ăn sâu bọ**, *(loại này)* **động vật** / **bao gồm** / **thú ăn kiến v.v.**"
+        }
+      ],
+      "speaker": "男"
+    },
+    "女那这些动物之间有什么关系吗": {
+      "vi": "Nữ: Các nhóm động vật này có quan hệ gì với nhau không?",
+      "pairs": [
+        {
+          "zh": "(`那`) (`这些`) **动物之间** / **有** / (`什么`) **关系** / **吗**？",
+          "vi": "*(Vậy)* *(những)* **giữa các loài động vật** / **có** / *(gì)* **mối quan hệ** / **không**"
+        }
+      ],
+      "speaker": "女"
+    },
+    "男肉食动物吃草食动物草食动物吃植物科学家把动物彼此之间谁吃谁的关系画成了一张特殊的关系图称为食物链或食物网如果草食动物灭绝了肉食动物也会灭绝因为它们没有东西可吃了如果肉食动物灭绝了草食动物的数目会大量增加并吃光所有植物接着草食动物会因为没有东西可吃而灭绝": {
+      "vi": "Nam: Động vật ăn thịt ăn động vật ăn cỏ, động vật ăn cỏ ăn thực vật... Các nhà khoa học biểu diễn quan hệ loài nào ăn loài nào bằng một sơ đồ đặc biệt, gọi là chuỗi thức ăn hoặc lưới thức ăn. Nếu loài ăn cỏ tuyệt chủng, loài ăn thịt cũng tuyệt chủng vì không còn thức ăn. Nếu loài ăn thịt tuyệt chủng, số lượng loài ăn cỏ tăng vọt rồi ăn sạch thực vật; sau đó chính chúng cũng tuyệt chủng vì hết thức ăn.",
+      "pairs": [
+        {
+          "zh": "**肉食动物** / **吃** / **草食动物**，**草食动物** / **吃** / **植物**……**科学家** / (`把动物彼此之间谁吃谁的关系`)，**画成了** / (`一张`) (`特殊的`) **关系图**，**称为** / **食物链或食物网**。",
+          "vi": "**Động vật ăn thịt** / **ăn** / **động vật ăn cỏ**, **động vật ăn cỏ** / **ăn** / **thực vật**……**các nhà khoa học** / *(đem mối quan hệ loài nào ăn loài nào giữa động vật với nhau)*, **vẽ thành** / *(một tấm)* *(đặc biệt)* **sơ đồ quan hệ**, **gọi là** / **chuỗi thức ăn hoặc lưới thức ăn**"
+        },
+        {
+          "zh": "(`如果`) **草食动物** / **灭绝了**，**肉食动物** / (`也`) (`会`) **灭绝**，(`因为`) **它们** / **没有** / **东西** (`可吃`) **了**。",
+          "vi": "*(Nếu)* **động vật ăn cỏ** / **tuyệt chủng**, **động vật ăn thịt** / *(cũng)* *(sẽ)* **tuyệt chủng**, *(vì)* **chúng** / **không có** / **thứ gì** *(để ăn)* **nữa**"
+        },
+        {
+          "zh": "(`如果`) **肉食动物** / **灭绝了**，(`草食动物的`) **数目** / (`会`) (`大量`) **增加**，(`并`) **吃光** / (`所有`) **植物**。",
+          "vi": "*(Nếu)* **động vật ăn thịt** / **tuyệt chủng**, *(của động vật ăn cỏ)* **số lượng** / *(sẽ)* *(ồ ạt)* **tăng lên**, *(và)* **ăn sạch** / *(toàn bộ)* **thực vật**"
+        },
+        {
+          "zh": "**接着**，**草食动物** / (`会`) (`因为没有东西可吃`) (`而`) **灭绝**。",
+          "vi": "**Tiếp đó**, **động vật ăn cỏ** / *(sẽ)* *(vì không có gì để ăn)* *(mà)* **tuyệt chủng**"
+        }
+      ],
+      "speaker": "男"
+    },
+    "每当夏天来到我们就会在花园里草坪上看到轻轻飞过的蜻蜓而在池塘边我们还会看到蜻蜓用尾巴在水面上一点然后飞走这是怎么回事呢这其实是蜻蜓产卵的动作第二年春天到来时小蜻蜓便会破卵而出慢慢长出跟妈妈一样的翅膀": {
+      "vi": "Mỗi mùa hè, ta thường thấy chuồn chuồn nhẹ nhàng bay trên vườn cỏ. Bên ao, ta còn thấy chúng chạm đuôi xuống mặt nước rồi bay đi. Đó là động tác đẻ trứng. Mùa xuân năm sau, chuồn chuồn con phá vỏ trứng chui ra, dần mọc cánh giống mẹ.",
+      "pairs": [
+        {
+          "zh": "(`每当夏天来到`)，**我们** / (`就会`) (`在花园里、草坪上`)，**看到** / (`轻轻飞过的`) **蜻蜓**。",
+          "vi": "*(Mỗi khi mùa hè đến)*, **chúng ta** / *(liền)* *(trong vườn hoa, trên bãi cỏ)*, **nhìn thấy** / *(bay qua nhẹ nhàng)* **chuồn chuồn**"
+        },
+        {
+          "zh": "(`而`) (`在池塘边`)，**我们** / (`还`) (`会`) **看到** / **蜻蜓** / (`用尾巴`) (`在水面上`) **一点**，(`然后`) **飞走**。",
+          "vi": "*(Còn)* *(ở bên bờ ao)*, **chúng ta** / *(còn)* *(sẽ)* **nhìn thấy** / **chuồn chuồn** / *(dùng đuôi)* *(trên mặt nước)* **chạm nhẹ một cái**, *(sau đó)* **bay đi**"
+        },
+        {
+          "zh": "**这** / **是** / **怎么回事** / **呢**？",
+          "vi": "**Chuyện này** / **là** / **thế nào** / **nhỉ**"
+        },
+        {
+          "zh": "**这** / (`其实`) **是** / (`蜻蜓产卵的`) **动作**。",
+          "vi": "**Đây** / *(thực ra)* **là** / *(chuồn chuồn đẻ trứng)* **động tác**"
+        },
+        {
+          "zh": "(`第二年春天到来时`)，**小蜻蜓** / (`便会`) **破卵而出**，(`慢慢`) **长出** / (`跟妈妈一样的`) **翅膀**。",
+          "vi": "*(Khi mùa xuân năm sau đến)*, **chuồn chuồn con** / *(liền sẽ)* **phá trứng chui ra**, *(dần dần)* **mọc ra** / *(giống như mẹ)* **đôi cánh**"
+        }
+      ]
+    },
+    "蜻蜓常常一边飞行一边寻找小昆虫一碰上猎物就会立刻进攻它们用6只脚把猎物钩住然后送入口中据科学家研究蜻蜓靠运动伪装来追踪猎物蜻蜓慢慢靠近猎物在猎物的眼中飞行的蜻蜓好像是个固定的点因此完全不知危险已经来临": {
+      "vi": "Chuồn chuồn vừa bay vừa tìm côn trùng nhỏ; gặp con mồi liền tấn công. Chúng dùng sáu chân móc lấy con mồi rồi đưa vào miệng. Theo nghiên cứu, chuồn chuồn lần theo mồi bằng cách “ngụy trang chuyển động”: chúng từ từ tiếp cận nhưng trong mắt con mồi lại giống một điểm cố định nên con mồi không biết nguy hiểm đang đến.",
+      "pairs": [
+        {
+          "zh": "**蜻蜓** / (`常常`) (`一边`) **飞行**，(`一边`) **寻找** / (`小`) **昆虫**，(`一`) **碰上** / **猎物**，(`就会`) (`立刻`) **进攻**。",
+          "vi": "**Chuồn chuồn** / *(thường)* *(vừa)* **bay**, *(vừa)* **tìm kiếm** / *(nhỏ)* **côn trùng**, *(hễ)* **bắt gặp** / **con mồi**, *(liền sẽ)* *(lập tức)* **tấn công**"
+        },
+        {
+          "zh": "**它们** / (`用6只脚`) (`把猎物`) **钩住**，(`然后`) **送入** / **口中**。",
+          "vi": "**Chúng** / *(dùng 6 chiếc chân)* *(đem con mồi)* **móc chặt**, *(sau đó)* **đưa vào** / **trong miệng**"
+        },
+        {
+          "zh": "(`据科学家研究`)，**蜻蜓** / (`靠“运动伪装”`) (`来`) **追踪** / **猎物**。",
+          "vi": "*(Theo nghiên cứu của các nhà khoa học)*, **chuồn chuồn** / *(dựa vào “ngụy trang chuyển động”)* *(để)* **theo dõi** / **con mồi**"
+        },
+        {
+          "zh": "**蜻蜓** / (`慢慢`) **靠近** / **猎物**，(`在猎物的眼中`)，(`飞行的`) **蜻蜓** / **好像** / (`是个固定的`) **点**，(`因此`) (`完全`) **不知** / **危险** / (`已经`) **来临**。",
+          "vi": "**Chuồn chuồn** / *(từ từ)* **tiến gần** / **con mồi**, *(trong mắt con mồi)*, *(đang bay)* **chuồn chuồn** / **giống như** / *(là một cố định)* **điểm**, *(vì thế)* *(hoàn toàn)* **không biết** / **nguy hiểm** / *(đã)* **ập đến**"
+        }
+      ]
+    },
+    "蜻蜓的头顶有一对亮晶晶的大眼睛这就是复眼复眼给了它们非常敏锐和宽广的视觉所以蜻蜓能在飞行时看清各个方向每个角落的动静": {
+      "vi": "Chuồn chuồn có một đôi mắt to long lanh trên đầu, đó là mắt kép. Mắt kép cho chúng tầm nhìn nhạy bén, rộng, giúp quan sát chuyển động ở mọi hướng, mọi góc khi bay.",
+      "pairs": [
+        {
+          "zh": "(`蜻蜓的`) **头顶** / **有** / (`一对`) (`亮晶晶的`) (`大`) **眼睛**，**这** / (`就`) **是** / **复眼**。",
+          "vi": "*(Của chuồn chuồn)* **đỉnh đầu** / **có** / *(một đôi)* *(sáng lấp lánh)* *(to)* **mắt**, **đây** / *(chính)* **là** / **mắt kép**"
+        },
+        {
+          "zh": "**复眼** / **给了** / **它们** / (`非常敏锐和宽广的`) **视觉**。",
+          "vi": "**Mắt kép** / **đã mang lại cho** / **chúng** / *(vô cùng nhạy bén và rộng lớn)* **thị giác**"
+        },
+        {
+          "zh": "(`所以`) **蜻蜓** / (`能在飞行时`) **看清** / (`各个方向每个角落的`) **动静**。",
+          "vi": "*(Vì vậy)* **chuồn chuồn** / *(có thể khi đang bay)* **nhìn rõ** / *(mọi hướng từng ngóc ngách)* **động tĩnh**"
+        }
+      ]
+    },
+    "在春天或夏天的雨后我们常能看到慢慢爬行的蜗牛小小的蜗牛背着重重的外壳一副吃力的样子但这个壳却是用来保护蜗牛的房子一旦遇到危险蜗牛就会缩进里面躲过侵扰蜗牛大多生活在温暖潮湿的地方喜欢在植物丛中躲避太阳直晒": {
+      "vi": "Sau cơn mưa mùa xuân hoặc mùa hè, ta thường thấy ốc sên bò chậm. Con ốc nhỏ cõng chiếc vỏ nặng trông rất vất vả, nhưng vỏ chính là “ngôi nhà” bảo vệ nó. Khi gặp nguy hiểm, nó rụt vào trong tránh bị hại. Ốc sên thường sống ở nơi ấm, ẩm, nấp trong bụi cây để tránh nắng trực tiếp.",
+      "pairs": [
+        {
+          "zh": "(`在春天或夏天的雨后`)，**我们** / (`常`) (`能`) **看到** / (`慢慢爬行的`) **蜗牛**。",
+          "vi": "*(Sau cơn mưa mùa xuân hoặc mùa hè)*, **chúng ta** / *(thường)* *(có thể)* **nhìn thấy** / *(bò chầm chậm)* **ốc sên**"
+        },
+        {
+          "zh": "(`小小的`) **蜗牛** / **背着** / (`重重的`) **外壳**，(`一副吃力的`) **样子**，(`但`) (`这个`) **壳** / (`却`) **是** / (`用来保护蜗牛的`) **“房子”**。",
+          "vi": "*(Nhỏ bé)* **ốc sên** / **cõng** / *(nặng trịch)* **vỏ ngoài**, *(một bộ dạng vất vả)* **dáng vẻ**, *(nhưng)* *(chiếc)* **vỏ** / *(lại)* **là** / *(dùng để bảo vệ ốc sên)* **“ngôi nhà”**"
+        },
+        {
+          "zh": "(`一旦遇到危险`)，**蜗牛** / (`就会`) **缩进** / **里面**，**躲过** / **侵扰**。",
+          "vi": "*(Hễ gặp nguy hiểm)*, **ốc sên** / *(liền sẽ)* **rụt vào** / **bên trong**, **tránh khỏi** / **sự quấy nhiễu**"
+        },
+        {
+          "zh": "**蜗牛** / (`大多`) **生活在** / (`温暖、潮湿的`) **地方**，**喜欢** / (`在植物丛中`) **躲避** / **太阳直晒**。",
+          "vi": "**Ốc sên** / *(phần lớn)* **sống ở** / *(ấm áp, ẩm ướt)* **nơi**, **thích** / *(trong bụi cây)* **tránh** / **nắng chiếu thẳng**"
+        }
+      ]
+    },
+    "蜗牛以蔬菜青草瓜果为食它是怎么吃东西的呢蜗牛的舌头上有135排整齐的角质牙齿总共有14000多颗牙齿称得上是世界上牙齿最多的动物蜗牛就是利用这些牙齿刮下蔬菜青草和瓜果皮来进食": {
+      "vi": "Ốc sên ăn rau, cỏ xanh và hoa quả. Chúng ăn bằng cách nào? Trên lưỡi có 135 hàng răng chất sừng xếp đều, tổng cộng hơn 14.000 chiếc, được xem là loài có nhiều răng nhất thế giới. Chúng dùng những chiếc răng này cạo rau, cỏ và vỏ hoa quả để ăn.",
+      "pairs": [
+        {
+          "zh": "**蜗牛** / (`以蔬菜、青草、瓜果`) **为食**，**它** / (`是怎么`) **吃** / **东西** / (`的呢`)？",
+          "vi": "**Ốc sên** / *(lấy rau xanh, cỏ non, hoa quả)* **làm thức ăn**, **nó** / *(như thế nào)* **ăn** / **thức ăn** / *(nhỉ)*"
+        },
+        {
+          "zh": "(`蜗牛的`) **舌头上** / **有** / (`135排`) (`整齐的`) (`角质`) **牙齿**，(`总共`) **有** / (`14000多颗`) **牙齿**，**称得上是** / (`世界上牙齿最多的`) **动物**。",
+          "vi": "*(Của ốc sên)* **trên lưỡi** / **có** / *(135 hàng)* *(đều tăm tắp)* *(chất sừng)* **răng**, *(tổng cộng)* **có** / *(hơn 14.000 chiếc)* **răng**, **xứng danh là** / *(nhiều răng nhất thế giới)* **động vật**"
+        },
+        {
+          "zh": "**蜗牛** / (`就是`) **利用** / (`这些`) **牙齿**，**刮下** / **蔬菜、青草和瓜果皮** / (`来`) **进食**。",
+          "vi": "**Ốc sên** / *(chính là)* **tận dụng** / *(những)* **chiếc răng này**, **cạo xuống** / **rau xanh, cỏ non và vỏ hoa quả** / *(để)* **ăn uống**"
+        }
+      ]
+    },
+    "蜗牛的头上有两对触角一对长一对短长触角上的两个黑点是眼睛不过视力不太好幸亏这对长触角能伸缩自如摸索前进帮助眼睛了解周围的情况蜗牛的那对小触角具有嗅觉功能如果受到损伤它们就很难找到食物了": {
+      "vi": "Đầu ốc sên có hai cặp râu, một dài một ngắn. Hai chấm đen trên râu dài là mắt nhưng nhìn không tốt. May thay, râu dài có thể co duỗi, dò đường và giúp nhận biết môi trường xung quanh. Râu ngắn có chức năng khứu giác; nếu bị tổn thương, ốc sên rất khó tìm thức ăn.",
+      "pairs": [
+        {
+          "zh": "(`蜗牛的`) **头上** / **有** / (`两对`) **触角**，**一对** / **长** / **一对** / **短**。",
+          "vi": "*(Của ốc sên)* **trên đầu** / **có** / *(hai đôi)* **râu**, **một đôi** / **dài** / **một đôi** / **ngắn**"
+        },
+        {
+          "zh": "(`长触角上的`) (`两个`) **黑点** / **是** / **眼睛**，(`不过`) **视力** / (`不太`) **好**，(`幸亏`) (`这对`) **长触角** / (`能`) **伸缩自如**，**摸索** / **前进**，**帮助** / **眼睛** / **了解** / (`周围的`) **情况**。",
+          "vi": "*(Trên râu dài)* *(hai)* **chấm đen** / **là** / **mắt**, *(nhưng)* **thị lực** / *(không tốt lắm)* **tốt**, *(may mà)* *(đôi)* **râu dài này** / *(có thể)* **co duỗi tự nhiên**, **dò dẫm** / **tiến lên**, **giúp** / **mắt** / **tìm hiểu** / *(xung quanh)* **tình hình**"
+        },
+        {
+          "zh": "(`蜗牛的`) (`那对`) **小触角** / **具有** / **嗅觉功能**，(`如果受到损伤`)，**它们** / (`就`) (`很难`) **找到** / **食物** / **了**。",
+          "vi": "*(Của ốc sên)* *(đôi)* **râu nhỏ đó** / **có** / **chức năng khứu giác**, *(nếu bị tổn thương)*, **chúng** / *(liền)* *(rất khó)* **tìm được** / **thức ăn** / **rồi**"
+        }
+      ]
+    },
+    "你养宠物吗你家中有宠物的话那么你比没有亲人没有宠物的人快乐健康而且很可能比一些有家人亲友没有宠物的人健康快乐": {
+      "vi": "Bạn có nuôi thú cưng không? [Chỗ trống] nhà có thú cưng, bạn [chỗ trống] có thể vui vẻ, khỏe mạnh hơn người không có người thân lẫn thú cưng; thậm chí hơn cả người có gia đình, bạn bè [chỗ trống] không có thú nuôi.",
+      "pairs": [
+        {
+          "zh": "**你** / **养** / **宠物** / **吗**？",
+          "vi": "**Bạn** / **nuôi** / **thú cưng** / **không**"
+        },
+        {
+          "zh": "(`倘若`) (`你家中有宠物的话`)，(`那么`) **你** / (`不但`) (`比没有亲人、没有宠物的人`) **快乐健康**，(`而且`) (`很可能`) (`比一些有家人亲友、但没有宠物的人`) **健康快乐**。",
+          "vi": "*(Nếu)* *(trong nhà bạn có thú cưng)*, *(thì)* **bạn** / *(không những)* *(hơn người không người thân, không thú cưng)* **vui vẻ khỏe mạnh**, *(mà còn)* *(rất có thể)* *(hơn một số người có gia đình bạn bè nhưng không thú cưng)* **khỏe mạnh vui vẻ**"
+        }
+      ]
+    },
+    "在动物世界里有时不是吃别的动物被别的动物吃为了安全地躲避敌人有的动物地隐藏起来或假装成别的东西有的昆虫身体像树叶或树枝这种融合到背景中去的做法叫伪装它使得动物难被发现因此能保证自身安全": {
+      "vi": "Trong thế giới động vật, có khi không ăn loài khác [chỗ trống] bị loài khác ăn. Để tránh kẻ thù an toàn, có loài ẩn nấp [chỗ trống] hoặc giả làm vật khác. Có côn trùng mà [chỗ trống] thân thể giống lá hay cành. Hòa vào cảnh nền gọi là ngụy trang, khiến chúng khó [chỗ trống] bị phát hiện và giữ an toàn.",
+      "pairs": [
+        {
+          "zh": "(`在动物世界里`)，(`有时`) **不是** / **吃** / (`别的`) **动物** (`就是`) **被** / (`别的`) **动物** / **吃**。",
+          "vi": "*(Trong thế giới động vật)*, *(đôi khi)* **không phải** / **ăn** / *(khác)* **động vật** *(thì chính là)* **bị** / *(khác)* **động vật** / **ăn**"
+        },
+        {
+          "zh": "(`为了安全地躲避敌人`)，(`有的`) **动物** / (`巧妙地`) **隐藏起来**，(`或`) **假装成** / (`别的`) **东西**。",
+          "vi": "*(Để trốn tránh kẻ thù an toàn)*, *(có loài)* **động vật** / *(một cách khéo léo)* **ẩn nấp**, *(hoặc)* **giả trang thành** / *(khác)* **thứ**"
+        },
+        {
+          "zh": "(`有的`) **昆虫** / **身体形状** / **像** / **树叶或树枝**，(`这种融合到背景中去的`) **做法** / **叫** / **伪装**。",
+          "vi": "*(Có loài)* **côn trùng** / **hình dáng cơ thể** / **giống** / **lá cây hoặc cành cây**, *(hòa lẫn vào bối cảnh này)* **cách làm** / **gọi là** / **ngụy trang**"
+        },
+        {
+          "zh": "**它** / **使得** / **动物** / (`难以`) **被发现**，(`因此`) (`能`) **保证** / (`自身`) **安全**。",
+          "vi": "**Nó** / **khiến** / **động vật** / *(khó)* **bị phát hiện**, *(vì vậy)* *(có thể)* **đảm bảo** / *(bản thân)* **an toàn**"
+        }
+      ]
+    },
+    "一只蜜蜂停在一朵花上它出管状舌头甘甜的花蜜蜜蜂在花中忙碌的时候黄色的花粉就掉到了蜜蜂的身体上花粉被擦落到蜜蜂后来拜访的每一朵花上从而完成授粉的过程因为一朵花需要同种的另一朵花的花粉才能制造种子": {
+      "vi": "Một con ong đậu trên bông hoa, [chỗ trống] chiếc lưỡi dạng ống để [chỗ trống] mật ngọt. Khi ong bận rộn trong hoa, phấn vàng rơi lên thân nó. [Chỗ trống], phấn bị cọ rơi lên những bông hoa ong ghé sau đó, hoàn thành thụ phấn vì một bông hoa cần phấn [chỗ trống] một bông khác cùng loài để tạo hạt.",
+      "pairs": [
+        {
+          "zh": "(`一只`) **蜜蜂** / **停在** / (`一朵`) **花上**。",
+          "vi": "*(Một con)* **ong mật** / **đậu trên** / *(một bông)* **hoa**"
+        },
+        {
+          "zh": "**它** / **伸出** / (`管状`) **舌头**，**吸食** / (`甘甜的`) **花蜜**。",
+          "vi": "**Nó** / **thò ra** / *(hình ống)* **lưỡi**, **hút lấy** / *(ngọt ngào)* **mật hoa**"
+        },
+        {
+          "zh": "(`蜜蜂在花中忙碌的时候`)，(`黄色的`) **花粉** / (`就`) **掉到了** / (`蜜蜂的`) **身体上**。",
+          "vi": "*(Khi ong mật bận rộn trong hoa)*, *(màu vàng)* **phấn hoa** / *(liền)* **rơi lên** / *(của ong mật)* **cơ thể**"
+        },
+        {
+          "zh": "(`之后`) **花粉** / (`被`) **擦落到** / (`蜜蜂后来拜访的每一朵`) **花上** (`从而`) **完成** / (`授粉的`) **过程**，(`因为`) (`一朵`) **花** / **需要** / (`来自同种的另一朵花的`) **花粉** (`才能`) **制造** / **种子**。",
+          "vi": "*(Sau đó)* **phấn hoa** / *(bị)* **cọ rơi xuống** / *(mỗi bông ong mật ghé thăm sau đó)* **hoa** *(từ đó)* **hoàn thành** / *(thụ phấn)* **quá trình**, *(bởi vì)* *(một bông)* **hoa** / **cần** / *(đến từ bông hoa khác cùng loài)* **phấn hoa** *(mới có thể)* **tạo ra** / **hạt giống**"
+        }
+      ]
+    },
+    "鸵鸟生活在非洲的草原和沙漠地区虽然是鸟类的一种24因为鸵鸟身体又大又笨重翅膀已经严重退化它们只能在大地上奔跑鸵鸟是世界上现存体形最大的鸟高可达3米体重在100公斤以上25能观察到10公里以外的敌人的举动便于及时逃脱鸵鸟虽然体形庞大身体强壮但性情温和26": {
+      "vi": "Đà điểu sống trên thảo nguyên và sa mạc châu Phi. Dù là một loài chim, (24) [chỗ trống]. Vì thân hình to và nặng, cánh đã thoái hóa nghiêm trọng nên chúng chỉ chạy trên mặt đất. Đà điểu là loài chim hiện còn sống lớn nhất thế giới, cao tới 3 mét và nặng hơn 100 kg. (25) [chỗ trống], chúng có thể quan sát động tĩnh kẻ thù ở cách 10 km để kịp chạy trốn. Tuy thân hình đồ sộ và khỏe, chúng hiền lành, (26) [chỗ trống].",
+      "pairs": [
+        {
+          "zh": "**鸵鸟** / **生活在** / (`非洲的`) **草原和沙漠地区**。",
+          "vi": "**Đà điểu** / **sống ở** / *(của châu Phi)* **vùng đồng cỏ và sa mạc**"
+        },
+        {
+          "zh": "(`虽然`) **是** / (`鸟类的`) **一种**，(`但`) **它们** / (`根本`) (`不会`) **飞行**。",
+          "vi": "*(Tuy)* **là** / *(của loài chim)* **một loại**, *(nhưng)* **chúng** / *(hoàn toàn)* *(không biết)* **bay**"
+        },
+        {
+          "zh": "(`因为`) **鸵鸟** / **身体** / **又大又笨重**，**翅膀** / (`已经`) (`严重`) **退化**，**它们** / (`只能`) (`在大地上`) **奔跑**。",
+          "vi": "*(Vì)* **đà điểu** / **cơ thể** / **vừa to vừa nặng nề**, **cánh** / *(đã)* *(nghiêm trọng)* **thoái hóa**, **chúng** / *(chỉ có thể)* *(trên mặt đất)* **chạy**"
+        },
+        {
+          "zh": "**鸵鸟** / **是** / (`世界上现存体形最大的`) **鸟**，**高** / (`可达`) **3米**，**体重** / **在** / (`100公斤`) **以上**。",
+          "vi": "**Đà điểu** / **là** / *(lớn nhất còn tồn tại trên thế giới)* **loài chim**, **cao** / *(có thể tới)* **3 mét**, **cân nặng** / **ở** / *(100 kg)* **trên**"
+        },
+        {
+          "zh": "**鸵鸟** / **目光** / **高远**，(`能`) **观察到** / (`10公里以外的`) (`敌人的`) **举动**，**便于** / (`及时`) **逃脱**。",
+          "vi": "**Đà điểu** / **tầm nhìn** / **cao xa**, *(có thể)* **quan sát thấy** / *(cách ngoài 10 km)* *(của kẻ thù)* **động tĩnh**, **thuận tiện cho** / *(kịp thời)* **chạy thoát**"
+        },
+        {
+          "zh": "**鸵鸟** / (`虽然`) **体形** / **庞大**，**身体** / **强壮**，(`但`) **性情** / **温和**，(`很容易`) (`被人类`) **驯养**。",
+          "vi": "**Đà điểu** / *(tuy)* **hình thể** / **to lớn**, **cơ thể** / **cường tráng**, *(nhưng)* **tính tình** / **ôn hòa**, *(rất dễ)* *(bị con người)* **thuần hóa**"
+        }
+      ]
+    },
+    "鸵鸟粗壮有力善于奔跑的双腿和展开后的翅膀27必要时还能顺利逃走除此之外鸵鸟还善于伪装28它们便把脖子平贴在地面上身体蜷曲成一团以自己暗褐色的羽毛伪装成石头或灌木丛以躲避敌害": {
+      "vi": "Đôi chân chắc khỏe, giỏi chạy và đôi cánh xòe ra của đà điểu (27) [chỗ trống], khi cần còn giúp chúng trốn thoát. Ngoài ra, chúng giỏi ngụy trang. (28) [chỗ trống], chúng áp cổ sát đất, co mình thành một khối, lấy bộ lông nâu sẫm ngụy trang thành đá hoặc bụi cây để tránh kẻ thù.",
+      "pairs": [
+        {
+          "zh": "(`鸵鸟粗壮有力、善于奔跑的`) **双腿** (`和展开后的`) **翅膀**，(`都`) (`能`) **吓退** / **敌人**，(`必要时`) (`还`) (`能`) (`顺利`) **逃走**。",
+          "vi": "*(Thô khỏe có lực, giỏi chạy của đà điểu)* **đôi chân** *(và sau khi dang rộng)* **đôi cánh**, *(đều)* *(có thể)* **dọa lui** / **kẻ thù**, *(lúc cần thiết)* *(còn)* *(có thể)* *(thuận lợi)* **chạy thoát**"
+        },
+        {
+          "zh": "(`除此之外`)，**鸵鸟** / (`还`) **善于** / **伪装**。",
+          "vi": "*(Ngoài ra)*, **đà điểu** / *(còn)* **giỏi** / **ngụy trang**"
+        },
+        {
+          "zh": "(`一旦受到惊吓或发现敌情`)，**它们** / (`便`) (`把脖子`) **平贴在** / **地面上**，**身体** / **蜷曲成** / (`一`) **团**，(`以自己暗褐色的羽毛`) **伪装成** / **石头或灌木丛**，(`以`) **躲避** / **敌害**。",
+          "vi": "*(Hễ bị hoảng sợ hoặc phát hiện địch tình)*, **chúng** / *(liền)* *(đem cổ)* **áp sát trên** / **mặt đất**, **cơ thể** / **cuộn thành** / *(một)* **khối**, *(dùng bộ lông màu nâu sẫm của mình)* **ngụy trang thành** / **đá hoặc bụi cây**, *(để)* **trốn tránh** / **kẻ thù**"
+        }
+      ]
+    },
+    "天气渐冷昼夜的温差越来越大这时小动物们很容易受凉生病不管是在室外生活还是室内生活的小动物们都渴望有一个温暖而舒适的窝那么在繁忙的工作之余让我们自力更生亲自动手为宠物建造一个温暖而舒适的窝吧": {
+      "vi": "Khi trời lạnh dần, chênh lệch nhiệt độ ngày đêm càng lớn, động vật nhỏ dễ nhiễm lạnh và bị bệnh. Dù sống trong hay ngoài nhà, chúng đều mong có một chiếc ổ ấm áp, dễ chịu. Vậy ngoài công việc bận rộn, hãy tự tay tạo cho thú nuôi một chỗ ở ấm cúng.",
+      "pairs": [
+        {
+          "zh": "**天气** / (`渐`) **冷**，(`昼夜的`) **温差** / (`越来越`) **大**。",
+          "vi": "**Thời tiết** / *(dần)* **lạnh**, *(ngày và đêm)* **chênh lệch nhiệt độ** / *(ngày càng)* **lớn**"
+        },
+        {
+          "zh": "(`这时`)，**小动物们** / (`很`) (`容易`) **受凉** / **生病**。",
+          "vi": "*(Lúc này)*, **các loài vật nhỏ** / *(rất)* *(dễ)* **nhiễm lạnh** / **sinh bệnh**"
+        },
+        {
+          "zh": "(`不管是在室外生活还是室内生活的`) **小动物们** / (`都`) **渴望** / **有** / (`一个温暖而舒适的`) **窝**。",
+          "vi": "*(Bất kể sống ngoài trời hay sống trong nhà)* **các loài vật nhỏ** / *(đều)* **khao khát** / **có** / *(một ấm áp và thoải mái)* **chiếc ổ**"
+        },
+        {
+          "zh": "(`那么`)，(`在繁忙的工作之余`)，**让我们** / **自力更生**，(`亲自动手`) (`为宠物`) **建造** / (`一个温暖而舒适的`) **窝** / **吧**。",
+          "vi": "*(Vậy thì)*, *(ngoài giờ làm việc bận rộn)*, **hãy để chúng ta** / **tự lực cánh sinh**, *(tự tay làm)* *(cho thú cưng)* **xây dựng** / *(một ấm áp và thoải mái)* **chiếc ổ** / **nhé**"
+        }
+      ]
+    },
+    "首先冷风和潮气总是贴着地面吹过来因此在冬季要把宠物的窝垫得高一些让其离地面有一定的距离并且放置在没有风的地方在里面铺上清洁而保暖的毯子这样可以预防宠物关节炎的发生对于年老多病或已经患有关节炎的宠物这么做尤其重要此外动物的窝要选择结实且密封的材料切记不要让窝门朝向风口以免让寒风吹进来": {
+      "vi": "Gió lạnh và hơi ẩm thường lùa sát mặt đất. Vì vậy mùa đông cần kê ổ thú cưng cao cách đất một khoảng, đặt ở chỗ kín gió và lót chăn sạch, giữ ấm. Cách này giúp phòng viêm khớp, đặc biệt quan trọng đối với thú già yếu hoặc đã mắc bệnh. Ổ phải làm từ vật liệu chắc chắn, kín và không được hướng cửa vào nơi đón gió.",
+      "pairs": [
+        {
+          "zh": "**首先**，**冷风和潮气** / (`总是`) (`贴着地面`) **吹过来**，(`因此`)，(`在冬季`) (`要`) (`把宠物的窝`) **垫** (`得高一些`)，**让** / **其** / **离** / **地面** / **有** / (`一定的`) **距离**，(`并且`) **放置在** / (`没有风的`) **地方**，(`在里面`) **铺上** / (`清洁而保暖的`) **毯子**。",
+          "vi": "**Trước hết**, **gió lạnh và hơi ẩm** / *(luôn)* *(sát mặt đất)* **thổi tới**, *(vì vậy)*, *(vào mùa đông)* *(cần)* *(đem ổ thú cưng)* **kê** *(cao lên một chút)*, **để** / **nó** / **cách** / **mặt đất** / **có** / *(nhất định)* **khoảng cách**, *(đồng thời)* **đặt ở** / *(không có gió)* **nơi**, *(ở bên trong)* **trải lên** / *(sạch sẽ và giữ ấm)* **tấm chăn**"
+        },
+        {
+          "zh": "**这样** / (`可以`) **预防** / (`宠物关节炎的`) **发生**。",
+          "vi": "**Như vậy** / *(có thể)* **phòng ngừa** / *(viêm khớp ở thú cưng)* **sự phát sinh**"
+        },
+        {
+          "zh": "(`对于年老多病或已经患有关节炎的宠物`)，**这么做** / (`尤其`) **重要**。",
+          "vi": "*(Đối với thú cưng già yếu nhiều bệnh hoặc đã mắc viêm khớp)*, **làm như vậy** / *(đặc biệt)* **quan trọng**"
+        },
+        {
+          "zh": "**此外**，(`动物的`) **窝** / (`要`) **选择** / (`结实且密封的`) **材料**，**切记** / (`不要`) **让** / **窝门** / **朝向** / **风口**，(`以免`) **让** / **寒风** / **吹进来**。",
+          "vi": "**Ngoài ra**, *(của động vật)* **ổ** / *(cần)* **chọn** / *(chắc chắn và kín gió)* **vật liệu**, **nhớ kỹ** / *(đừng)* **để** / **cửa ổ** / **hướng về** / **cửa gió**, *(để tránh)* **để** / **gió lạnh** / **thổi vào**"
+        }
+      ]
+    },
+    "在冬季带宠物去室外散步时主人和宠物都应该穿得暖暖和和的在雨雪天可以给宠物穿上雨衣如果淋了雨回来以后一定要把动物的全身擦干短毛的可以用毛巾擦干而长毛的则要用吹风机吹干": {
+      "vi": "Khi đưa thú cưng đi dạo ngoài trời vào mùa đông, cả chủ và thú đều phải mặc ấm. Ngày mưa tuyết có thể mặc áo mưa cho thú. Nếu bị ướt, khi về cần lau khô toàn thân: thú lông ngắn dùng khăn, lông dài dùng máy sấy.",
+      "pairs": [
+        {
+          "zh": "(`在冬季带宠物去室外散步时`)，**主人和宠物** / (`都`) (`应该`) **穿** (`得暖暖和和的`)。",
+          "vi": "*(Khi đưa thú cưng ra ngoài đi dạo vào mùa đông)*, **chủ nhân và thú cưng** / *(đều)* *(nên)* **mặc** *(thật ấm áp)*"
+        },
+        {
+          "zh": "(`在雨雪天`) (`可以`) (`给宠物`) **穿上** / **雨衣**，(`如果淋了雨`)，(`回来以后`) (`一定要`) (`把动物的全身`) **擦干**，**短毛的** / (`可以`) (`用毛巾`) **擦干**，(`而`) **长毛的** / (`则`) (`要`) (`用吹风机`) **吹干**。",
+          "vi": "*(Vào ngày mưa tuyết)* *(có thể)* *(cho thú cưng)* **mặc** / **áo mưa**, *(nếu bị dính mưa)*, *(sau khi về)* *(nhất định phải)* *(đem toàn thân động vật)* **lau khô**, **loài lông ngắn** / *(có thể)* *(dùng khăn)* **lau khô**, *(còn)* **loài lông dài** / *(thì)* *(phải)* *(dùng máy sấy tóc)* **sấy khô**"
+        }
+      ]
+    },
+    "小时候我最喜欢看燕子在电线杆上飞来飞去有一次回家捡到一只受伤的燕子我给它包扎好伤口精心喂养等它能走了我又在院子里的大树上搭了个简陋的窝我以为等伤好了它会急切地想飞走谁知它竟住下了一住就是几个月不仅如此第二年它又从南方飞了回来还带了伴儿来燕子越来越多树上的窝也越建越多到第四年的时候已经整整有十个了这成了村里很特别的一道风景燕子来的时候大人小孩儿都来看老人们说燕子和人一样懂得感恩只要你不伤害它它就把这里当成自己的家一辈子都不会忘记": {
+      "vi": "Thuở nhỏ tôi rất thích ngắm chim én bay quanh cột điện. Một lần trên đường về, tôi nhặt được con én bị thương, băng vết thương và chăm sóc kỹ. Khi nó đi lại được, tôi làm một cái tổ đơn sơ trên cây lớn trong sân. Tôi tưởng lành rồi nó sẽ muốn bay đi ngay, ai ngờ nó ở lại mấy tháng. Năm sau nó từ phương Nam quay về, còn dẫn theo bạn đời. Chim én đến ngày càng nhiều, tổ cũng thêm; năm thứ tư đã có đúng mười tổ. Cảnh ấy thành nét đặc biệt của làng. Người già nói én cũng biết ơn như người: chỉ cần không làm hại, chúng sẽ coi nơi đây là nhà và nhớ mãi.",
+      "pairs": [
+        {
+          "zh": "**小时候**，**我** / (`最`) **喜欢** / **看** / **燕子** / (`在电线杆上`) **飞来飞去**。",
+          "vi": "**Hồi nhỏ**, **tôi** / *(nhất)* **thích** / **ngắm** / **chim én** / *(trên cột điện)* **bay qua bay lại**"
+        },
+        {
+          "zh": "(`有一次回家`)，**捡到** / (`一只受伤的`) **燕子**，**我** / (`给它`) **包扎好** / **伤口**，(`精心`) **喂养**，(`等它能走了`)，**我** / (`又`) (`在院子里的大树上`) **搭了** / (`个简陋的`) **窝**，**我** / **以为** / (`等伤好了`) **它** / (`会`) (`急切地`) **想** / **飞走**，**谁知** / **它** / (`竟`) **住下了**，(`一住`) (`就是`) **几个月**。",
+          "vi": "*(Có một lần về nhà)*, **nhặt được** / *(một con bị thương)* **chim én**, **tôi** / *(cho nó)* **băng bó xong** / **vết thương**, *(chu đáo)* **cho ăn**, *(đợi nó đi được)*, **tôi** / *(lại)* *(trên cây lớn trong sân)* **dựng** / *(một chiếc đơn sơ)* **tổ**, **tôi** / **cứ tưởng** / *(đợi vết thương lành)* **nó** / *(sẽ)* *(nóng lòng)* **muốn** / **bay đi**, **nào ngờ** / **nó** / *(lại)* **ở lại luôn**, *(ở một mạch)* *(chính là)* **mấy tháng trời**"
+        },
+        {
+          "zh": "**不仅如此**，**第二年**，**它** / (`又`) (`从南方`) **飞了回来**，(`还`) **带了** / **伴儿** (`来`)。",
+          "vi": "**Không chỉ vậy**, **năm thứ hai**, **nó** / *(lại)* *(từ phương Nam)* **bay trở về**, *(còn)* **dẫn theo** / **bạn đời** *(đến)*"
+        },
+        {
+          "zh": "**燕子** / (`越来越`) **多**，(`树上的`) **窝** / (`也`) **越建越多**，(`到第四年的时候`)，(`已经`) (`整整`) **有** / **十个** / **了**。",
+          "vi": "**Chim én** / *(ngày càng)* **nhiều**, *(trên cây)* **tổ** / *(cũng)* **xây càng lúc càng nhiều**, *(đến năm thứ tư)*, *(đã)* *(tròn)* **có** / **mười chiếc** / **rồi**"
+        },
+        {
+          "zh": "**这** / **成了** / (`村里很特别的`) (`一道`) **风景**，(`燕子来的时候`)，**大人小孩儿** / (`都`) (`来`) **看**。",
+          "vi": "**Điều này** / **trở thành** / *(rất đặc biệt trong làng)* *(một nét)* **phong cảnh**, *(khi chim én đến)*, **người lớn trẻ con** / *(đều)* *(đến)* **xem**"
+        },
+        {
+          "zh": "**老人们** / **说**，**燕子** / (`和人一样`)，**懂得** / **感恩**，(`只要你不伤害它`)，**它** / (`就`) (`把这里`) **当成** / (`自己的`) **家**，(`一辈子`) (`都`) (`不会`) **忘记**。",
+          "vi": "**Các cụ già** / **nói**, **chim én** / *(giống như con người)*, **biết** / **ơn nghĩa**, *(chỉ cần bạn không làm hại nó)*, **nó** / *(liền)* *(đem nơi đây)* **coi thành** / *(của mình)* **nhà**, *(cả đời)* *(đều)* *(sẽ không)* **quên**"
+        }
+      ]
+    },
+    "读大学时一次和朋友逛街突然有个人从后面拍了一下我的肩膀我转身一看是个挺帅气的小伙子他说他下火车时钱包丢了实在太饿了请我帮帮他要不然他不知道会流浪到何方我笑了笑大大方方请他吃了一顿并送他上了回家的火车这对我来说只是举手之劳没想到他一直记在心上大学毕业几个月后我因为一直没找到合适的工作而焦急万分一天我在一家大公司面试时突然碰到了那个小伙子他就在这家知名企业担任经理他说他一直在找我也一直都记得那顿饭的交情那次我们聊了整整一个晚上在他的引荐下我顺利进入了该公司": {
+      "vi": "Hồi học đại học, tôi đang đi dạo phố cùng bạn thì một chàng trai vỗ vai. Anh khá bảnh bao, kể lúc xuống tàu bị mất ví, đói quá và nếu không có ai giúp thì chẳng biết sẽ lang thang đến đâu. Tôi thoải mái mời anh ăn một bữa rồi đưa anh lên tàu về nhà. Với tôi đó chỉ là việc nhỏ, nhưng anh luôn nhớ. Vài tháng sau khi tốt nghiệp, tôi lo lắng vì mãi không tìm được việc phù hợp. Một hôm đi phỏng vấn ở công ty lớn, tôi bất ngờ gặp lại anh: anh là quản lý tại đó. Anh nói vẫn tìm tôi và nhớ ơn bữa cơm. Chúng tôi nói chuyện suốt buổi tối; nhờ anh giới thiệu, tôi được nhận vào công ty.",
+      "pairs": [
+        {
+          "zh": "(`读大学时`)，(`一次和朋友逛街`)，(`突然`) **有个人** / (`从后面`) **拍了一下** / (`我的`) **肩膀**，**我** / **转身** / **一看**，**是** / (`个挺帅气的`) **小伙子**。",
+          "vi": "*(Hồi học đại học)*, *(một lần dạo phố cùng bạn)*, *(bỗng nhiên)* **có một người** / *(từ phía sau)* **vỗ nhẹ một cái** / *(của tôi)* **vai**, **tôi** / **quay người** / **nhìn**, **là** / *(một khá khôi ngô)* **chàng trai**"
+        },
+        {
+          "zh": "**他** / **说** / **他** / (`下火车时`) **钱包** / **丢了**，(`实在`) (`太`) **饿** / **了**，**请** / **我** / **帮帮** / **他**，(`要不然`) **他** / (`不知道`) (`会`) **流浪到** / **何方**。",
+          "vi": "**Cậu ấy** / **nói** / **cậu ấy** / *(lúc xuống tàu hỏa)* **ví tiền** / **mất rồi**, *(thực sự)* *(quá)* **đói** / **rồi**, **xin** / **tôi** / **giúp đỡ** / **cậu ấy**, *(nếu không)* **cậu ấy** / *(không biết)* *(sẽ)* **lưu lạc đến** / **phương nào**"
+        },
+        {
+          "zh": "**我** / **笑了笑**，(`大大方方`) **请** / **他** / **吃了** / (`一`) **顿**，(`并`) **送** / **他** / **上了** / (`回家的`) **火车**。",
+          "vi": "**Tôi** / **mỉm cười**, *(hào phóng)* **mời** / **cậu ấy** / **ăn** / *(một)* **bữa**, *(và)* **tiễn** / **cậu ấy** / **lên** / *(về nhà)* **chuyến tàu hỏa**"
+        },
+        {
+          "zh": "**这** / (`对我来说`) (`只是`) **举手之劳**，**没想到** / **他** / (`一直`) **记在** / **心上**。",
+          "vi": "**Việc này** / *(đối với tôi mà nói)* *(chỉ là)* **việc tiện tay**, **không ngờ** / **cậu ấy** / *(luôn)* **ghi nhớ ở** / **trong lòng**"
+        },
+        {
+          "zh": "(`大学毕业几个月后`)，**我** / (`因为一直没找到合适的工作`) (`而`) **焦急万分**。",
+          "vi": "*(Sau khi tốt nghiệp đại học vài tháng)*, **tôi** / *(vì mãi chưa tìm được công việc phù hợp)* *(mà)* **lo lắng khôn nguôi**"
+        },
+        {
+          "zh": "(`一天我在一家大公司面试时`)，(`突然`) **碰到了** / (`那个`) **小伙子**，**他** / (`就在这家知名企业`) **担任** / **经理**，**他** / **说** / **他** / (`一直在`) **找** / **我**，(`也`) (`一直`) (`都`) **记得** / (`那顿饭的`) **交情**。",
+          "vi": "*(Một hôm khi tôi phỏng vấn ở một công ty lớn)*, *(bỗng nhiên)* **gặp được** / *(đó)* **chàng trai**, **cậu ấy** / *(liền ở doanh nghiệp nổi tiếng này)* **đảm nhiệm** / **quản lý**, **cậu ấy** / **nói** / **cậu ấy** / *(vẫn luôn)* **tìm** / **tôi**, *(cũng)* *(luôn)* *(đều)* **nhớ** / *(của bữa cơm đó)* **tình nghĩa**"
+        },
+        {
+          "zh": "**那次** / **我们** / **聊了** / (`整整一个晚上`)，(`在他的引荐下`)，**我** / (`顺利`) **进入了** / (`该`) **公司**。",
+          "vi": "**Lần đó** / **chúng tôi** / **trò chuyện** / *(suốt cả một đêm)*, *(dưới sự tiến cử của cậu ấy)*, **tôi** / *(thuận lợi)* **gia nhập** / *(đó)* **công ty**"
+        }
+      ]
+    },
+    "这些事情都让我感动万分懂得感恩让世界充满了温暖": {
+      "vi": "Những chuyện ấy khiến tôi vô cùng xúc động. Lòng biết ơn khiến thế giới tràn đầy ấm áp.",
+      "pairs": [
+        {
+          "zh": "(`这些`) **事情** / (`都`) **让** / **我** / **感动万分**，**懂得感恩** / **让** / **世界** / **充满了** / **温暖**。",
+          "vi": "*(Những)* **chuyện này** / *(đều)* **khiến** / **tôi** / **cảm động vô cùng**, **biết ơn nghĩa** / **khiến** / **thế giới** / **tràn ngập** / **sự ấm áp**"
+        }
+      ]
+    }
+  }
+}
