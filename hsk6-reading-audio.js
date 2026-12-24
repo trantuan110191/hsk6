@@ -101,15 +101,21 @@
   }
   followListening();
 
-  let audio, control, label, toggle, readButton, frame = 0, end = null, request = 0, active = false, paused = false;
+  let audio, control, label, toggle, readButton, autoButton, frame = 0, end = null, request = 0;
+  let active = false, paused = false, pausedAtEnd = false, autoAdvance = false;
   let pendingSeek = null;
   let readerSegments, readerIndex = -1;
   function syncButtons() {
-    const text = paused ? "Phát tiếp" : active ? "Tạm dừng" : "Phát bài";
-    if (toggle) toggle.textContent = paused ? "Phát tiếp" : "Tạm dừng";
+    const text = paused ? (pausedAtEnd && !autoAdvance ? `Nghe lại khổ ${readerIndex + 1}` : "Phát tiếp") : active ? "Tạm dừng" : "Phát bài";
+    if (toggle) toggle.textContent = paused ? (pausedAtEnd && !autoAdvance ? "Nghe lại khổ" : "Phát tiếp") : "Tạm dừng";
     if (readButton) {
       readButton.textContent = text;
-      readButton.title = paused ? "Phát tiếp tại vị trí đã dừng" : active ? "Tạm dừng" : "Phát từ khổ đang xem";
+      readButton.title = paused ? (pausedAtEnd && !autoAdvance ? `Nghe lại khổ ${readerIndex + 1}` : "Phát tiếp tại vị trí đã dừng") : active ? "Tạm dừng" : "Phát từ khổ đang xem";
+    }
+    if (autoButton) {
+      autoButton.textContent = `Tự sang khổ: ${autoAdvance ? "Bật" : "Tắt"}`;
+      autoButton.setAttribute("aria-pressed", String(autoAdvance));
+      autoButton.title = autoAdvance ? "Tắt để dừng ở cuối mỗi khổ" : "Bật để tự phát khổ kế tiếp";
     }
   }
   const reader = document.getElementById("reader"), mode = document.getElementById("modeBtn");
@@ -120,8 +126,17 @@
     document.head.append(style);
     readButton = document.createElement("button");
     readButton.type = "button"; readButton.className = "btn hsk6-reader-play-all";
-    header.insertBefore(readButton, header.querySelector(".hsk6-reader-font-tools, #vocabOpenBtn"));
-    const syncMode = () => { readButton.hidden = mode.getAttribute("aria-pressed") !== "false"; };
+    autoButton = document.createElement("button");
+    autoButton.type = "button"; autoButton.className = "btn hsk6-reader-auto-advance";
+    autoButton.addEventListener("click", () => { autoAdvance = !autoAdvance; syncButtons(); });
+    const anchor = header.querySelector(".hsk6-reader-font-tools, #vocabOpenBtn");
+    header.insertBefore(readButton, anchor);
+    header.insertBefore(autoButton, anchor);
+    const syncMode = () => {
+      const hidden = mode.getAttribute("aria-pressed") !== "false";
+      readButton.hidden = hidden;
+      autoButton.hidden = hidden;
+    };
     new MutationObserver(syncMode).observe(mode, { attributes:true, attributeFilter:["aria-pressed"] });
     syncMode(); syncButtons();
     readButton.addEventListener("click", () => {
@@ -166,6 +181,7 @@
     request++;
     active = false;
     paused = false;
+    pausedAtEnd = false;
     pendingSeek = null;
     end = null;
     readerIndex = -1;
@@ -180,6 +196,7 @@
     request++;
     active = false;
     paused = true;
+    pausedAtEnd = false;
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     audio.pause();
@@ -195,6 +212,21 @@
   }
   function resume() {
     if (!paused || !audio) return;
+    if (pausedAtEnd) {
+      const current = readerSegments?.[readerIndex];
+      if (autoAdvance) {
+        const nextIndex = readerIndex + 1;
+        const next = readerSegments?.[nextIndex];
+        if (!next || !current || next.track !== current.track) { stop(); return; }
+        readerIndex = nextIndex;
+        end = next.end;
+        showReaderParagraph(nextIndex);
+        audio.currentTime = next.start;
+      } else if (current) {
+        audio.currentTime = current.start;
+      }
+      pausedAtEnd = false;
+    }
     paused = false;
     active = true;
     syncButtons();
@@ -208,6 +240,15 @@
   function advanceReader() {
     if (audio.ended) { stop(); return; }
     if (end === null || audio.currentTime < end) return;
+    if (!autoAdvance) {
+      active = false;
+      paused = true;
+      pausedAtEnd = true;
+      audio.pause();
+      label.textContent = `Đã dừng ở cuối khổ ${readerIndex + 1}`;
+      syncButtons();
+      return;
+    }
     let next = readerIndex + 1;
     while (readerSegments?.[next] && audio.currentTime >= readerSegments[next].end) next++;
     const part = readerSegments?.[next];

@@ -165,7 +165,7 @@
   document.head.append(script);
   if (document.getElementById("reader") && document.getElementById("sgk11-word-cues")) {
     const audio = document.createElement("script");
-    audio.src = new URL("hsk6-reading-audio.js?v=4", source).href;
+    audio.src = new URL("hsk6-reading-audio.js?v=5", source).href;
     document.head.append(audio);
   }
 })();
