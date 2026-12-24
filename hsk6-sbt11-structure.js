@@ -261,15 +261,20 @@
     function answerText(raw) {
       const text = document.createElement("span");
       text.className = "hsk-sbt11-answer-text";
-      raw.split("|").forEach((part, index) => {
-        if (index) text.append(document.createTextNode(" / "));
-        for (const [i, token] of (part.match(/\([^()]*\)|[^()]+/gu) || []).entries()) {
-          if (i) text.append(document.createTextNode(" "));
-          const el = document.createElement(token.startsWith("(") ? "em" : "strong");
-          el.textContent = token;
+      for (const part of pieces(raw)) {
+        text.append(document.createTextNode(part.prefix));
+        if (part.main || part.paren) {
+          const el = document.createElement(part.main ? "strong" : "span");
+          if (!part.main) el.className = "hsk-sbt11-context";
+          if (part.paren) el.append(document.createTextNode("("));
+          el.append(document.createTextNode(part.value));
+          if (part.paren) el.append(document.createTextNode(")"));
           text.append(el);
+        } else {
+          text.append(document.createTextNode(part.value));
         }
-      });
+        text.append(document.createTextNode(part.tail));
+      }
       return text;
     }
 
@@ -283,7 +288,6 @@
       viContent.append(...vi.childNodes);
       answerSources.set(row, { zh, vi, zhContent, viContent });
       zh.append(answerText(pair[0]));
-      vi.append(answerText(pair[1]));
       if (layout === "below") {
         const below = document.createElement("span");
         below.className = "hsk-sbt11-answer-vi";
@@ -291,7 +295,7 @@
         below.append(answerText(pair[1]));
         zh.append(below);
         row.classList.add("hsk-sbt11-answer-below");
-      }
+      } else vi.append(answerText(pair[1]));
     }
 
     function sizeBlock(block, wrap) {
