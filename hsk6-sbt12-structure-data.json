@@ -1,0 +1,803 @@
+{
+  "rows": {
+    "我们生活在一个充满声音的世界里有些声音是自然界产生的如风声雨声波浪声有些声音则是人动物或机器发出的如说话声音乐声机器声等我们周围的这许多声音都是通过振动产生的": {
+      "pairs": [
+        {
+          "zh": "**我们** / **生活在** / (`一个充满声音的`) **世界里**。",
+          "vi": "**Chúng ta** / **sống trong** / *(một tràn ngập âm thanh)* **thế giới**"
+        },
+        {
+          "zh": "(`有些`) **声音** / **是** / (`自然界`) **产生的**，**如** / **风声、雨声、波浪声**；(`有些`) **声音** / (`则`) **是** / (`人、动物或机器`) **发出的**，**如** / **说话声、音乐声、机器声等**。",
+          "vi": "*(Có những)* **âm thanh** / **là** / *(giới tự nhiên)* **tạo ra**, **như** / **tiếng gió, tiếng mưa, tiếng sóng**；*(có những)* **âm thanh** / *(thì)* **là** / *(con người, động vật hoặc máy móc)* **phát ra**, **như** / **tiếng nói chuyện, tiếng nhạc, tiếng máy móc v.v.**"
+        },
+        {
+          "zh": "(`我们周围的`) (`这许多`) **声音** / (`都`) **是** / (`通过振动`) **产生的**。",
+          "vi": "*(Xung quanh chúng ta)* *(rất nhiều này)* **âm thanh** / *(đều)* **là** / *(thông qua rung động)* **tạo ra**"
+        }
+      ],
+      "vi": "Chúng ta đang sống trong một thế giới tràn ngập âm thanh. Có những âm thanh do giới tự nhiên tạo ra, như tiếng gió, tiếng mưa, tiếng sóng vỗ; còn có những âm thanh là do con người, động vật hoặc máy móc phát ra, như tiếng nói chuyện, tiếng nhạc, tiếng máy móc v.v. Rất nhiều âm thanh xung quanh chúng ta đều được tạo ra thông qua sự rung động."
+    },
+    "有时候你会看到一大群蚂蚁围成一个圆形集合在一起中间的蚂蚁好像是集会的首领其他蚂蚁向它靠拢似乎在静静地聆听而最外围的蚂蚁头朝外警惕地观察着看样子是警卫员这就是最有纪律的蚂蚁王国": {
+      "pairs": [
+        {
+          "zh": "**有时候**，**你** / (`会`) **看到** / (`一大群`) **蚂蚁** / **围成** / (`一个`) **圆形**，**集合** (`在一起`)。",
+          "vi": "**Có đôi khi**, **bạn** / *(sẽ)* **nhìn thấy** / *(một đàn lớn)* **kiến** / **vây thành** / *(một)* **vòng tròn**, **tập hợp** *(lại với nhau)*"
+        },
+        {
+          "zh": "(`中间的`) **蚂蚁** / **好像** / **是** / (`集会的`) **首领**，(`其他`) **蚂蚁** / (`向它`) **靠拢**，(`似乎`) (`在`) (`静静地`) **聆听**，(`而`) (`最外围的`) **蚂蚁** / **头** / **朝外**，(`警惕地`) **观察着**，**看样子** / **是** / **警卫员**。",
+          "vi": "*(Ở chính giữa)* **con kiến** / **giống như** / **là** / *(của cuộc họp)* **thủ lĩnh**, *(khác)* **những con kiến** / *(về phía nó)* **xích lại gần**, *(dường như)* *(đang)* *(lặng lẽ)* **lắng nghe**, *(còn)* *(ở vòng ngoài cùng)* **những con kiến** / **đầu** / **hướng ra ngoài**, *(cảnh giác)* **quan sát**, **trông bộ dạng** / **là** / **lính gác**"
+        },
+        {
+          "zh": "**这** / (`就`) **是** / (`最有纪律的`) **蚂蚁王国**。",
+          "vi": "**Đây** / *(chính)* **là** / *(có kỷ luật nhất)* **vương quốc loài kiến**"
+        }
+      ],
+      "vi": "Có đôi khi, bạn sẽ nhìn thấy một đàn kiến lớn vây thành một vòng tròn, tập hợp lại với nhau. Con kiến ở chính giữa trông giống như thủ lĩnh của cuộc họp, những con kiến khác xích lại gần nó, dường như đang lặng lẽ lắng nghe, còn những con kiến ở vòng ngoài cùng thì đầu hướng ra ngoài, cảnh giác quan sát xung quanh, trông bộ dạng như những người lính gác. Đây chính là vương quốc loài kiến có kỷ luật nghiêm minh nhất."
+    },
+    "从小到大我们可能生过很多病比如感冒发烧肚子疼等等这些疾病损害了我们的健康影响了我们的生活所以聪明的人类就想出了各种各样的办法来预防和治疗疾病这些方法的功效各不相同": {
+      "pairs": [
+        {
+          "zh": "**从小到大**，**我们** / (`可能`) **生过** / (`很多`) **病**，**比如** / **感冒、发烧、肚子疼等等**。",
+          "vi": "**Từ nhỏ đến lớn**, **chúng ta** / *(có thể)* **đã mắc** / *(rất nhiều)* **bệnh**, **ví dụ như** / **cảm cúm, sốt, đau bụng v.v.**"
+        },
+        {
+          "zh": "(`这些`) **疾病** / **损害了** / (`我们的`) **健康**，**影响了** / (`我们的`) **生活**，(`所以`)，(`聪明的`) **人类** / (`就`) **想出了** / (`各种各样的`) **办法** / (`来`) **预防和治疗** / **疾病**，(`这些方法的`) **功效** / **各不相同**。",
+          "vi": "*(Những)* **căn bệnh này** / **làm tổn hại** / *(của chúng ta)* **sức khỏe**, **ảnh hưởng đến** / *(của chúng ta)* **cuộc sống**, *(vì vậy)*, *(thông minh)* **loài người** / *(liền)* **nghĩ ra** / *(đủ mọi loại)* **biện pháp** / *(để)* **phòng ngừa và điều trị** / **bệnh tật**, *(của những phương pháp này)* **công hiệu** / **mỗi loại mỗi khác**"
+        }
+      ],
+      "vi": "Từ nhỏ đến lớn, chúng ta có thể đã mắc rất nhiều bệnh, ví dụ như cảm cúm, sốt, đau bụng v.v. Những căn bệnh này làm tổn hại sức khỏe của chúng ta, ảnh hưởng đến cuộc sống của chúng ta, vì vậy loài người thông minh đã nghĩ ra đủ mọi cách để phòng ngừa và điều trị bệnh tật, công hiệu của những phương pháp này mỗi loại mỗi khác."
+    },
+    "多数蜜蜂和黄蜂都生活在有组织的社会群体中一个群体中通常只有一只雌性蜂产卵负责延续后代成为蜂后其余成员大部分是工蜂它们负责照料年幼的蜜蜂建造和修理蜂巢收集食物是蜂群中最辛苦的": {
+      "pairs": [
+        {
+          "zh": "(`多数`) **蜜蜂和黄蜂** / (`都`) **生活在** / (`有组织的`) **社会群体中**，(`一个群体中`) (`通常`) (`只有`) (`一只`) **雌性蜂** / **产卵**，**负责** / **延续** / **后代**，**成为** / **“蜂后”**。",
+          "vi": "*(Đa số)* **ong mật và ong bắp cày** / *(đều)* **sống trong** / *(có tổ chức)* **quần thể xã hội**, *(trong một quần thể)* *(thường)* *(chỉ có)* *(một con)* **ong cái** / **đẻ trứng**, **phụ trách** / **duy trì** / **nòi giống**, **trở thành** / **“ong chúa”**"
+        },
+        {
+          "zh": "(`其余`) **成员** / **大部分** / **是** / **工蜂**，**它们** / **负责** / **照料** / (`年幼的`) **蜜蜂**、**建造和修理** / **蜂巢**、**收集** / **食物**，**是** / (`蜂群中最辛苦的`)。",
+          "vi": "*(Còn lại)* **thành viên** / **phần lớn** / **là** / **ong thợ**, **chúng** / **phụ trách** / **chăm sóc** / *(còn non)* **ong mật**, **xây dựng và sửa chữa** / **tổ ong**, **thu thập** / **thức ăn**, **là** / *(những con vất vả nhất trong đàn ong)*"
+        }
+      ],
+      "vi": "Đa số ong mật và ong bắp cày đều sống trong những quần thể xã hội có tổ chức, trong một quần thể thường chỉ có một con ong cái đẻ trứng, phụ trách duy trì nòi giống, trở thành “ong chúa”. Phần lớn các thành viên còn lại là ong thợ, chúng phụ trách chăm sóc những con ong non, xây dựng và sửa chữa tổ ong, thu thập thức ăn, là những thành viên vất vả nhất trong đàn ong."
+    },
+    "俗话说种瓜得瓜种豆得豆人也一样当我们照镜子时会发现自己的长相有些地方像爸爸有些地方像妈妈这种现象就叫遗传它是人类在进化的过程中把祖先的dna遗留给后代的一种现象": {
+      "pairs": [
+        {
+          "zh": "**俗话** / **说** / **“种瓜得瓜，种豆得豆”**，**人** / (`也`) **一样**，(`当我们照镜子时`)，(`会`) **发现** / (`自己的`) **长相** / (`有些地方`) **像** / **爸爸**，(`有些地方`) **像** / **妈妈**，(`这种`) **现象** / (`就`) **叫** / **遗传**。",
+          "vi": "**Tục ngữ** / **nói** / **“trồng dưa được dưa, trồng đậu được đậu”**, **con người** / *(cũng)* **vậy**, *(khi chúng ta soi gương)*, *(sẽ)* **phát hiện** / *(của mình)* **ngoại hình** / *(có vài chỗ)* **giống** / **bố**, *(có vài chỗ)* **giống** / **mẹ**, *(này)* **hiện tượng** / *(liền)* **gọi là** / **di truyền**"
+        },
+        {
+          "zh": "**它** / **是** / (`人类在进化的过程中，把祖先的DNA遗留给后代的`) (`一种`) **现象**。",
+          "vi": "**Nó** / **là** / *(loài người trong quá trình tiến hóa, đem DNA của tổ tiên để lại cho thế hệ sau)* *(một loại)* **hiện tượng**"
+        }
+      ],
+      "vi": "Tục ngữ có câu “trồng dưa được dưa, trồng đậu được đậu”, con người cũng vậy, khi chúng ta soi gương sẽ phát hiện ngoại hình của mình có chỗ giống bố, có chỗ giống mẹ, hiện tượng này gọi là di truyền. Đó là một hiện tượng mà loài người trong quá trình tiến hóa đã để lại DNA của tổ tiên cho thế hệ sau."
+    },
+    "女观众朋友们你们好先问大家一个问题你们家里养宠物吗你觉得宠物能带给你什么健康快乐还是麻烦今天我们就请王教授给我们讲一讲动物跟人类的关系": {
+      "pairs": [
+        {
+          "zh": "**观众朋友们**，**你们** / **好**，(`先`) **问** / **大家** / (`一个`) **问题**：**你们家里** / **养** / **宠物** / **吗**？",
+          "vi": "**Quý vị khán giả**, **các bạn** / **khỏe**, *(trước tiên)* **hỏi** / **mọi người** / *(một)* **câu hỏi**：**trong nhà các bạn** / **nuôi** / **thú cưng** / **không**"
+        },
+        {
+          "zh": "**你** / **觉得** / **宠物** / (`能`) **带给** / **你** / **什么**？",
+          "vi": "**Bạn** / **cảm thấy** / **thú cưng** / *(có thể)* **mang lại cho** / **bạn** / **cái gì**"
+        },
+        {
+          "zh": "**健康**？",
+          "vi": "**Sức khỏe**"
+        },
+        {
+          "zh": "**快乐**？",
+          "vi": "**Niềm vui**"
+        },
+        {
+          "zh": "**还是** / **麻烦**？",
+          "vi": "**Hay là** / **rắc rối**"
+        },
+        {
+          "zh": "(`今天`) **我们** / (`就`) **请** / **王教授** / (`给我们`) **讲一讲** / **动物跟人类的关系**。",
+          "vi": "*(Hôm nay)* **chúng tôi** / *(liền)* **mời** / **giáo sư Vương** / *(cho chúng ta)* **nói một chút về** / **mối quan hệ giữa động vật và con người**"
+        }
+      ],
+      "speaker": "女",
+      "vi": "Nữ: Xin chào quý vị khán giả, trước tiên xin hỏi mọi người một câu: trong nhà mọi người có nuôi thú cưng không? Bạn cảm thấy thú cưng có thể mang lại cho bạn điều gì? Sức khỏe? Niềm vui? Hay là rắc rối? Hôm nay chúng tôi xin mời giáo sư Vương đến trò chuyện với chúng ta về mối quan hệ giữa động vật và con người."
+    },
+    "男有关专家早已发现那些有亲人感情支持的人病痛较少就是病倒了治愈速度也比无亲无故的人快一些不久前发表的一项研究报告显示动物给予人类的支持同样有效": {
+      "pairs": [
+        {
+          "zh": "(`有关`) **专家** / (`早已`) **发现**，(`那些有亲人感情支持的`) **人**，**病痛** / (`较`) **少**，(`就是病倒了`) **治愈速度** / (`也`) (`比无亲无故的人`) **快** (`一些`)。",
+          "vi": "*(Liên quan)* **chuyên gia** / *(đã sớm)* **phát hiện**, *(những có sự ủng hộ tình cảm của người thân)* **người**, **bệnh tật** / *(tương đối)* **ít**, *(cho dù ngã bệnh)* **tốc độ hồi phục** / *(cũng)* *(hơn người không thân thích)* **nhanh** *(một chút)*"
+        },
+        {
+          "zh": "(`不久前发表的`) (`一项`) **研究报告** / **显示**：(`动物给予人类的`) **支持** / (`同样`) **有效**。",
+          "vi": "*(Công bố cách đây không lâu)* *(một bản)* **báo cáo nghiên cứu** / **cho thấy**：*(động vật dành cho con người)* **sự hỗ trợ** / *(tương tự)* **có hiệu quả**"
+        }
+      ],
+      "speaker": "男",
+      "vi": "Nam: Các chuyên gia liên quan đã sớm phát hiện ra rằng, những người có sự ủng hộ tình cảm từ người thân thì ít đau ốm bệnh tật hơn, ngay cả khi ngã bệnh thì tốc độ hồi phục cũng nhanh hơn một chút so với những người không người thân thích. Một báo cáo nghiên cứu được công bố cách đây không lâu cho thấy: sự hỗ trợ mà động vật dành cho con người cũng có hiệu quả tương tự."
+    },
+    "女这就是为什么很多人特别是孤独的老人喜欢养宠物的原因吧": {
+      "pairs": [
+        {
+          "zh": "**这** / (`就`) **是** / (`为什么很多人，特别是孤独的老人喜欢养宠物的`) **原因** / **吧**？",
+          "vi": "**Đây** / *(chính)* **là** / *(tại sao rất nhiều người, đặc biệt là người già cô đơn thích nuôi thú cưng)* **nguyên nhân** / **nhỉ**"
+        }
+      ],
+      "speaker": "女",
+      "vi": "Nữ: Đây chính là lý do tại sao rất nhiều người, đặc biệt là những người cao tuổi cô đơn lại thích nuôi thú cưng phải không ạ?"
+    },
+    "男没错很多老人都感觉孤独这种孤独足以使他们患上精神类疾病或其他疾病不过研究表明家里养有宠物的老人显然比较快乐": {
+      "pairs": [
+        {
+          "zh": "**没错**，(`很多`) **老人** / (`都`) **感觉** / **孤独**，(`这种`) **孤独** / (`足以`) **使** / **他们** / **患上** / **精神类疾病或其他疾病**。",
+          "vi": "**Đúng vậy**, *(rất nhiều)* **người cao tuổi** / *(đều)* **cảm thấy** / **cô đơn**, *(này)* **nỗi cô đơn** / *(đủ để)* **khiến** / **họ** / **mắc phải** / **bệnh tâm thần hoặc bệnh khác**"
+        },
+        {
+          "zh": "(`不过`)，**研究** / **表明**，(`家里养有宠物的`) **老人** / (`显然`) (`比较`) **快乐**。",
+          "vi": "*(Tuy nhiên)*, **nghiên cứu** / **chỉ ra rằng**, *(trong nhà có nuôi thú cưng)* **người cao tuổi** / *(rõ ràng)* *(tương đối)* **vui vẻ**"
+        }
+      ],
+      "speaker": "男",
+      "vi": "Nam: Đúng vậy, rất nhiều người cao tuổi đều cảm thấy cô đơn, nỗi cô đơn này đủ để khiến họ mắc các bệnh về tâm thần hoặc các bệnh khác. Tuy nhiên, nghiên cứu chỉ ra rằng những người cao tuổi nuôi thú cưng trong nhà rõ ràng là vui vẻ hơn."
+    },
+    "女那么动物怎么给人感情支持呢": {
+      "pairs": [
+        {
+          "zh": "(`那么`) **动物** / (`怎么`) (`给人`) **感情支持** / **呢**？",
+          "vi": "*(Vậy thì)* **động vật** / *(như thế nào)* *(cho con người)* **hỗ trợ tình cảm** / **nhỉ**"
+        }
+      ],
+      "speaker": "女",
+      "vi": "Nữ: Vậy động vật hỗ trợ tình cảm cho con người bằng cách nào ạ?"
+    },
+    "男动物能给人无条件的支持人际关系会受其他因素影响你要求别人帮忙未必会如愿有些人帮忙了却又觉得你欠他的似的又或者他们的精神支持是有限度的但动物则不同你可以把所有精神压力都倾诉给它们跟它们说说心事这不但是很好的宣泄途径而且又不会增加别人的负担": {
+      "pairs": [
+        {
+          "zh": "**动物** / (`能`) **给人** / (`无条件的`) **支持**。",
+          "vi": "**Động vật** / *(có thể)* **mang lại cho người** / *(vô điều kiện)* **sự ủng hộ**"
+        },
+        {
+          "zh": "**人际关系** / (`会`) **受** / (`其他因素`) **影响**，**你** / **要求** / **别人** / **帮忙**，(`未必`) (`会`) **如愿**；(`有些`) **人** / **帮忙了**，(`却`) (`又`) **觉得** / **你** / **欠** / **他的** / **似的**；(`又或者`) (`他们的`) **精神支持** / **是** / **有限度的**。",
+          "vi": "**Quan hệ giữa người với người** / *(sẽ)* **chịu** / *(các yếu tố khác)* **ảnh hưởng**, **bạn** / **yêu cầu** / **người khác** / **giúp đỡ**, *(chưa chắc)* *(sẽ)* **được như ý**；*(có một số)* **người** / **giúp rồi**, *(nhưng)* *(lại)* **cảm thấy** / **bạn** / **nợ** / **của họ** / **vậy**；*(hoặc là)* *(của họ)* **sự hỗ trợ tinh thần** / **là** / **có giới hạn**"
+        },
+        {
+          "zh": "(`但`) **动物** / (`则`) **不同**，**你** / (`可以`) (`把所有精神压力`) (`都`) **倾诉给** / **它们**，(`跟它们`) **说说** / **心事**，**这** / (`不但`) **是** / (`很好的`) **宣泄途径**，(`而且`) (`又`) (`不会`) **增加** / (`别人的`) **负担**。",
+          "vi": "*(Nhưng)* **động vật** / *(thì)* **khác**, **bạn** / *(có thể)* *(đem mọi áp lực tinh thần)* *(đều)* **trút bầu tâm sự cho** / **chúng**, *(với chúng)* **nói** / **tâm sự**, **đây** / *(không những)* **là** / *(rất tốt)* **con đường giải tỏa**, *(mà còn)* *(lại)* *(sẽ không)* **làm tăng** / *(của người khác)* **gánh nặng**"
+        }
+      ],
+      "speaker": "男",
+      "vi": "Nam: Động vật có thể mang lại cho con người sự ủng hộ vô điều kiện. Các mối quan hệ giữa người với người sẽ chịu ảnh hưởng bởi các yếu tố khác, bạn nhờ người khác giúp đỡ chưa chắc đã được như ý; có một số người giúp rồi lại cảm thấy như bạn đang nợ họ vậy; hoặc sự hỗ trợ tinh thần của họ cũng có giới hạn. Nhưng động vật thì khác, bạn có thể trút bầu tâm sự mọi áp lực tinh thần cho chúng, trò chuyện tâm tình với chúng, đây không những là con đường giải tỏa rất tốt mà còn không làm tăng thêm gánh nặng cho người khác."
+    },
+    "女鉴于上述这些表现所以宠物也可以辅助治疗一些疾病吧": {
+      "pairs": [
+        {
+          "zh": "(`鉴于上述这些表现`)，(`所以`) **宠物** / (`也`) (`可以`) (`辅助`) **治疗** / (`一些`) **疾病** / **吧**？",
+          "vi": "*(Xét thấy những biểu hiện kể trên)*, *(vì vậy)* **thú cưng** / *(cũng)* *(có thể)* *(hỗ trợ)* **điều trị** / *(một số)* **căn bệnh** / **nhỉ**"
+        }
+      ],
+      "speaker": "女",
+      "vi": "Nữ: Xét thấy những biểu hiện kể trên, vậy nên thú cưng cũng có thể điều trị hỗ trợ một số căn bệnh phải không ạ?"
+    },
+    "男是的欧洲最大的宠物治疗组织有个庞大的治疗队伍8500只动物这些动物不时会到医院探望患者有时也会去老人院跟老人们玩耍是很出色的医疗助手": {
+      "pairs": [
+        {
+          "zh": "**是的**，(`欧洲最大的`) **宠物治疗组织** / **有** / (`个庞大的`) **“治疗队伍”**——**8500只动物**，(`这些`) **动物** / (`不时`) (`会`) (`到医院`) **探望** / **患者**，(`有时`) (`也`) (`会`) (`去老人院`) (`跟老人们`) **玩耍**，**是** / (`很出色的`) **“医疗助手”**。",
+          "vi": "**Đúng thế**, *(lớn nhất châu Âu)* **tổ chức trị liệu thú cưng** / **có** / *(một khổng lồ)* **“đội ngũ trị liệu”**——**8.500 con vật**, *(những)* **con vật này** / *(thỉnh thoảng)* *(sẽ)* *(đến bệnh viện)* **thăm hỏi** / **bệnh nhân**, *(đôi khi)* *(cũng)* *(sẽ)* *(đến viện dưỡng lão)* *(cùng các cụ già)* **chơi đùa**, **là** / *(rất xuất sắc)* **“trợ lý y tế”**"
+        }
+      ],
+      "speaker": "男",
+      "vi": "Nam: Đúng thế, tổ chức trị liệu bằng thú cưng lớn nhất châu Âu có một “đội ngũ trị liệu” khổng lồ — 8.500 con vật, những con vật này thỉnh thoảng sẽ đến bệnh viện thăm hỏi bệnh nhân, đôi khi cũng đến viện dưỡng lão chơi đùa cùng các cụ già, là những “trợ lý y tế” vô cùng xuất sắc."
+    },
+    "所有的鸟都有羽毛有些鸟的羽毛非常美丽但是鸟的羽毛是干什么用的呢除了帮助它们飞翔还有其他用处吗回答是肯定的": {
+      "pairs": [
+        {
+          "zh": "(`所有的`) **鸟** / (`都`) **有** / **羽毛**，(`有些鸟的`) **羽毛** / (`非常`) **美丽**。",
+          "vi": "*(Tất cả)* **loài chim** / *(đều)* **có** / **lông vũ**, *(của một số loài chim)* **lông vũ** / *(vô cùng)* **xinh đẹp**"
+        },
+        {
+          "zh": "(`但是`) (`鸟的`) **羽毛** / **是** / **干什么用的** / **呢**？",
+          "vi": "*(Nhưng)* *(của chim)* **lông vũ** / **là** / **dùng để làm gì** / **nhỉ**"
+        },
+        {
+          "zh": "(`除了帮助它们飞翔`)，(`还`) **有** / (`其他`) **用处** / **吗**？",
+          "vi": "*(Ngoài việc giúp chúng bay lượn)*, *(còn)* **có** / *(khác)* **công dụng** / **không**"
+        },
+        {
+          "zh": "**回答** / **是** / **肯定的**！",
+          "vi": "**Câu trả lời** / **là** / **khẳng định**"
+        }
+      ],
+      "vi": "Tất cả các loài chim đều có lông vũ, lông vũ của một số loài chim vô cùng xinh đẹp. Nhưng lông vũ của chim dùng để làm gì nhỉ? Ngoài việc giúp chúng bay lượn ra, còn có công dụng nào khác không? Câu trả lời là khẳng định!"
+    },
+    "在寒冷的天气鸟用羽毛做成一件温暖的冬季外套鸟弄松它的羽毛让身体保持温暖对有些鸟来说防水的羽毛就像一件雨衣这些鸟能游泳和潜水不至于因为湿透了而沉入水中": {
+      "pairs": [
+        {
+          "zh": "(`在寒冷的天气`)，**鸟** / (`用羽毛`) **做成** / (`一件温暖的`) **冬季外套**。",
+          "vi": "*(Trong thời tiết giá lạnh)*, **chim** / *(dùng lông vũ)* **làm thành** / *(một chiếc ấm áp)* **áo khoác mùa đông**"
+        },
+        {
+          "zh": "**鸟** / **弄松** / (`它的`) **羽毛** / **让** / **身体** / **保持** / **温暖**。",
+          "vi": "**Chim** / **làm tơi xốp** / *(của nó)* **lông vũ** / **khiến** / **cơ thể** / **giữ** / **ấm áp**"
+        },
+        {
+          "zh": "(`对有些鸟来说`)，(`防水的`) **羽毛** / (`就`) **像** / (`一件`) **雨衣**。",
+          "vi": "*(Đối với một số loài chim)*, *(chống thấm nước)* **lông vũ** / *(liền)* **giống** / *(một chiếc)* **áo mưa**"
+        },
+        {
+          "zh": "(`这些`) **鸟** / (`能`) **游泳和潜水**，(`不至于`) (`因为湿透了`) (`而`) **沉入** / **水中**。",
+          "vi": "*(Những)* **loài chim này** / *(có thể)* **bơi lội và lặn**, *(không đến nỗi)* *(vì bị ướt sũng)* *(mà)* **chìm vào** / **trong nước**"
+        }
+      ],
+      "vi": "Trong thời tiết giá lạnh, chim dùng lông vũ làm thành một chiếc áo khoác mùa đông ấm áp. Chim xù lông vũ của mình lên để giữ cho cơ thể được ấm áp. Đối với một số loài chim mà nói, bộ lông chống thấm nước giống như một chiếc áo mưa vậy. Những loài chim này có thể bơi lội và lặn dưới nước mà không đến nỗi bị ướt sũng rồi chìm xuống nước."
+    },
+    "羽毛的颜色也很重要有的鸟靠鲜艳的羽毛吸引配偶有的鸟的羽毛和栖息地融为一体这样它们就不容易被发现饥饿的敌人就不会注意到它们": {
+      "pairs": [
+        {
+          "zh": "(`羽毛的`) **颜色** / (`也`) (`很`) **重要**。",
+          "vi": "*(Của lông vũ)* **màu sắc** / *(cũng)* *(rất)* **quan trọng**"
+        },
+        {
+          "zh": "(`有的`) **鸟** / (`靠鲜艳的羽毛`) **吸引** / **配偶**。",
+          "vi": "*(Có loài)* **chim** / *(dựa vào lông vũ sặc sỡ)* **thu hút** / **bạn đời**"
+        },
+        {
+          "zh": "(`有的鸟的`) **羽毛** / (`和栖息地`) **融为一体**，(`这样`) **它们** / (`就`) (`不容易`) **被发现**，(`饥饿的`) **敌人** / (`就`) (`不会`) **注意到** / **它们**。",
+          "vi": "*(Của một số loài chim)* **lông vũ** / *(cùng môi trường sống)* **hòa làm một**, *(như vậy)* **chúng** / *(liền)* *(không dễ)* **bị phát hiện**, *(đang đói bụng)* **kẻ thù** / *(liền)* *(sẽ không)* **chú ý tới** / **chúng**"
+        }
+      ],
+      "vi": "Màu sắc của lông vũ cũng rất quan trọng. Có loài chim dựa vào bộ lông sặc sỡ để thu hút bạn đời. Có loài chim thì bộ lông hòa lẫn làm một với môi trường sống, nhờ vậy chúng không dễ bị phát hiện, những kẻ thù đang đói bụng sẽ không chú ý tới chúng."
+    },
+    "世界上每天都有很多人出生理所当然所有的人都需要生存空间还需要食物": {
+      "pairs": [
+        {
+          "zh": "(`世界上`)，(`每天`) (`都`) **有** / (`很多`) **人** / **出生**。",
+          "vi": "*(Trên thế giới)*, *(mỗi ngày)* *(đều)* **có** / *(rất nhiều)* **người** / **ra đời**"
+        },
+        {
+          "zh": "**理所当然**，(`所有的`) **人** / (`都`) **需要** / **生存空间**，(`还`) **需要** / **食物**。",
+          "vi": "**Đương nhiên**, *(tất cả)* **mọi người** / *(đều)* **cần** / **không gian sinh tồn**, *(còn)* **cần** / **thực phẩm**"
+        }
+      ],
+      "vi": "Trên thế giới, mỗi ngày đều có rất nhiều người được sinh ra. Đương nhiên, tất cả mọi người đều cần không gian sinh tồn, còn cần cả lương thực thực phẩm nữa."
+    },
+    "人砍掉森林为庄稼工厂房子和道路腾出空间一旦这种事情发生动物的栖息地和家园就被破坏了在人们用有害的化学物质或其他废物污染河流湖泊和森林时动物的栖息地都会受到影响": {
+      "pairs": [
+        {
+          "zh": "**人** / **砍掉** / **森林**，(`为庄稼、工厂、房子和道路`) **腾出** / **空间**。",
+          "vi": "**Con người** / **chặt bỏ** / **rừng rậm**, *(cho hoa màu, nhà máy, nhà cửa và đường sá)* **nhường ra** / **không gian**"
+        },
+        {
+          "zh": "(`一旦这种事情发生`)，(`动物的`) **栖息地和家园** / (`就`) **被** / **破坏了**。",
+          "vi": "*(Một khi chuyện này xảy ra)*, *(của động vật)* **nơi cư trú và ngôi nhà** / *(liền)* **bị** / **phá hủy**"
+        },
+        {
+          "zh": "(`在人们用有害的化学物质或其他废物污染河流、湖泊和森林时`)，(`动物的`) **栖息地** / (`都`) (`会`) **受到** / **影响**。",
+          "vi": "*(Khi người ta dùng chất hóa học độc hại hoặc chất thải khác làm ô nhiễm sông ngòi, hồ nước và rừng rậm)*, *(của động vật)* **nơi cư trú** / *(đều)* *(sẽ)* **chịu** / **ảnh hưởng**"
+        }
+      ],
+      "vi": "Con người chặt phá rừng rậm để nhường chỗ cho hoa màu, nhà máy, nhà cửa và đường sá. Một khi chuyện này xảy ra, môi trường sống và ngôi nhà của động vật liền bị phá hủy. Khi con người dùng các chất hóa học độc hại hoặc các chất thải khác làm ô nhiễm sông ngòi, hồ nước và rừng rậm, môi trường sống của động vật đều sẽ chịu ảnh hưởng."
+    },
+    "热带雨林是许多动植物的家但是在人们伐木开矿和采集其他材料时每年都有大面积的热带雨林被破坏科学家和其他人担心如果有更多的雨林被破坏成千上万种植物和动物将会灭绝": {
+      "pairs": [
+        {
+          "zh": "**热带雨林** / **是** / (`许多动植物的`) **家**。",
+          "vi": "**Rừng mưa nhiệt đới** / **là** / *(của nhiều động thực vật)* **ngôi nhà**"
+        },
+        {
+          "zh": "(`但是`) (`在人们伐木、开矿和采集其他材料时`)，(`每年`) (`都`) **有** / (`大面积的`) **热带雨林** / **被** / **破坏**。",
+          "vi": "*(Nhưng)* *(khi người ta đốn gỗ, khai thác mỏ và thu thập vật liệu khác)*, *(mỗi năm)* *(đều)* **có** / *(diện tích lớn)* **rừng mưa nhiệt đới** / **bị** / **tàn phá**"
+        },
+        {
+          "zh": "**科学家和其他人** / **担心**，(`如果有更多的雨林被破坏`)，(`成千上万种`) **植物和动物** / (`将会`) **灭绝**。",
+          "vi": "**Các nhà khoa học và những người khác** / **lo lắng**, *(nếu có nhiều rừng mưa hơn bị tàn phá)*, *(hàng chục nghìn loài)* **thực vật và động vật** / *(sẽ)* **tuyệt chủng**"
+        }
+      ],
+      "vi": "Rừng mưa nhiệt đới là ngôi nhà của rất nhiều loài động thực vật. Nhưng khi con người đốn gỗ, khai thác mỏ và thu thập các vật liệu khác, mỗi năm đều có diện tích lớn rừng mưa nhiệt đới bị tàn phá. Các nhà khoa học và những người khác lo ngại rằng, nếu có thêm nhiều rừng mưa bị tàn phá, hàng chục nghìn loài thực vật và động vật sẽ bị tuyệt chủng."
+    },
+    "在安静的沙漠里时常有一种沙沙声是风声吗不是这是响尾蛇振动的尾巴的响尾蛇这种声音引诱小动物或者吓跑敌人响尾蛇是怎么发出沙沙作响的声音的因为它们的尾部有很多响环摇动时互相摩擦就会发出这种声音": {
+      "pairs": [
+        {
+          "zh": "(`在安静的沙漠里`)，(`时常`) **有** / (`一种`) **沙沙声**。",
+          "vi": "*(Trong sa mạc yên tĩnh)*, *(thường xuyên)* **có** / *(một thứ)* **tiếng xào xạc**"
+        },
+        {
+          "zh": "**是** / **风声** / **吗**？",
+          "vi": "**Là** / **tiếng gió** / **ư**"
+        },
+        {
+          "zh": "**不是**。",
+          "vi": "**Không phải**"
+        },
+        {
+          "zh": "**这** / **是** / (`响尾蛇振动的尾巴`) **发出的**。",
+          "vi": "**Đây** / **là** / *(cái đuôi rung động của rắn chuông)* **phát ra**"
+        },
+        {
+          "zh": "**响尾蛇** / **利用** / (`这种`) **声音** / **引诱** / (`小`) **动物**，(`或者`) **吓跑** / **敌人**。",
+          "vi": "**Rắn chuông** / **tận dụng** / *(này)* **âm thanh** / **dụ dỗ** / *(nhỏ)* **động vật**, *(hoặc)* **dọa chạy** / **kẻ thù**"
+        },
+        {
+          "zh": "**响尾蛇** / (`到底`) (`是怎么`) **发出** / (`沙沙作响的`) **声音的**？",
+          "vi": "**Rắn chuông** / *(rốt cuộc)* *(như thế nào)* **phát ra** / *(kêu xào xạc)* **âm thanh**"
+        },
+        {
+          "zh": "(`因为`) (`它们的`) **尾部** / **有** / (`很多`) **响环**，(`摇动时`) (`互相`) **摩擦** / (`就会`) **发出** / (`这种`) **声音**。",
+          "vi": "*(Bởi vì)* *(của chúng)* **phần đuôi** / **có** / *(rất nhiều)* **vòng chuông**, *(khi rung lắc)* *(lẫn nhau)* **ma sát** / *(liền sẽ)* **phát ra** / *(này)* **âm thanh**"
+        }
+      ],
+      "vi": "Trong sa mạc yên tĩnh, thường xuyên có một thứ âm thanh xào xạc. Là tiếng gió ư? Không phải. Đây là do cái đuôi rung động của rắn chuông phát ra. Rắn chuông tận dụng âm thanh này để dụ dỗ động vật nhỏ, hoặc dọa cho kẻ thù chạy mất. Rốt cuộc rắn chuông phát ra âm thanh kêu xào xạc như thế nào? Bởi vì phần đuôi của chúng có rất nhiều vòng chuông, khi rung lắc sẽ ma sát vào nhau mà phát ra thứ âm thanh này."
+    },
+    "在科学界争论需要花费很长时间其中一方正确的最佳方法是设计可重复的实验可重复的意思是不管谁来做这个实验所得结果都应该是一样的一个科学家提出一个假说同时也建立了一套实验清楚地他的假说我们就说他遵循了科学的方法": {
+      "pairs": [
+        {
+          "zh": "(`在科学界`)，**解决** / **争论** / **需要** / **花费** / (`很长`) **时间**。",
+          "vi": "*(Trong giới khoa học)*, **giải quyết** / **tranh luận** / **cần** / **tiêu tốn** / *(rất dài)* **thời gian**"
+        },
+        {
+          "zh": "(`证明其中一方正确的`) (`最佳`) **方法** / **是** / **设计** / (`可重复的`) **实验**。",
+          "vi": "*(Chứng minh một trong hai bên đúng)* *(tốt nhất)* **phương pháp** / **là** / **thiết kế** / *(có thể lặp lại)* **thí nghiệm**"
+        },
+        {
+          "zh": "(`可重复的`) **意思** / **是** / **指** / (`不管谁来做这个实验，所得结果都应该是一样的`)。",
+          "vi": "*(Có thể lặp lại)* **ý nghĩa** / **là** / **chỉ** / *(bất kể ai làm thí nghiệm này, kết quả thu được đều phải giống nhau)*"
+        },
+        {
+          "zh": "(`一个`) **科学家** / **提出** / (`一个`) **假说**，(`同时也`) **建立了** / (`一套`) **实验**，(`清楚地`) **支持** / (`他的`) **假说**，**我们** / (`就`) **说** / **他** / **遵循了** / (`科学的`) **方法**。",
+          "vi": "*(Một)* **nhà khoa học** / **đưa ra** / *(một)* **giả thuyết**, *(đồng thời cũng)* **thiết lập** / *(một bộ)* **thí nghiệm**, *(rõ ràng)* **ủng hộ** / *(của anh ta)* **giả thuyết**, **chúng ta** / *(liền)* **nói** / **anh ta** / **đã tuân theo** / *(khoa học)* **phương pháp**"
+        }
+      ],
+      "vi": "Trong giới khoa học, việc giải quyết tranh luận cần tiêu tốn rất nhiều thời gian. Phương pháp tốt nhất để chứng minh một trong hai bên đúng là thiết kế thí nghiệm có thể lặp lại. Có thể lặp lại có nghĩa là bất kể ai làm thí nghiệm này, kết quả thu được đều phải giống nhau. Một nhà khoa học đưa ra một giả thuyết, đồng thời cũng thiết lập một bộ thí nghiệm ủng hộ rõ ràng cho giả thuyết của mình, thì chúng ta nói rằng người đó đã tuân theo phương pháp khoa học."
+    },
+    "春天一到大地上就会开满的花朵各种不同的花朵不仅有美丽的颜色优雅的而且还有的香气和巧妙的结构花有香气这是因为它们的花瓣能够分泌出具有香气的芳香油由于不同的花分泌的芳香油不同所以它们出来的香气也就各不相同": {
+      "pairs": [
+        {
+          "zh": "**春天** / (`一`) **到**，(`大地上`) (`就会`) **开满** / (`五颜六色的`) **花朵**。",
+          "vi": "**Mùa xuân** / *(vừa)* **đến**, *(trên mặt đất)* *(liền sẽ)* **nở đầy** / *(đủ màu sắc)* **hoa**"
+        },
+        {
+          "zh": "(`各种不同的`) **花朵** / (`不仅`) **有** / (`美丽的`) **颜色**、(`优雅的`) **身姿**，(`而且`) (`还`) **有** / (`芬芳的`) **香气** (`和巧妙的`) **结构**。",
+          "vi": "*(Các loại khác nhau)* **bông hoa** / *(không chỉ)* **có** / *(xinh đẹp)* **màu sắc**, *(thanh tao)* **dáng vẻ**, *(mà còn)* *(còn)* **có** / *(ngào ngạt)* **hương thơm** *(và tinh xảo)* **cấu tạo**"
+        },
+        {
+          "zh": "**花** / **有** / **香气**，**这** / **是** / (`因为它们的花瓣能够分泌出具有香气的芳香油`)，(`由于不同的花分泌的芳香油不同`)，(`所以`) (`它们散发出来的`) **香气** / (`也`) (`就`) **各不相同**。",
+          "vi": "**Hoa** / **có** / **hương thơm**, **điều này** / **là** / *(vì cánh hoa của chúng có thể tiết ra tinh dầu thơm mang mùi hương)*, *(do các loài hoa khác nhau tiết ra tinh dầu thơm khác nhau)*, *(vì vậy)* *(mà chúng tỏa ra)* **hương thơm** / *(cũng)* *(liền)* **mỗi loại mỗi khác**"
+        }
+      ],
+      "vi": "Mùa xuân vừa đến, trên mặt đất liền nở rộ những bông hoa đủ màu sắc. Các loài hoa khác nhau không chỉ có màu sắc xinh đẹp, dáng vẻ thanh tao, mà còn có hương thơm ngào ngạt và cấu tạo tinh xảo. Hoa có mùi thơm, điều này là do cánh hoa của chúng có thể tiết ra tinh dầu thơm mang mùi hương, vì các loài hoa khác nhau tiết ra tinh dầu thơm khác nhau nên mùi hương mà chúng tỏa ra cũng mỗi loài mỗi khác."
+    },
+    "生物计量学即生物识别技术24对于大多数生物识别系统来说信息通过图像录音或者其他数据形式进入电脑然后用设定好的算法进行数学计算将原始图像或声音转化为数字即特征25": {
+      "pairs": [
+        {
+          "zh": "**生物计量学** / **即** / **生物识别技术**，**它** / (`通过计算机程序和计算`)，(`根据身体与行为`) (`自动`) **识别** / **个体**。",
+          "vi": "**Sinh trắc học** / **tức là** / **công nghệ nhận diện sinh học**, **nó** / *(thông qua chương trình máy tính và tính toán)*, *(dựa trên cơ thể và hành vi)* *(tự động)* **nhận diện** / **cá nhân**"
+        },
+        {
+          "zh": "(`对于大多数生物识别系统来说`)，**信息** / (`通过图像、录音或者其他数据形式`) **进入** / **电脑**，(`然后`) (`用设定好的算法`) **进行** / (`数学`) **计算**，(`将原始图像或声音`) **转化为** / **数字**，**即** / **特征**，(`最后`)，**系统** / (`将结果`) (`与个体`) **进行** / **关联**。",
+          "vi": "*(Đối với phần lớn hệ thống nhận diện sinh học mà nói)*, **thông tin** / *(thông qua hình ảnh, bản ghi âm hoặc dạng dữ liệu khác)* **đi vào** / **máy tính**, *(sau đó)* *(dùng thuật toán thiết lập sẵn)* **tiến hành** / *(toán học)* **tính toán**, *(đem hình ảnh hoặc âm thanh gốc)* **chuyển hóa thành** / **con số**, **tức là** / **đặc trưng**, *(cuối cùng)*, **hệ thống** / *(đem kết quả)* *(với cá nhân)* **tiến hành** / **liên kết**"
+        },
+        {
+          "zh": "**生物识别系统** / (`并`) (`不`) **完美**，(`但`) **你** / (`仍然`) (`会`) (`在生活中`) **发现** / (`它越来越多的`) **身影**。",
+          "vi": "**Hệ thống nhận diện sinh học** / *(vốn)* *(không)* **hoàn hảo**, *(nhưng)* **bạn** / *(vẫn)* *(sẽ)* *(trong cuộc sống)* **phát hiện** / *(ngày càng nhiều của nó)* **bóng dáng**"
+        }
+      ],
+      "vi": "Sinh trắc học tức là công nghệ nhận diện sinh học, nó thông qua chương trình máy tính và tính toán để tự động nhận diện cá nhân dựa trên cơ thể và hành vi. Đối với phần lớn các hệ thống nhận diện sinh học mà nói, thông tin đi vào máy tính thông qua hình ảnh, bản ghi âm hoặc các hình thức dữ liệu khác, sau đó tiến hành tính toán toán học bằng thuật toán đã thiết lập sẵn, chuyển hóa hình ảnh hoặc âm thanh gốc thành các con số, tức là đặc trưng, cuối cùng hệ thống sẽ liên kết kết quả với cá nhân."
+    },
+    "生物识别系统并不完美但你仍然会在生活中发现它越来越多的身影在许多机场国防设施公司学校等26它在这些需要限制进入的区域进行人口管制在一些商店里买家甚至用触摸方式进行指纹扫描付款就像使用信用卡一样你还可以找到可以用指纹解锁的计算机或手机27": {
+      "pairs": [
+        {
+          "zh": "(`在许多机场、国防设施、公司、学校等`)，**你** / (`都`) (`能够`) **发现** / (`生物识别技术的`) **应用**，**它** / (`在这些需要限制进入的区域`) **进行** / **人口管制**。",
+          "vi": "*(Tại nhiều sân bay, cơ sở quốc phòng, công ty, trường học v.v.)*, **bạn** / *(đều)* *(có thể)* **phát hiện** / *(của công nghệ nhận diện sinh học)* **ứng dụng**, **nó** / *(tại những khu vực cần hạn chế ra vào này)* **tiến hành** / **kiểm soát nhân khẩu**"
+        },
+        {
+          "zh": "(`在一些商店里`)，**买家** / (`甚至`) (`用触摸方式`)，**进行** / **指纹扫描付款**，(`就`) **像** / **使用** / **信用卡** / **一样**。",
+          "vi": "*(Ở một số cửa hàng)*, **người mua** / *(thậm chí)* *(dùng cách chạm)*, **tiến hành** / **quét vân tay thanh toán**, *(liền)* **giống như** / **sử dụng** / **thẻ tín dụng** / **vậy**"
+        },
+        {
+          "zh": "**你** / (`还`) (`可以`) **找到** / (`可以用指纹解锁的`) **计算机或手机**，**拥有** / (`无法复制和忘记的`) **密码**，**保护** / (`自己的`) **信息**。",
+          "vi": "**Bạn** / *(còn)* *(có thể)* **tìm thấy** / *(có thể mở khóa bằng vân tay)* **máy tính hoặc điện thoại**, **sở hữu** / *(không thể sao chép và quên)* **mật khẩu**, **bảo vệ** / *(của mình)* **thông tin**"
+        }
+      ],
+      "vi": "Hệ thống nhận diện sinh học không hoàn hảo, nhưng bạn vẫn sẽ bắt gặp bóng dáng ngày càng nhiều của nó trong cuộc sống. Tại nhiều sân bay, cơ sở quốc phòng, công ty, trường học v.v., bạn đều có thể phát hiện ứng dụng của công nghệ nhận diện sinh học, nó tiến hành kiểm soát nhân khẩu tại những khu vực cần hạn chế ra vào này. Ở một số cửa hàng, người mua thậm chí dùng cách chạm để tiến hành quét vân tay thanh toán, giống hệt như sử dụng thẻ tín dụng vậy. Bạn còn có thể tìm thấy máy tính hoặc điện thoại có thể mở khóa bằng vân tay, sở hữu mật khẩu không thể sao chép và không thể quên để bảo vệ thông tin của mình."
+    },
+    "正像迪士尼乐园的管理者所说28它将身份盗窃之类的行为减至比较低的程度提高安全性并节省经费": {
+      "pairs": [
+        {
+          "zh": "(`正像迪士尼乐园的管理者所说`)，**生物识别** / (`可以`) **带给** / **管理者和使用者** / **便捷**。",
+          "vi": "*(Đúng như nhà quản lý công viên Disneyland đã nói)*, **nhận diện sinh học** / *(có thể)* **mang lại cho** / **nhà quản lý và người sử dụng** / **sự tiện lợi**"
+        },
+        {
+          "zh": "**它** / (`将身份盗窃之类的行为`) **减至** / (`比较低的`) **程度**，**提高** / **安全性**，(`并`) **节省** / **经费**。",
+          "vi": "**Nó** / *(đem hành vi như đánh cắp danh tính)* **giảm xuống tới** / *(tương đối thấp)* **mức độ**, **nâng cao** / **tính an toàn**, *(và)* **tiết kiệm** / **kinh phí**"
+        }
+      ],
+      "vi": "Đúng như nhà quản lý của công viên Disneyland đã nói, nhận diện sinh học có thể mang lại sự tiện lợi cho nhà quản lý và người sử dụng. Nó giảm thiểu các hành vi như đánh cắp danh tính xuống mức tương đối thấp, nâng cao tính an toàn và tiết kiệm kinh phí."
+    },
+    "在希思罗机场乘客韦曼说我不用排队等候机器会扫描他的眼睛虹膜通过后他会收到一张打印出来的纸条欢迎来到英国": {
+      "pairs": [
+        {
+          "zh": "(`在希思罗机场`)，**乘客韦曼** / **说**：“**我** / (`不用`) **排队等候**。”",
+          "vi": "*(Tại sân bay Heathrow)*, **hành khách Wayman** / **nói**：“**Tôi** / *(không cần)* **xếp hàng chờ đợi**”"
+        },
+        {
+          "zh": "**机器** / (`会`) **扫描** / (`他的`) **眼睛虹膜**，(`通过后`) **他** / (`会`) **收到** / (`一张打印出来的`) **纸条**：**欢迎** / **来到** / **英国**。",
+          "vi": "**Máy móc** / *(sẽ)* **quét** / *(của ông ấy)* **mống mắt**, *(sau khi thông qua)* **ông ấy** / *(sẽ)* **nhận được** / *(một tờ in ra)* **mảnh giấy**：**chào mừng** / **đến với** / **nước Anh**"
+        }
+      ],
+      "vi": "Tại sân bay Heathrow, hành khách Wayman nói: “Tôi không cần xếp hàng chờ đợi.” Máy sẽ quét mống mắt của ông ấy, sau khi thông qua ông ấy sẽ nhận được một tờ giấy in ra: Chào mừng đến với nước Anh."
+    },
+    "欢迎来到生物计量学的世界": {
+      "pairs": [
+        {
+          "zh": "**欢迎** / **来到** / (`生物计量学的`) **世界**！",
+          "vi": "**Chào mừng** / **đến với** / *(của sinh trắc học)* **thế giới**"
+        }
+      ],
+      "vi": "Chào mừng đến với thế giới của sinh trắc học!"
+    },
+    "提起近视许多同学都觉得是不良的用眼习惯造成的如看书距离不当光线太暗持久用眼等但你知道吗研究证明饮食不当也是诱发青少年近视的重要原因之一": {
+      "pairs": [
+        {
+          "zh": "**提起** / **近视**，(`许多`) **同学** / (`都`) **觉得** / **是** / (`不良的用眼习惯`) **造成的**，**如** / **看书距离不当、光线太暗、持久用眼等**。",
+          "vi": "**Nhắc đến** / **cận thị**, *(nhiều)* **bạn học sinh** / *(đều)* **cảm thấy** / **là** / *(thói quen dùng mắt không tốt)* **gây ra**, **như** / **khoảng cách đọc sách không phù hợp, ánh sáng quá tối, dùng mắt liên tục v.v.**"
+        },
+        {
+          "zh": "(`但`) **你** / **知道** / **吗**？",
+          "vi": "*(Nhưng)* **bạn** / **biết** / **không**"
+        },
+        {
+          "zh": "**研究** / **证明**，**饮食不当** / (`也`) **是** / (`诱发青少年近视的`) (`重要`) **原因之一**。",
+          "vi": "**Nghiên cứu** / **chứng minh**, **ăn uống không hợp lý** / *(cũng)* **là** / *(dẫn đến cận thị ở thanh thiếu niên)* *(quan trọng)* **một trong những nguyên nhân**"
+        }
+      ],
+      "vi": "Nhắc đến cận thị, nhiều bạn học sinh đều cho rằng là do thói quen sử dụng mắt không tốt gây nên, như khoảng cách đọc sách không phù hợp, ánh sáng quá tối, dùng mắt liên tục v.v. Nhưng bạn có biết không? Nghiên cứu chứng minh, ăn uống không hợp lý cũng là một trong những nguyên nhân quan trọng dẫn đến cận thị ở thanh thiếu niên."
+    },
+    "美国纽约大学研究员贝兰博士对大量青少年近视病例进行分析后指出体内缺乏微量元素铬与近视的形成有一定的关系铬元素是人体中球蛋白代谢所必需的它主要存在于粗粮红糖蔬菜及水果等食物中有些小朋友不喜欢吃粗粮只吃一些精细食物从而造成身体缺铬引起机体血液渗透压的改变进而导致眼睛晶状体渗透压的变化使晶状体变凸产生近视": {
+      "pairs": [
+        {
+          "zh": "(`美国纽约大学研究员`) **贝兰博士** / (`对大量青少年近视病例进行分析后`) **指出**，(`体内缺乏微量元素铬`) (`与近视的形成`) **有** / (`一定的`) **关系**。",
+          "vi": "*(Nghiên cứu viên Đại học New York Mỹ)* **tiến sĩ Bellan** / *(sau khi phân tích lượng lớn ca bệnh cận thị thanh thiếu niên)* **chỉ ra rằng**, *(thiếu nguyên tố vi lượng crom trong cơ thể)* *(với sự hình thành cận thị)* **có** / *(nhất định)* **mối quan hệ**"
+        },
+        {
+          "zh": "**铬元素** / **是** / (`人体中球蛋白代谢所必需的`)。",
+          "vi": "**Nguyên tố crom** / **là** / *(thứ thiết yếu cho chuyển hóa globulin trong cơ thể người)*"
+        },
+        {
+          "zh": "**它** / (`主要`) **存在于** / **粗粮、红糖、蔬菜及水果等食物中**。",
+          "vi": "**Nó** / *(chủ yếu)* **tồn tại trong** / **các thực phẩm như ngũ cốc thô, đường đỏ, rau xanh và hoa quả**"
+        },
+        {
+          "zh": "(`有些`) **小朋友** / (`不`) **喜欢** / **吃** / **粗粮**，(`只`) **吃** / (`一些精细`) **食物**，(`从而`) **造成** / **身体缺铬**，**引起** / (`机体血液渗透压的`) **改变**，(`进而`) **导致** / (`眼睛晶状体渗透压的`) **变化**，**使** / **晶状体** / **变凸**，**产生** / **近视**。",
+          "vi": "*(Có một số)* **bạn nhỏ** / *(không)* **thích** / **ăn** / **ngũ cốc thô**, *(chỉ)* **ăn** / *(một số tinh chế)* **thực phẩm**, *(từ đó)* **gây ra** / **cơ thể thiếu crom**, **gây nên** / *(của áp suất thẩm thấu máu cơ thể)* **sự thay đổi**, *(tiếp đó)* **dẫn đến** / *(của áp suất thẩm thấu thủy tinh thể mắt)* **sự biến đổi**, **khiến** / **thủy tinh thể** / **phồng lên**, **sinh ra** / **cận thị**"
+        }
+      ],
+      "vi": "Nghiên cứu viên Đại học New York Mỹ là tiến sĩ Bellan sau khi tiến hành phân tích một lượng lớn ca bệnh cận thị ở thanh thiếu niên đã chỉ ra rằng, việc thiếu nguyên tố vi lượng crom trong cơ thể có mối liên hệ nhất định với sự hình thành cận thị. Nguyên tố crom là chất thiết yếu cho quá trình chuyển hóa globulin trong cơ thể người. Nó chủ yếu tồn tại trong các thực phẩm như ngũ cốc thô, đường đỏ, rau xanh và hoa quả v.v. Có một số bạn nhỏ không thích ăn ngũ cốc thô, chỉ ăn một số thực phẩm tinh chế, từ đó gây thiếu crom trong cơ thể, làm thay đổi áp suất thẩm thấu của máu trong cơ thể, tiếp đó dẫn đến sự biến đổi áp suất thẩm thấu của thủy tinh thể mắt, khiến thủy tinh thể phồng lên, sinh ra cận thị."
+    },
+    "许多同学喜欢甜食而糖在体内摄入过多可使血液偏酸人体欲保持酸碱平衡不得不动员大量钙质去中和酸从而引起血钙不足减弱眼球壁的弹性使眼轴伸长埋下近视的隐患同时血糖升高会使晶状体变凸而形成近视": {
+      "pairs": [
+        {
+          "zh": "(`许多`) **同学** / **喜欢** / **甜食**，(`而`) (`糖在体内摄入过多`) (`可`) **使** / **血液** / **偏酸**。",
+          "vi": "*(Nhiều)* **bạn học sinh** / **thích** / **đồ ngọt**, *(mà)* *(nạp quá nhiều đường vào cơ thể)* *(có thể)* **khiến** / **máu** / **thiên về tính axit**"
+        },
+        {
+          "zh": "**人体** / (`欲`) **保持** / **酸碱平衡**，(`不得不`) **动员** / (`大量`) **钙质** / (`去`) **中和** / **酸**，(`从而`) **引起** / **血钙不足**，**减弱** / (`眼球壁的`) **弹性**，**使** / **眼轴** / **伸长**，**埋下** / (`近视的`) **隐患**。",
+          "vi": "**Cơ thể người** / *(muốn)* **duy trì** / **cân bằng axit-bazơ**, *(buộc phải)* **huy động** / *(lượng lớn)* **canxi** / *(để)* **trung hòa** / **axit**, *(từ đó)* **gây nên** / **thiếu canxi trong máu**, **làm suy yếu** / *(của thành nhãn cầu)* **độ đàn hồi**, **khiến** / **trục nhãn cầu** / **kéo dài**, **chôn giấu** / *(của cận thị)* **mầm họa**"
+        },
+        {
+          "zh": "**同时**，**血糖** / **升高**，(`会`) **使** / **晶状体** / **变凸** (`而`) **形成** / **近视**。",
+          "vi": "**Đồng thời**, **đường huyết** / **tăng cao**, *(sẽ)* **khiến** / **thủy tinh thể** / **phồng lên** *(mà)* **hình thành** / **cận thị**"
+        }
+      ],
+      "vi": "Nhiều bạn học sinh thích đồ ngọt, mà việc nạp quá nhiều đường vào cơ thể có thể khiến máu thiên về tính axit. Cơ thể muốn duy trì cân bằng axit-bazơ thì buộc phải huy động một lượng lớn canxi để trung hòa axit, từ đó gây thiếu hụt canxi trong máu, làm suy yếu độ đàn hồi của thành nhãn cầu, khiến trục nhãn cầu kéo dài ra, gieo mầm họa cận thị. Đồng thời, đường huyết tăng cao sẽ khiến thủy tinh thể phồng lên mà hình thành cận thị."
+    },
+    "吃硬质食品过少也是引起青少年近视增加的原因之一吃硬质食物能促使面部肌肉运动包括支配眼球运动的肌肉进而有效地发挥调节眼睛晶状体的能力因此大家常吃如胡萝卜土豆黄豆水果等耐嚼的硬质食品增加咀嚼的机会也可预防近视眼发生": {
+      "pairs": [
+        {
+          "zh": "**吃硬质食品过少** / (`也`) **是** / (`引起青少年近视增加的`) **原因之一**。",
+          "vi": "**Ăn quá ít thực phẩm cứng** / *(cũng)* **là** / *(gây gia tăng cận thị ở thanh thiếu niên)* **một trong những nguyên nhân**"
+        },
+        {
+          "zh": "**吃硬质食物** / (`能`) **促使** / **面部肌肉** / **运动**，**包括** / (`支配眼球运动的`) **肌肉**，(`进而`) (`有效地`) **发挥** / (`调节眼睛晶状体的`) **能力**。",
+          "vi": "**Ăn thức ăn cứng** / *(có thể)* **thúc đẩy** / **cơ mặt** / **vận động**, **bao gồm** / *(chi phối vận động nhãn cầu)* **cơ bắp**, *(tiếp đó)* *(một cách hiệu quả)* **phát huy** / *(điều tiết thủy tinh thể mắt)* **khả năng**"
+        },
+        {
+          "zh": "(`因此`)，**大家** / (`常`) **吃** / (`如胡萝卜、土豆、黄豆、水果等耐嚼的硬质`) **食品**，**增加** / (`咀嚼的`) **机会**，(`也`) (`可`) **预防** / **近视眼** / **发生**。",
+          "vi": "*(Vì vậy)*, **mọi người** / *(thường)* **ăn** / *(như cà rốt, khoai tây, đậu nành, hoa quả v.v. dai cứng)* **thực phẩm**, **tăng thêm** / *(của việc nhai)* **cơ hội**, *(cũng)* *(có thể)* **phòng ngừa** / **bệnh cận thị** / **xảy ra**"
+        }
+      ],
+      "vi": "Ăn quá ít thực phẩm cứng cũng là một trong những nguyên nhân khiến tỷ lệ cận thị ở thanh thiếu niên gia tăng. Ăn thức ăn cứng có thể thúc đẩy cơ mặt vận động, bao gồm cả các cơ chi phối vận động nhãn cầu, từ đó phát huy hiệu quả khả năng điều tiết thủy tinh thể của mắt. Vì vậy, mọi người thường xuyên ăn các thực phẩm cứng dai cần nhai như cà rốt, khoai tây, đậu nành, hoa quả v.v. để tăng cơ hội nhai cũng có thể phòng ngừa bệnh cận thị phát sinh."
+    },
+    "生物体大脑中的树突之于神经细胞就犹如十指之于双手你的手指从手掌延展出去接触物体时接收到来自物体的感觉信息对于树突来说它们接触的物体就是其他的神经细胞": {
+      "pairs": [
+        {
+          "zh": "(`生物体大脑中的`) **树突** / (`之于神经细胞`)，(`就`) **犹如** / **十指** (`之于双手`)。",
+          "vi": "*(Trong đại não sinh vật)* **sợi nhánh** / *(đối với tế bào thần kinh)*, *(liền)* **giống như** / **mười ngón tay** *(đối với đôi bàn tay)*"
+        },
+        {
+          "zh": "(`你的`) **手指** / (`从手掌`) **延展出去**，(`接触物体时`)，**接收到** / (`来自物体的`) **感觉信息**。",
+          "vi": "*(Của bạn)* **ngón tay** / *(từ lòng bàn tay)* **vươn ra**, *(khi chạm vào vật thể)*, **tiếp nhận được** / *(đến từ vật thể)* **thông tin cảm giác**"
+        },
+        {
+          "zh": "(`对于树突来说`)，(`它们接触的`) **物体** / (`就`) **是** / (`其他的`) **神经细胞**。",
+          "vi": "*(Đối với sợi nhánh mà nói)*, *(mà chúng tiếp xúc)* **vật thể** / *(chính)* **là** / *(khác)* **tế bào thần kinh**"
+        }
+      ],
+      "vi": "Sợi nhánh trong đại não của sinh vật đối với tế bào thần kinh cũng giống như mười ngón tay đối với đôi bàn tay vậy. Ngón tay của bạn vươn ra từ lòng bàn tay, khi chạm vào vật thể sẽ tiếp nhận thông tin cảm giác đến từ vật thể đó. Đối với sợi nhánh mà nói, vật thể mà chúng tiếp xúc chính là các tế bào thần kinh khác."
+    },
+    "我们不妨这样来描绘一下神经细胞它像一棵微型树主干上分出很多枝丫而枝丫上又分出更细的枝丫如此类推直到分出很多细小的长有叶子的细枝神经细胞的细枝就是突触正是通过它神经细胞之间的信息才能相互传递分支越多突触就越多突触越多大脑接收到的信息也就越多": {
+      "pairs": [
+        {
+          "zh": "**我们** / (`不妨`) (`这样来`) **描绘** (`一下`) / **神经细胞**，**它** / **像** / (`一棵`) **“微型树”**，(`主干上`) **分出** / (`很多`) **枝丫**，(`而`) (`枝丫上`) (`又`) **分出** / (`更细的`) **枝丫**，**如此类推**，(`直到`) **分出** / (`很多细小的长有叶子的`) **细枝**。",
+          "vi": "**Chúng ta** / *(hãy thử)* *(như thế này)* **miêu tả** *(một chút)* / **tế bào thần kinh**, **nó** / **giống** / *(một cái)* **“cây siêu nhỏ”**, *(trên thân chính)* **phân ra** / *(rất nhiều)* **nhánh cây**, *(mà)* *(trên nhánh cây)* *(lại)* **phân ra** / *(nhỏ hơn)* **nhánh cây**, **cứ thế suy ra**, *(cho đến khi)* **phân ra** / *(rất nhiều nhỏ bé có mọc lá)* **cành nhỏ**"
+        },
+        {
+          "zh": "(`神经细胞的`) **“细枝”** / (`就`) **是** / **“突触”**，(`正是通过它`)，(`神经细胞之间的`) **信息** / (`才能`) (`相互`) **传递**。",
+          "vi": "*(Của tế bào thần kinh)* **“cành nhỏ”** / *(chính)* **là** / **“khớp thần kinh”**, *(chính thông qua nó)*, *(giữa các tế bào thần kinh)* **thông tin** / *(mới có thể)* *(lẫn nhau)* **truyền đi**"
+        },
+        {
+          "zh": "**分支** / (`越`) **多**，**突触** / (`就`) (`越`) **多**，**突触** / (`越`) **多**，(`大脑接收到的`) **信息** / (`也`) (`就`) (`越`) **多**。",
+          "vi": "**Nhánh phân chia** / *(càng)* **nhiều**, **khớp thần kinh** / *(thì)* *(càng)* **nhiều**, **khớp thần kinh** / *(càng)* **nhiều**, *(mà đại não tiếp nhận)* **thông tin** / *(cũng)* *(thì)* *(càng)* **nhiều**"
+        }
+      ],
+      "vi": "Chúng ta hãy thử miêu tả tế bào thần kinh như thế này: nó giống như một cái “cây siêu nhỏ”, trên thân chính phân ra rất nhiều nhánh cây, mà trên nhánh cây lại phân ra những nhánh nhỏ hơn nữa, cứ thế suy ra, cho đến khi phân ra rất nhiều cành nhỏ li ti có mọc lá. “Cành nhỏ” của tế bào thần kinh chính là “khớp thần kinh”, chính thông qua nó mà thông tin giữa các tế bào thần kinh mới có thể truyền qua lại cho nhau. Nhánh phân chia càng nhiều thì khớp thần kinh càng nhiều, khớp thần kinh càng nhiều thì thông tin mà đại não tiếp nhận được cũng càng nhiều."
+    },
+    "神经学家通过实验发现被置于充满刺激物环境中的老鼠其神经细胞的树突要比那些被单独关起来的老鼠平均多出2025这就给我们一些暗示这些老鼠是否更聪明呢实验结果显示它们比后者更容易走出迷宫这个结果提示我们你在成长的过程中处理的信息越多你得到的学习机会也就越多你的大脑就变得更复杂神经细胞之间的联系也就越多": {
+      "pairs": [
+        {
+          "zh": "**神经学家** / (`通过实验`) **发现**：(`被置于充满刺激物环境中的`) **老鼠**，(`其神经细胞的`) **树突** / (`要比那些被单独关起来的老鼠`) (`平均`) **多出** / **20%～25%**。",
+          "vi": "**Nhà thần kinh học** / *(thông qua thí nghiệm)* **phát hiện**：*(được đặt trong môi trường đầy vật kích thích)* **chuột**, *(của tế bào thần kinh chúng)* **sợi nhánh** / *(so với những con chuột bị nhốt riêng lẻ)* *(trung bình)* **nhiều hơn** / **20%～25%**"
+        },
+        {
+          "zh": "**这** / (`就`) **给** / **我们** / (`一些`) **暗示**，(`这些`) **老鼠** / **是否** / (`更`) **聪明** / **呢**？",
+          "vi": "**Điều này** / *(liền)* **cho** / **chúng ta** / *(một số)* **gợi ý ngầm**, *(những)* **con chuột này** / **có phải là** / *(hơn)* **thông minh** / **không**"
+        },
+        {
+          "zh": "**实验结果** / **显示**，**它们** / (`比后者`) (`更`) (`容易`) **走出** / **迷宫**。",
+          "vi": "**Kết quả thí nghiệm** / **cho thấy**, **chúng** / *(so với nhóm sau)* *(càng)* *(dễ)* **đi ra khỏi** / **mê cung**"
+        },
+        {
+          "zh": "(`这个`) **结果** / **提示** / **我们**，(`你在成长的过程中处理的`) **信息** / (`越`) **多**，(`你得到的`) **学习机会** / (`也`) (`就`) (`越`) **多**，(`你的`) **大脑** / (`就`) **变得** / (`更`) **复杂**，(`神经细胞之间的`) **联系** / (`也`) (`就`) (`越`) **多**。",
+          "vi": "*(Này)* **kết quả** / **nhắc nhở** / **chúng ta**, *(bạn xử lý trong quá trình trưởng thành)* **thông tin** / *(càng)* **nhiều**, *(mà bạn nhận được)* **cơ hội học tập** / *(cũng)* *(thì)* *(càng)* **nhiều**, *(của bạn)* **đại não** / *(thì)* **trở nên** / *(càng)* **phức tạp**, *(giữa các tế bào thần kinh)* **mối liên hệ** / *(cũng)* *(thì)* *(sẽ)* *(càng)* **nhiều**"
+        }
+      ],
+      "vi": "Các nhà thần kinh học thông qua thí nghiệm đã phát hiện ra rằng: những con chuột được đặt trong môi trường đầy ắp vật kích thích thì sợi nhánh tế bào thần kinh của chúng nhiều hơn trung bình từ 20% đến 25% so với những con chuột bị nhốt riêng lẻ. Điều này mang lại cho chúng ta một số gợi ý ngầm, liệu những con chuột này có thông minh hơn không? Kết quả thí nghiệm cho thấy, chúng dễ dàng tìm đường thoát khỏi mê cung hơn nhóm chuột kia. Kết quả này nhắc nhở chúng ta rằng, trong quá trình trưởng thành bạn xử lý càng nhiều thông tin thì cơ hội học tập bạn nhận được cũng càng nhiều, đại não của bạn sẽ trở nên phức tạp hơn, mối liên hệ giữa các tế bào thần kinh cũng sẽ càng nhiều hơn."
+    },
+    "研究人员在随后进行的研究工作中发现随着阅历的丰富大脑改变自身结构的能力会贯穿人的一生": {
+      "pairs": [
+        {
+          "zh": "**研究人员** / (`在随后进行的研究工作中`) **发现**，(`随着阅历的丰富`)，(`大脑改变自身结构的`) **能力** / (`会`) **贯穿** / (`人的`) **一生**。",
+          "vi": "**Nhân viên nghiên cứu** / *(trong công tác nghiên cứu tiến hành sau đó)* **phát hiện**, *(cùng với sự phong phú của trải nghiệm)*, *(tự thay đổi cấu trúc của đại não)* **khả năng** / *(sẽ)* **xuyên suốt** / *(của con người)* **cả cuộc đời**"
+        }
+      ],
+      "vi": "Các nhân viên nghiên cứu trong công tác nghiên cứu tiến hành sau đó đã phát hiện ra rằng, cùng với sự phong phú của trải nghiệm, khả năng tự thay đổi cấu trúc của đại não sẽ xuyên suốt cả cuộc đời một con người."
+    },
+    "在青岛生活若干年后有一年春节期间我和先生受邀到朋友家中吃饭": {
+      "pairs": [
+        {
+          "zh": "(`在青岛生活若干年后`)，(`有一年春节期间`)，**我和先生** / **受邀** / (`到朋友家中`) **吃饭**。",
+          "vi": "*(Sau vài năm sinh sống ở Thanh Đảo)*, *(vào một dịp Tết Nguyên đán nọ)*, **tôi và chồng** / **được mời** / *(đến nhà bạn)* **ăn cơm**"
+        }
+      ],
+      "vi": "Sau vài năm sinh sống ở Thanh Đảo, vào một dịp Tết Nguyên đán nọ, vợ chồng tôi được mời đến nhà một người bạn dùng bữa."
+    },
+    "那是个相当殷实的家庭这对夫妻做生意多年有了丰厚的财富积累家有一女十五六岁一家三口住在东部海边一高档社区住的房子装修得相当讲究那顿餐食准备得很丰盛大菜小菜有十好几个长方形的餐桌摆得满满当当我们吃得自然很开心大家边吃边聊谈住房谈教育谈养生谈健康话题和菜品一样丰富": {
+      "pairs": [
+        {
+          "zh": "**那** / **是** / (`个相当殷实的`) **家庭**。",
+          "vi": "**Đó** / **là** / *(một khá sung túc)* **gia đình**"
+        },
+        {
+          "zh": "(`这对`) **夫妻** / **做** / **生意** / (`多年`)，**有了** / (`丰厚的`) **财富积累**。",
+          "vi": "*(Cặp)* **vợ chồng này** / **làm** / **kinh doanh** / *(nhiều năm)*, **đã có** / *(dồi dào)* **tích lũy tài sản**"
+        },
+        {
+          "zh": "**家** / **有** / (`一`) **女**，**十五六岁**。",
+          "vi": "**Nhà** / **có** / *(một)* **con gái**, **mười lăm mười sáu tuổi**"
+        },
+        {
+          "zh": "**一家三口** / **住在** / (`东部海边一高档`) **社区**，(`住的`) **房子** / **装修** (`得相当讲究`)。",
+          "vi": "**Gia đình ba người** / **sống ở** / *(một cao cấp ven biển phía Đông)* **khu đô thị**, *(đang ở)* **căn nhà** / **trang hoàng** *(vô cùng tinh tế)*"
+        },
+        {
+          "zh": "(`那顿`) **餐食** / **准备** (`得很丰盛`)，**大菜小菜** / **有** / **十好几个**，(`长方形的`) **餐桌** / **摆** (`得满满当当`)，**我们** / **吃** (`得自然很开心`)。",
+          "vi": "*(Bữa)* **cơm đó** / **chuẩn bị** *(rất thịnh soạn)*, **món chính món phụ** / **có** / **mười mấy món**, *(hình chữ nhật)* **bàn ăn** / **bày biện** *(đầy ắp)*, **chúng tôi** / **ăn** *(đương nhiên rất vui vẻ)*"
+        },
+        {
+          "zh": "**大家** / (`边`) **吃** (`边`) **聊**，**谈** / **住房**、**谈** / **教育**、**谈** / **养生**、**谈** / **健康**，**话题** / (`和菜品一样`) **丰富**。",
+          "vi": "**Mọi người** / *(vừa)* **ăn** *(vừa)* **trò chuyện**, **bàn** / **nhà cửa**, **bàn** / **giáo dục**, **bàn** / **dưỡng sinh**, **bàn** / **sức khỏe**, **chủ đề** / *(giống như món ăn)* **phong phú**"
+        }
+      ],
+      "vi": "Đó là một gia đình khá giả sung túc. Hai vợ chồng này làm kinh doanh nhiều năm nên đã tích lũy được khối tài sản dồi dào. Nhà có một cô con gái khoảng mười lăm, mười sáu tuổi. Cả nhà ba người sống trong một khu đô thị cao cấp ven biển phía Đông, căn nhà đang ở được trang hoàng vô cùng tinh tế. Bữa cơm hôm đó được chuẩn bị rất thịnh soạn, món chính món phụ có tới mười mấy món, chiếc bàn ăn hình chữ nhật bày biện đầy ắp, chúng tôi ăn uống đương nhiên rất vui vẻ. Mọi người vừa ăn vừa trò chuyện, bàn chuyện nhà cửa, chuyện giáo dục, chuyện dưỡng sinh, chuyện sức khỏe, chủ đề cũng phong phú hệt như các món ăn vậy."
+    },
+    "最后一道主食热气腾腾的饺子端上了桌我夹饺子时不小心筷子一滑圆溜溜的饺子脱出控制掉在脚下擦得晶亮的木地板上这是个意外我有些尴尬忙下意识地弯腰捡起又下意识地要扔进旁边的垃圾桶这时另一个意外发生了女主人一边笑着安慰我没事没事一边又制止我扔掉饺子她说别扔给我我愣住了这么有钱的家庭不会抠门成这样吧掉到地上的饺子不让扔掉难道还能再吃谁吃在那个短暂的瞬间我不知道女主人要干什么我伸向垃圾桶的手僵在半空中愈发地尴尬": {
+      "pairs": [
+        {
+          "zh": "(`最后一道`) **主食**，(`热气腾腾的`) **饺子** / **端上了** / **桌**。",
+          "vi": "*(Món cuối cùng)* **món chính**, *(nóng hổi)* **bánh chẻo** / **được bưng lên** / **bàn**"
+        },
+        {
+          "zh": "(`我夹饺子时`) (`不小心`) **筷子** / **一滑**，(`圆溜溜的`) **饺子** / **脱出** / **控制**，**掉在** / (`脚下擦得晶亮的`) **木地板上**。",
+          "vi": "*(Lúc tôi gắp bánh chẻo)* *(vô ý)* **chiếc đũa** / **trượt một cái**, *(tròn vo)* **chiếc bánh chẻo** / **tuột khỏi** / **tầm kiểm soát**, **rơi xuống** / *(được lau sáng bóng dưới chân)* **sàn gỗ**"
+        },
+        {
+          "zh": "**这** / **是** / (`个`) **意外**，**我** / **有** / (`些`) **尴尬**，(`忙`) (`下意识地`) **弯腰** / **捡起**，(`又`) (`下意识地`) **要** / **扔进** / (`旁边的`) **垃圾桶**。",
+          "vi": "**Đây** / **là** / *(một)* **sự cố**, **tôi** / **có** / *(chút)* **ngượng ngùng**, *(vội)* *(theo phản xạ)* **cúi lưng** / **nhặt lên**, *(lại)* *(theo phản xạ)* **định** / **vứt vào** / *(bên cạnh)* **thùng rác**"
+        },
+        {
+          "zh": "(`这时`)，(`另一个`) **意外** / **发生了**。",
+          "vi": "*(Lúc này)*, *(một khác)* **sự cố bất ngờ** / **đã xảy ra**"
+        },
+        {
+          "zh": "**女主人** / (`一边`) (`笑着`) **安慰** / **我** / **“没事没事”**，(`一边`) (`又`) **制止** / **我** / **扔掉** / **饺子**。",
+          "vi": "**Nữ chủ nhân** / *(vừa)* *(cười)* **an ủi** / **tôi** / **“không sao không sao”**, *(vừa)* *(lại)* **ngăn cản** / **tôi** / **vứt bỏ** / **bánh chẻo**"
+        },
+        {
+          "zh": "**她** / **说**：“(`别`) **扔**，**给** / **我**！”",
+          "vi": "**Chị ấy** / **nói**：“*(Đừng)* **vứt**, **đưa cho** / **tôi**”"
+        },
+        {
+          "zh": "**我** / **愣住了**。",
+          "vi": "**Tôi** / **sững người lại**"
+        },
+        {
+          "zh": "(`这么有钱的`) **家庭**，(`不会`) **抠门** (`成这样`) / **吧**？",
+          "vi": "*(Giàu có thế này)* **gia đình**, *(chẳng lẽ)* **keo kiệt** *(đến mức này)* / **sao**"
+        },
+        {
+          "zh": "(`掉到地上的`) **饺子** / (`不`) **让** / **扔掉**，(`难道`) (`还`) (`能`) (`再`) **吃**？",
+          "vi": "*(Rơi xuống đất)* **bánh chẻo** / *(không)* **cho** / **vứt đi**, *(lẽ nào)* *(vẫn)* *(có thể)* *(lại)* **ăn**"
+        },
+        {
+          "zh": "**谁** / **吃**？",
+          "vi": "**Ai** / **ăn**"
+        },
+        {
+          "zh": "(`在那个短暂的瞬间`)，**我** / (`不`) **知道** / **女主人** / **要** / **干什么**。",
+          "vi": "*(Trong khoảnh khắc ngắn ngủi ấy)*, **tôi** / *(không)* **biết** / **nữ chủ nhân** / **định** / **làm gì**"
+        },
+        {
+          "zh": "(`我伸向垃圾桶的`) **手** / **僵在** / **半空中**，(`愈发地`) **尴尬**。",
+          "vi": "*(Đang đưa về phía thùng rác của tôi)* **bàn tay** / **cứng đờ ở** / **giữa không trung**, *(càng thêm)* **lúng túng**"
+        }
+      ],
+      "vi": "Món chính cuối cùng, đĩa bánh chẻo nóng hổi được bưng lên bàn. Lúc gắp bánh chẻo, tôi vô ý trượt đũa, chiếc bánh chẻo tròn vo tuột khỏi tầm kiểm soát, rơi xuống sàn gỗ được lau sáng bóng dưới chân. Đây là một sự cố ngoài ý muốn, tôi có chút ngượng ngùng, vội vàng theo phản xạ cúi xuống nhặt lên, rồi lại theo phản xạ định vứt vào thùng rác bên cạnh. Lúc này, một sự cố bất ngờ khác lại xảy ra."
+    },
+    "女主人从容不迫笑着接过饺子她女儿那位一直在饭桌上很安静的小姑娘立即明白了母亲要干什么马上起身去拿来一只一次性纸杯女主人笑着说就是沾了点儿灰扔了怪可惜一会儿让她拿去喂小猫边说边将饺子剥了皮将沾了灰的面皮扔进垃圾桶将圆鼓鼓一团肉馅放进一次性纸杯女主人顺便又从鱼盘里夹出两块细白的鱼肉细心地剔了刺儿一起放入纸杯小姑娘看来非常了解自己的母亲她将装了肉的纸杯拿离餐桌很认真地放在门口玄关处然后她冲我调皮地笑笑说阿姨小猫可爱吃肉啦我方才明白其意又奇怪压根没见着家中有猫啊便问你们养猫啦谁养的女主人笑着回答小区里的流浪猫啊没人管大过年的怪可怜的": {
+      "pairs": [
+        {
+          "zh": "**女主人** / **从容不迫**，(`笑着`) **接过** / **饺子**。",
+          "vi": "**Nữ chủ nhân** / **ung dung điềm tĩnh**, *(cười)* **đón lấy** / **bánh chẻo**"
+        },
+        {
+          "zh": "(`她`) **女儿**——(`那位一直在饭桌上很安静的`) **小姑娘**，(`立即`) **明白了** / **母亲** / **要** / **干什么**，(`马上`) **起身** / (`去`) **拿来** / (`一只一次性`) **纸杯**。",
+          "vi": "*(Của chị ấy)* **con gái**——*(vẫn luôn rất trầm lặng trên bàn ăn)* **cô bé**, *(lập tức)* **hiểu ra** / **mẹ** / **định** / **làm gì**, *(ngay lập tức)* **đứng dậy** / *(đi)* **lấy lại** / *(một chiếc dùng một lần)* **cốc giấy**"
+        },
+        {
+          "zh": "**女主人** / (`笑着`) **说**：“(`就`) **是** / **沾了** / (`点儿`) **灰**，**扔了** / (`怪`) **可惜**，(`一会儿`) **让** / **她** / **拿去** / **喂** / **小猫**。”",
+          "vi": "**Nữ chủ nhân** / *(cười)* **nói**：“*(Chỉ)* **là** / **dính** / *(chút)* **bụi**, **vứt đi** / *(khá)* **tiếc**, *(lát nữa)* **bảo** / **con bé** / **mang đi** / **cho ăn** / **mèo con**”"
+        },
+        {
+          "zh": "**边** / **说**，**边** / (`将饺子`) **剥了** / **皮**，(`将沾了灰的面皮`) **扔进** / **垃圾桶**，(`将圆鼓鼓一团肉馅`) **放进** / (`一次性`) **纸杯**。",
+          "vi": "**Vừa** / **nói**, **vừa** / *(đem bánh chẻo)* **bóc** / **vỏ**, *(đem phần vỏ bột dính bụi)* **vứt vào** / **thùng rác**, *(đem viên nhân thịt tròn trịa)* **cho vào** / *(dùng một lần)* **cốc giấy**"
+        },
+        {
+          "zh": "**女主人** / (`顺便`) (`又`) (`从鱼盘里`) **夹出** / (`两块细白的`) **鱼肉**，(`细心地`) **剔了** / **刺儿**，(`一起`) **放入** / **纸杯**。",
+          "vi": "**Nữ chủ nhân** / *(tiện tay)* *(lại)* *(từ trong đĩa cá)* **gắp ra** / *(hai miếng trắng ngần)* **thịt cá**, *(tỉ mỉ)* **gỡ** / **xương**, *(cùng)* **cho vào** / **cốc giấy**"
+        },
+        {
+          "zh": "**小姑娘** / **看来** / (`非常`) **了解** / (`自己的`) **母亲**，**她** / (`将装了肉的纸杯`) **拿离** / **餐桌**，(`很认真地`) **放在** / (`门口`) **玄关处**。",
+          "vi": "**Cô bé** / **xem ra** / *(rất)* **hiểu** / *(của mình)* **mẹ**, **em** / *(đem chiếc cốc giấy đựng thịt)* **cầm rời khỏi** / **bàn ăn**, *(rất ngay ngắn)* **đặt ở** / *(cửa ra vào)* **khu vực sảnh**"
+        },
+        {
+          "zh": "(`然后`) **她** / (`冲我`) (`调皮地`) **笑笑**，**说**：“**阿姨**，**小猫** / (`可`) **爱** / **吃** / **肉** / **啦**！”",
+          "vi": "*(Sau đó)* **em** / *(hướng về phía tôi)* *(tinh nghịch)* **cười**, **nói**：“**Cô ơi**, **mèo con** / *(rất)* **thích** / **ăn** / **thịt** / **ạ**”"
+        },
+        {
+          "zh": "**我** / (`方才`) **明白** / (`其`) **意**。",
+          "vi": "**Tôi** / *(mới)* **hiểu ra** / *(của việc đó)* **ý nghĩa**"
+        },
+        {
+          "zh": "(`又`) **奇怪**，(`压根`) **没** / **见着** / (`家中`) **有** / **猫** / **啊**！",
+          "vi": "*(Lại)* **lấy làm lạ**, *(từ đầu tới giờ)* **chưa** / **nhìn thấy** / *(trong nhà)* **có** / **mèo** / **mà**"
+        },
+        {
+          "zh": "(`便`) **问**：“**你们** / **养** / **猫** / **啦**？",
+          "vi": "*(Bèn)* **hỏi**：“**Anh chị** / **nuôi** / **mèo** / **à**"
+        },
+        {
+          "zh": "**谁** / **养的**？”",
+          "vi": "**Ai** / **nuôi**”"
+        },
+        {
+          "zh": "**女主人** / (`笑着`) **回答**：“(`小区里的`) **流浪猫** / **啊**，**没人** / **管**，(`大过年的`)，(`怪`) **可怜的**。”",
+          "vi": "**Nữ chủ nhân** / *(cười)* **trả lời**：“*(Trong khu chung cư)* **mèo hoang** / **đấy**, **không ai** / **chăm sóc**, *(Tết nhất đến nơi)*, *(khá)* **tội nghiệp**”"
+        }
+      ],
+      "vi": "Nữ chủ nhân vừa mỉm cười an ủi tôi “không sao không sao”, vừa ngăn tôi vứt chiếc bánh chẻo đi. Chị ấy nói: “Đừng vứt, đưa cho tôi!” Tôi sững người lại. Một gia đình giàu có thế này, chẳng lẽ lại keo kiệt đến mức đó sao? Bánh chẻo rơi xuống đất mà không cho vứt đi, lẽ nào vẫn còn ăn được nữa? Ai ăn chứ? Trong khoảnh khắc ngắn ngủi ấy, tôi không biết nữ chủ nhân định làm gì. Bàn tay đang đưa về phía thùng rác của tôi cứng đờ giữa không trung, càng thêm phần lúng túng. Nữ chủ nhân ung dung điềm tĩnh, mỉm cười đón lấy chiếc bánh chẻo. Con gái chị ấy — cô bé nãy giờ vẫn luôn rất trầm lặng trên bàn ăn, lập tức hiểu ra mẹ mình định làm gì, liền đứng dậy đi lấy một chiếc cốc giấy dùng một lần. Nữ chủ nhân cười nói: “Chỉ là dính chút bụi thôi, vứt đi thì tiếc quá, lát nữa bảo con bé mang đi cho mèo con ăn.” Vừa nói, chị ấy vừa bóc lớp vỏ bánh chẻo ra, vứt phần vỏ bột dính bụi vào thùng rác, rồi cho viên nhân thịt tròn trịa vào chiếc cốc giấy. Nữ chủ nhân tiện tay gắp thêm hai miếng thịt cá trắng ngần từ đĩa cá, tỉ mỉ gỡ sạch xương rồi cho chung vào cốc giấy. Cô bé xem ra rất hiểu mẹ mình, em cầm chiếc cốc giấy đựng thịt rời khỏi bàn ăn, đặt rất ngay ngắn ở khu vực sảnh cửa ra vào. Sau đó em hướng về phía tôi cười tinh nghịch, nói: “Cô ơi, mèo con thích ăn thịt lắm ạ!” Lúc này tôi mới vỡ lẽ ý của họ. Lại lấy làm lạ, từ đầu tới giờ có thấy trong nhà nuôi con mèo nào đâu! Bèn hỏi: “Nhà anh chị nuôi mèo à? Ai nuôi thế?” Nữ chủ nhân mỉm cười đáp: “Mèo hoang trong khu chung cư đấy, không ai chăm sóc, Tết nhất đến nơi rồi, tội nghiệp lắm.”"
+    },
+    "我和先生都沉默了我仿佛上了一堂课有关于节约珍惜与善念我想从这一刻起对这个物质富裕的家庭我们都有了全新的认识餐饭结束后这对夫妇送我们到楼下他们的女儿手里拿着那只纸杯一声不响地跟在我们身后我们在小区启动了车子隔着车窗我看到那位小姑娘一边快乐地学着小猫喵喵叫一边弯下身动作娴熟地将那只杯子放进花坛边的草丛里": {
+      "pairs": [
+        {
+          "zh": "**我和先生** / (`都`) **沉默了**。",
+          "vi": "**Tôi và chồng** / *(đều)* **lặng người đi**"
+        },
+        {
+          "zh": "**我** / (`仿佛`) **上了** / (`一堂`) **课**：**有关于** / **节约、珍惜与善念**。",
+          "vi": "**Tôi** / *(dường như)* **đã học** / *(một tiết)* **bài học**：**có liên quan tới** / **tiết kiệm, trân trọng và lòng thiện lương**"
+        },
+        {
+          "zh": "**我** / **想** / (`从这一刻起`)，(`对这个物质富裕的家庭`)，**我们** / (`都`) **有了** / (`全新的`) **认识**。",
+          "vi": "**Tôi** / **nghĩ** / *(bắt đầu từ khoảnh khắc này)*, *(đối với gia đình giàu có về vật chất này)*, **chúng tôi** / *(đều)* **đã có** / *(hoàn toàn mới)* **cách nhìn nhận**"
+        },
+        {
+          "zh": "(`餐饭结束后`)，(`这对`) **夫妇** / **送** / **我们** / **到** / **楼下**，(`他们的`) **女儿**，**手里** / **拿着** / (`那只`) **纸杯**，(`一声不响地`) **跟在** / (`我们`) **身后**。",
+          "vi": "*(Sau khi bữa cơm kết thúc)*, *(cặp)* **vợ chồng này** / **tiễn** / **chúng tôi** / **tới** / **dưới lầu**, *(của họ)* **con gái**, **trong tay** / **cầm** / *(chiếc)* **cốc giấy đó**, *(lặng lẽ không một tiếng động)* **đi theo ở** / *(chúng tôi)* **phía sau**"
+        },
+        {
+          "zh": "**我们** / (`在小区`) **启动了** / **车子**，(`隔着车窗`)，**我** / **看到** / (`那位`) **小姑娘** / (`一边`) (`快乐地`) **学着** / **小猫** / **“喵喵”** / **叫**，(`一边`) **弯下** / **身**，**动作** / **娴熟** (`地`) (`将那只杯子`) **放进** / (`花坛边的`) **草丛里**。",
+          "vi": "**Chúng tôi** / *(trong khu chung cư)* **khởi động** / **xe**, *(qua lớp cửa kính xe)*, **tôi** / **nhìn thấy** / *(đó)* **cô bé** / *(vừa)* *(vui vẻ)* **bắt chước** / **mèo con** / **“meo meo”** / **kêu**, *(vừa)* **cúi xuống** / **người**, **động tác** / **thuần thục** *(mà)* *(đem chiếc cốc đó)* **đặt vào** / *(bên cạnh bồn hoa)* **bụi cỏ**"
+        }
+      ],
+      "vi": "Vợ chồng tôi đều lặng người đi. Tôi dường như vừa được học một bài học: về sự tiết kiệm, trân trọng và lòng thiện lương. Tôi nghĩ bắt đầu từ khoảnh khắc này, đối với gia đình giàu có về vật chất này, chúng tôi đều đã có một cách nhìn nhận hoàn toàn mới. Sau khi bữa cơm kết thúc, hai vợ chồng họ tiễn chúng tôi xuống dưới lầu, cô con gái của họ, tay cầm chiếc cốc giấy đó, lặng lẽ đi theo phía sau chúng tôi. Chúng tôi khởi động xe trong khu chung cư, qua lớp cửa kính xe, tôi nhìn thấy cô bé ấy vừa vui vẻ bắt chước tiếng mèo kêu “meo meo”, vừa cúi người xuống, động tác thuần thục đặt chiếc cốc đó vào bụi cỏ bên cạnh bồn hoa."
+    },
+    "大约两年后朋友家传来喜讯他们的女儿考进北京一所无数高考生梦寐以求的重点大学四年后也就是去年他们家又传来好消息他们的女儿因品学兼优被美国一所大学以奖励全额奖学金的方式录取读研圈子里的朋友都觉得这孩子太幸运了而我一点儿也不觉得有什么奇怪我觉得那种家庭氛围熏陶出品学兼优的孩子不是幸运是必然": {
+      "pairs": [
+        {
+          "zh": "(`大约两年后`)，**朋友家** / **传来** / **喜讯**，(`他们的`) **女儿** / **考进** / (`北京一所无数高考生梦寐以求的`) **重点大学**。",
+          "vi": "*(Khoảng hai năm sau)*, **nhà người bạn** / **truyền tới** / **tin vui**, *(của họ)* **con gái** / **thi đỗ vào** / *(một trường ở Bắc Kinh mà biết bao sĩ tử hằng mơ ước)* **đại học trọng điểm**"
+        },
+        {
+          "zh": "(`四年后`)，(`也就是去年`)，**他们家** / (`又`) **传来** / **好消息**，(`他们的`) **女儿** / (`因品学兼优`)，(`被美国一所大学`) (`以奖励全额奖学金的方式`) **录取** / **读研**。",
+          "vi": "*(Bốn năm sau)*, *(tức là năm ngoái)*, **nhà họ** / *(lại)* **truyền tới** / **tin mừng**, *(của họ)* **con gái** / *(nhờ phẩm hạnh và học lực đều xuất sắc)*, *(bởi một trường đại học Mỹ)* *(bằng hình thức trao học bổng toàn phần)* **nhận vào** / **học cao học**"
+        },
+        {
+          "zh": "(`圈子里的`) **朋友** / (`都`) **觉得** / (`这`) **孩子** / (`太`) **幸运** / **了**。",
+          "vi": "*(Trong giới)* **bạn bè** / *(đều)* **cảm thấy** / *(này)* **đứa trẻ** / *(quá)* **may mắn** / **rồi**"
+        },
+        {
+          "zh": "(`而`) **我** / (`一点儿`) (`也`) (`不`) **觉得** / **有** / (`什么`) **奇怪**，**我** / **觉得** / (`那种家庭氛围熏陶出`) (`品学兼优的`) **孩子**，**不是** / **幸运**，**是** / **必然**。",
+          "vi": "*(Còn)* **tôi** / *(một chút)* *(cũng)* *(không)* **cảm thấy** / **có** / *(gì)* **kỳ lạ**, **tôi** / **cảm thấy** / *(bầu không khí gia đình như thế hun đúc nên)* *(tài đức vẹn toàn)* **đứa trẻ**, **không phải** / **may mắn**, **là** / **tất yếu**"
+        }
+      ],
+      "vi": "Khoảng hai năm sau, nhà người bạn báo tin vui, con gái họ thi đỗ vào một trường đại học trọng điểm ở Bắc Kinh mà biết bao sĩ tử hằng mơ ước. Bốn năm sau, tức là năm ngoái, nhà họ lại truyền tới tin mừng, con gái họ nhờ phẩm hạnh và học lực đều xuất sắc nên đã được một trường đại học ở Mỹ cấp học bổng toàn phần nhận vào học cao học. Bạn bè trong giới đều cảm thấy đứa trẻ này quá may mắn. Còn tôi thì chẳng thấy có gì kỳ lạ chút nào, tôi cảm thấy bầu không khí gia đình như thế hun đúc nên một đứa trẻ tài đức vẹn toàn, không phải là may mắn, mà là điều tất yếu."
+    }
+  },
+  "correctAnswers": {
+    "1": "D",
+    "2": "D",
+    "3": "B",
+    "4": "C",
+    "5": "D",
+    "6": "D",
+    "7": "A",
+    "8": "D",
+    "9": "D",
+    "10": "B",
+    "11": "D",
+    "12": "C",
+    "13": "A",
+    "14": "D",
+    "15": "D",
+    "16": "C",
+    "17": "A",
+    "18": "A",
+    "19": "D",
+    "20": "C",
+    "21": "C",
+    "22": "A",
+    "23": "B",
+    "24": "C",
+    "25": "A",
+    "26": "D",
+    "27": "B",
+    "28": "E",
+    "29": "D",
+    "30": "B",
+    "31": "C",
+    "32": "B",
+    "33": "D",
+    "34": "A",
+    "35": "A",
+    "36": "D"
+  }
+}
