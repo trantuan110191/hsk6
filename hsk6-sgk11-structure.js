@@ -42,7 +42,8 @@
       '.hsk6-sgk11-flow > .hsk6-sgk11-vi{margin-top:2px;padding:0!important}',
       'html body.hsk6-sgk11-structure-on .hsk6-sgk11-flow > .hsk6-sgk11-vi{display:block!important;visibility:visible!important}',
       '.hsk6-sgk11-en{margin-top:2px;opacity:.72}',
-      '.hsk6-sgk11-flow.hsk6-sgk11-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px}',
+      '.hsk6-sgk11-flow.hsk6-sgk11-side{display:grid;grid-template-columns:minmax(0,var(--hsk6-reader-zh-width,40%)) minmax(0,1fr);column-gap:12px}',
+      'html body.hsk6-sgk11-structure-on:not(.hsk6-sgk11-structure-side) .hsk6-reader-divider{display:none!important}',
       '.hsk6-sgk11-side > .hsk6-sgk11-vi{margin:0!important;border-inline-start:1px solid #87969d45;padding-inline-start:10px!important}',
       '.hsk6-sgk11-side > .hsk6-sgk11-en{grid-column:1/-1}',
       'html body.hsk6-sgk11-structure-on .hsk6-sgk11-flow strong,html body.hsk6-sgk11-structure-on .hsk6-sgk11-flow strong *,html body.hsk6-sgk11-structure-on :is(#reader,#addonStudy,#sgk-listen-app) .hsk6-sgk11-flow strong,html body.hsk6-sgk11-structure-on :is(#reader,#addonStudy,#sgk-listen-app) .hsk6-sgk11-flow strong *{font-weight:700!important;font-style:normal!important;font-synthesis:weight style!important}',
@@ -118,6 +119,7 @@
 
     function updateControls() {
       document.body.classList.toggle('hsk6-sgk11-structure-on', enabled);
+      document.body.classList.toggle('hsk6-sgk11-structure-side', enabled && layout === 'side');
       for (const { input, picker } of controls) {
         input.checked = enabled;
         picker.hidden = !enabled;
