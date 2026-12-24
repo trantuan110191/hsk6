@@ -47,6 +47,7 @@
       'html body.hsk6-sgk11-structure-on .hsk6-sgk11-flow strong,html body.hsk6-sgk11-structure-on .hsk6-sgk11-flow strong *,html body.hsk6-sgk11-structure-on :is(#reader,#addonStudy,#sgk-listen-app) .hsk6-sgk11-flow strong,html body.hsk6-sgk11-structure-on :is(#reader,#addonStudy,#sgk-listen-app) .hsk6-sgk11-flow strong *{font-weight:700!important;font-style:normal!important;font-synthesis:weight style!important}',
       'html body.hsk6-sgk11-structure-on #sgk-listen-app .sl-language-content .hsk6-sgk11-flow .hsk6-sgk11-zh strong .sgk-follow-word{font-weight:700!important;font-style:normal!important}',
       'html body.hsk6-sgk11-structure-on .hsk6-sgk11-flow .hsk6-sgk11-context,html body.hsk6-sgk11-structure-on :is(#reader,#addonStudy,#sgk-listen-app) .hsk6-sgk11-flow .hsk6-sgk11-context{font-weight:400!important;font-style:italic!important;opacity:.72!important;font-synthesis:weight style!important}',
+      '.hsk6-sgk11-flow .hsk6-sgk11-context-spaced{margin-inline-end:.2em}',
       'html body.hsk6-sgk11-structure-on .hsk6-sgk11-flow .hsk6-sgk11-context *,html body.hsk6-sgk11-structure-on :is(#reader,#addonStudy,#sgk-listen-app) .hsk6-sgk11-flow .hsk6-sgk11-context *{font-weight:inherit!important;font-style:inherit!important;font-synthesis:weight style!important}',
       '#sgk-listen-app .hsk6-sgk11-listen{--hs10-zh-size:calc(15px * var(--sl-trans-scale,1));--hs10-vi-size:calc(12px * var(--sl-trans-scale,1))}',
       '#sgk-listen-app .hsk6-sgk11-flow .sl-zh,#sgk-listen-app .hsk6-sgk11-flow .sl-vi,#sgk-listen-app .hsk6-sgk11-flow .sl-en{padding:0!important;margin:0!important}',
@@ -209,10 +210,14 @@
     }
     function rich(raw, native = null, blanks = null) {
       const fragment = document.createDocumentFragment();
-      for (const part of richParts(raw)) {
+      const parts = richParts(raw);
+      for (const [index, part] of parts.entries()) {
         let target = fragment;
         if (part.kind === 'main') target = document.createElement('strong');
-        if (part.kind === 'context') target = make('em', 'hsk6-sgk11-context');
+        if (part.kind === 'context') {
+          target = make('em', 'hsk6-sgk11-context');
+          if (['context', 'main'].includes(parts[index + 1]?.kind)) target.classList.add('hsk6-sgk11-context-spaced');
+        }
         appendValue(target, part.text, native, blanks);
         if (target !== fragment) fragment.append(target);
       }
