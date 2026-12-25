@@ -583,13 +583,11 @@
   syncMode();
 })();
 
-// The SBT player pauses when a question is selected. If it was playing,
-// resume through the native Play control after the new cue has been selected.
+// Selecting an SBT question should start that question's MP3, even when the
+// previous question was paused or had already ended.
 (() => {
   if (!document.getElementById("im-pane") || !document.getElementById("im-audio")) return;
-  let lastMedia = null, playedQuestion = "";
-  const question = () => document.getElementById("im-number")?.textContent.trim() || "";
-  window.sbt12NativeAudio?.audio.addEventListener("play", () => { playedQuestion = question(); });
+  let lastMedia = null;
   // Older lessons keep preloaded audio elements off the DOM and do not expose
   // the active player. Track only their play calls; leave playback to the lesson.
   if (!window.sbt12NativeAudio?.audio) {
@@ -609,7 +607,6 @@
     HTMLMediaElement.prototype.play = function (...args) {
       if (this instanceof HTMLAudioElement && (this.id === "im-audio" || (!this.isConnected && this.src))) {
         lastMedia = this;
-        playedQuestion = question();
         if (!watched.has(this)) {
           watched.add(this);
           for (const event of ["play", "pause", "ended"]) this.addEventListener(event, () => reflectPlayback(this));
@@ -624,13 +621,6 @@
   const requests = new WeakMap();
   let serial = 0, timer = 0, pending = false;
 
-  function reachedCueEnd(player) {
-    if (!playedQuestion || playedQuestion !== question()) return false;
-    const text = document.getElementById("im-end-time")?.textContent.trim();
-    if (!text || !/^\d+(?::\d+)*(?:\.\d+)?$/.test(text)) return false;
-    const end = text.split(":").reduce((total, part) => total * 60 + Number(part), 0);
-    return end > 0 && player.currentTime >= end - 0.15;
-  }
   function resume(ticket) {
     if (!pending || ticket !== serial) return;
     pending = false;
@@ -649,8 +639,6 @@
       return;
     }
     if (!event.target.closest(navigation)) return;
-    const player = media();
-    if (!pending && (!player || (player.paused && !reachedCueEnd(player)))) return;
     pending = true;
     const ticket = ++serial;
     requests.set(event, ticket);
