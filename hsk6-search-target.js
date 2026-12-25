@@ -245,6 +245,12 @@
     html body #reader.hsk6-reader-scaled .para-grid .vi {
       font-size:calc(var(--hsk6-reader-vi-size) * var(--hsk6-reader-scale))!important;
     }
+    html body #reader.hsk6-reader-scaled :is(.hsk6-sgk10-zh,.hsk6-sgk11-zh,.hsk6-sgk12-zh) {
+      font-size:calc(var(--hs10-zh-size,1em) * var(--hsk6-reader-scale,1))!important;
+    }
+    html body #reader.hsk6-reader-scaled :is(.hsk6-sgk10-vi,.hsk6-sgk10-en,.hsk6-sgk11-vi,.hsk6-sgk11-en,.hsk6-sgk12-vi,.hsk6-sgk12-en) {
+      font-size:calc(var(--hs10-vi-size,1em) * var(--hsk6-reader-scale,1))!important;
+    }
     html body #reader.hsk6-reader-scaled :is(.reader-audio-word,.inline-word) { font-size:inherit!important; }
     html body .pane-reading:has(> .hsk6-reader-divider) { position:relative!important; }
     html body #reader.hsk6-reader-split .para-grid,
