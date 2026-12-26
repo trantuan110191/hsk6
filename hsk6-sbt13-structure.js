@@ -16,13 +16,18 @@
   function init(data, answers) {
     const key = s => (s || "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
     const answerPairs = new Map(answers.map(pair => [key(pair[0]), pair.slice(1)]));
+    const correctAnswers = data.correctAnswers || {};
     const answerSources = new Map();
-    for (const [question, letter] of Object.entries(data.correctAnswers || {})) {
+    for (const [question, letter] of Object.entries(correctAnswers)) {
       const card = document.getElementById("q" + question);
       if (!card) continue;
       for (const row of card.querySelectorAll("tr.option-row")) {
         const option = row.querySelector("button[data-letter]");
-        if (option) row.classList.toggle("correct", option.dataset.letter === letter);
+        if (option) {
+          const isCorrect = (option.dataset.letter || option.textContent).trim().toUpperCase() === letter.toUpperCase();
+          row.classList.toggle("correct", isCorrect);
+          row.dataset.hskSbt13Correct = String(isCorrect);
+        }
       }
     }
     const storageKey = "hsk6-sbt13-structure-visible";
@@ -59,7 +64,10 @@
       "html body.hsk-sbt13-on .hsk-sbt13-block .hsk-sbt13-context *{font-weight:inherit!important;font-style:inherit!important;font-synthesis:weight style!important}",
       ".hsk-sbt13-word-active{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}",
       ".hsk-sbt13-option{display:inline-flex;align-items:center;justify-content:center;border:1px solid #87969d70;border-radius:50%;background:transparent;color:inherit;min-width:25px;height:25px;margin:0 0 5px;font:600 12px system-ui,sans-serif;cursor:pointer}",
-      "body.show-answers .hsk-sbt13-correct .hsk-sbt13-option{background:#718e7440;border-color:#718e74}",
+      "body.show-answers .hsk-sbt13-correct .hsk-sbt13-option{background:#fff!important;border:3px solid #53595d!important;color:#30363a!important;font-weight:700!important;box-shadow:none!important}",
+      ".hsk-sbt13-option:hover,.hsk-sbt13-option:focus-visible{background:#ffd467!important;border-color:#daa431!important;color:#3b3528!important;outline:0}",
+      "html body.show-answers #v10-fixed-area#v10-fixed-area#v10-fixed-area#v10-fixed-area .options-table tr.option-row.correct .letter{border:3px solid #53595d!important;background:#fff!important;color:#30363a!important;font-weight:700!important;box-shadow:none!important}",
+      "html body.show-answers #v10-fixed-area#v10-fixed-area#v10-fixed-area#v10-fixed-area .options-table tr.option-row.correct .letter:hover{border:1px solid #d6ac48!important;background:#ffdc76!important;color:#543b0a!important;box-shadow:0 0 8px #ffc94c!important}",
       ".hsk-sbt13-layout{border-top:1px solid #87969d35;margin-top:8px;padding-top:8px;display:flex;flex-wrap:wrap;gap:5px;align-items:center}",
       ".hsk-sbt13-layout[hidden]{display:none!important}",
       ".hsk-sbt13-layout>span{width:100%;font:500 11px/1.4 system-ui,sans-serif;opacity:.75}",
@@ -318,7 +326,17 @@
       entry.className = "hsk-sbt13-entry";
       const original = row.querySelector("button[data-letter]");
       if (original) {
-        if (row.classList.contains("correct")) entry.classList.add("hsk-sbt13-correct");
+        let question = "";
+        for (let parent = row; parent && parent !== block; parent = parent.parentElement) {
+          const match = parent.id.match(/^q(\d+)$/);
+          if (match) { question = match[1]; break; }
+        }
+        const letter = (original.dataset.letter || original.textContent).trim().toUpperCase();
+        if (row.dataset.hskSbt13Correct === "true" || row.classList.contains("correct") ||
+            correctAnswers[question]?.toUpperCase() === letter) {
+          entry.classList.add("hsk-sbt13-correct");
+          original.dataset.isCorrect = "true";
+        }
         const button = document.createElement("button");
         button.type = "button";
         button.className = "hsk-sbt13-option";
