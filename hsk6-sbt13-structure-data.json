@@ -1,0 +1,630 @@
+{
+  "correctAnswers": {
+    "1": "C",
+    "2": "B",
+    "3": "D",
+    "4": "A",
+    "5": "D",
+    "6": "C",
+    "7": "D",
+    "8": "D",
+    "9": "A",
+    "10": "C",
+    "11": "D",
+    "12": "B",
+    "13": "B",
+    "14": "A",
+    "15": "A",
+    "16": "D",
+    "17": "B",
+    "18": "A",
+    "19": "B",
+    "20": "B",
+    "21": "D",
+    "22": "A",
+    "23": "C",
+    "24": "E",
+    "25": "A",
+    "26": "C",
+    "27": "B",
+    "28": "D",
+    "29": "A",
+    "30": "D",
+    "31": "B",
+    "32": "C",
+    "33": "B",
+    "34": "D",
+    "35": "A",
+    "36": "D"
+  },
+  "rows": {
+    "世界上有些珍奇动物尽管人们千方百计去保护仍然处于即将灭绝的境地可是有些动物比如老鼠虽然人们在用各种方法消灭它们但却总是消灭不了成群的老鼠依然到处作祟": {
+      "pairs": [
+        {
+          "zh": "(`世界上`) **有** / (`些珍奇`) **动物**，(`尽管`) **人们** / (`千方百计去`) **保护**，(`仍然`) **处于** / (`即将灭绝的`) **境地**。",
+          "vi": "*(Trên thế giới)* **có** / *(một số quý hiếm)* **động vật**, *(mặc dù)* **con người** / *(trăm phương nghìn kế đi)* **bảo vệ**, *(vẫn)* **rơi vào** / *(sắp tuyệt chủng)* **tình cảnh**"
+        },
+        {
+          "zh": "(`可是`) (`有些`) **动物**，(`比如`) **老鼠**，(`虽然`) **人们** / (`在用各种方法`) **消灭** / **它们**，(`但却`) (`总是`) **消灭不了**，(`成群的`) **老鼠** / (`依然`) (`到处`) **作祟**。",
+          "vi": "*(Thế nhưng)* *(có một số)* **động vật**, *(ví dụ như)* **chuột**, *(tuy rằng)* **con người** / *(đang dùng đủ mọi cách)* **tiêu diệt** / **chúng**, *(nhưng lại)* *(luôn)* **không diệt hết được**, *(từng đàn)* **chuột** / *(vẫn)* *(khắp nơi)* **hoành hành**"
+        }
+      ],
+      "vi": "Trên thế giới có một số loài động vật quý hiếm, mặc dù con người đã tìm trăm phương nghìn kế để bảo vệ, nhưng chúng vẫn đang đứng trước bờ vực tuyệt chủng. Thế nhưng có một số loài vật, chẳng hạn như chuột, tuy con người đang dùng đủ mọi cách để tiêu diệt chúng, nhưng mãi vẫn không diệt hết được, từng đàn chuột vẫn hoành hành khắp nơi."
+    },
+    "手脚并用原地跑减肥方案的最大特点是在原地跑的基础上将上肢运动很好地融进来通过每23分钟变速和花样变化跑加之现场的互动气氛增加了原地跑的趣味性减少了原地跑的枯燥乏味使原地跑更易坚持": {
+      "pairs": [
+        {
+          "zh": "(`手脚并用原地跑减肥方案的`) (`最大`) **特点** / **是** / (`在原地跑的基础上`) (`将上肢运动`) (`很好地`) **融进来**，(`通过每2～3分钟变速和花样变化跑`)，(`加之现场的互动气氛`)，**增加了** / (`原地跑的`) **趣味性**，**减少了** / (`原地跑的`) **枯燥、乏味**，**使** / **原地跑** / (`更易`) **坚持**。",
+          "vi": "*(Của phương án giảm cân chạy tại chỗ kết hợp tay chân)* *(lớn nhất)* **đặc điểm** / **là** / *(trên nền tảng chạy tại chỗ)* *(đem vận động chi trên)* *(một cách khéo léo)* **hòa nhập vào**, *(thông qua chạy biến tốc và đổi kiểu mỗi 2–3 phút)*, *(cộng thêm không khí tương tác tại chỗ)*, **tăng thêm** / *(của chạy tại chỗ)* **tính thú vị**, **giảm bớt** / *(của chạy tại chỗ)* **sự khô khan, nhàm chán**, **khiến** / **chạy tại chỗ** / *(càng dễ)* **kiên trì**"
+        }
+      ],
+      "vi": "Điểm nổi bật nhất của phương pháp giảm cân chạy tại chỗ kết hợp cả tay lẫn chân là trên nền tảng chạy tại chỗ, kết hợp khéo léo vận động của chi trên vào, thông qua việc thay đổi tốc độ và biến hóa kiểu chạy mỗi 2–3 phút, cộng thêm bầu không khí tương tác tại chỗ, giúp tăng tính thú vị cho việc chạy tại chỗ, giảm bớt sự khô khan, nhàm chán, khiến việc chạy tại chỗ dễ kiên trì hơn."
+    },
+    "腌制食品口味独特包装简单便于携带成为上班族的家常便饭可是你知道吗这些食品在腌制过程中需要大量放盐这会导致此类食物盐含量超标经常食用会加重肾脏的负担增加发生高血压的风险": {
+      "pairs": [
+        {
+          "zh": "(`腌制`) **食品** / **口味** / **独特**，**包装** / **简单**，(`便于`) **携带**，**成为** / (`上班族的`) **家常便饭**。",
+          "vi": "*(Muối chua)* **thực phẩm** / **hương vị** / **độc đáo**, **đóng gói** / **đơn giản**, *(tiện cho)* **mang theo**, **trở thành** / *(của dân văn phòng)* **món ăn thường ngày**"
+        },
+        {
+          "zh": "(`可是`) **你** / **知道** / **吗**，(`这些`) **食品** / (`在腌制过程中`) (`需要大量`) **放** / **盐**，**这** / (`会`) **导致** / (`此类食物盐含量`) **超标**，(`经常`) **食用** / (`会`) **加重** / (`肾脏的`) **负担**，**增加** / (`发生高血压的`) **风险**。",
+          "vi": "*(Thế nhưng)* **bạn** / **biết** / **không**, *(những)* **thực phẩm** / *(trong quá trình muối)* *(cần lượng lớn)* **cho** / **muối**, **điều này** / *(sẽ)* **dẫn đến** / *(hàm lượng muối loại thực phẩm này)* **vượt chuẩn**, *(thường xuyên)* **ăn dùng** / *(sẽ)* **làm nặng thêm** / *(của thận)* **gánh nặng**, **tăng thêm** / *(phát sinh cao huyết áp)* **nguy cơ**"
+        }
+      ],
+      "vi": "Thực phẩm muối chua có hương vị độc đáo, đóng gói đơn giản, tiện mang theo, nên đã trở thành món ăn quen thuộc hằng ngày của dân văn phòng. Thế nhưng bạn có biết không, những thực phẩm này trong quá trình muối cần cho rất nhiều muối, điều này khiến hàm lượng muối trong các loại thực phẩm đó vượt mức cho phép, thường xuyên ăn sẽ làm tăng gánh nặng cho thận và làm tăng nguy cơ mắc bệnh cao huyết áp."
+    },
+    "与人会谈时若言不及义唠唠叨叨再多的时间也浪费了如能把握谈话要领言谈简要切题就可以节省很多时间节省下时间就可以解决更多的问题并且为自己赢得更多的自由时间": {
+      "pairs": [
+        {
+          "zh": "(`与人会谈时`)，(`若`) **言不及义、唠唠叨叨**，(`再多的`) **时间** / (`也`) **浪费了**，(`如能`) **把握** / (`谈话`) **要领**，**言谈** / **简要切题**，(`就可以`) **节省** / (`很多`) **时间**。",
+          "vi": "*(Khi hội đàm với người khác)*, *(nếu)* **nói không vào trọng tâm, lải nhải**, *(dù nhiều bao nhiêu)* **thời gian** / *(cũng)* **lãng phí rồi**, *(nếu có thể)* **nắm bắt** / *(cuộc nói chuyện)* **yếu lĩnh**, **lời nói** / **ngắn gọn đúng đề**, *(thì có thể)* **tiết kiệm** / *(rất nhiều)* **thời gian**"
+        },
+        {
+          "zh": "**节省下** / **时间**，(`就可以`) **解决** / (`更多的`) **问题**，(`并且`) (`为自己`) **赢得** / (`更多的自由`) **时间**。",
+          "vi": "**Tiết kiệm được** / **thời gian**, *(thì có thể)* **giải quyết** / *(nhiều hơn)* **vấn đề**, *(đồng thời)* *(cho bản thân)* **giành được** / *(nhiều hơn tự do)* **thời gian**"
+        }
+      ],
+      "vi": "Khi trò chuyện với người khác, nếu nói lan man không vào trọng tâm, lải nhải dài dòng thì bao nhiêu thời gian cũng bị lãng phí, còn nếu nắm bắt được trọng điểm cuộc nói chuyện, ăn nói ngắn gọn đúng chủ đề thì có thể tiết kiệm được rất nhiều thời gian. Tiết kiệm được thời gian thì có thể giải quyết nhiều vấn đề hơn, đồng thời giành thêm được nhiều thời gian tự do cho bản thân."
+    },
+    "余老师是个热心人她多次从自己微薄的收入中拿出钱来给家庭困难的学生交学费前不久又从自己多年的积蓄中拿出钱资助村里修路邻居们谁家有事也总爱找她参谋她是周围十里八乡大伙儿的贴心人": {
+      "pairs": [
+        {
+          "zh": "**余老师** / **是** / (`个热心`) **人**，**她** / (`多次`) (`从自己微薄的收入中`) **拿出** / **钱** / (`来`) (`给家庭困难的学生`) **交** / **学费**。",
+          "vi": "**Cô giáo Dư** / **là** / *(một nhiệt tình)* **người**, **cô** / *(nhiều lần)* *(từ trong thu nhập ít ỏi của mình)* **lấy ra** / **tiền** / *(để)* *(cho học sinh gia đình khó khăn)* **đóng** / **học phí**"
+        },
+        {
+          "zh": "(`前不久`)，(`又`) (`从自己多年的积蓄中`) **拿出** / **钱** / **资助** / **村里** / **修路**。",
+          "vi": "*(Cách đây không lâu)*, *(lại)* *(từ trong tiền tiết kiệm nhiều năm của mình)* **lấy ra** / **tiền** / **tài trợ** / **trong thôn** / **làm đường**"
+        },
+        {
+          "zh": "**邻居们** / (`谁家`) **有事** / (`也`) (`总爱`) **找** / **她** / **参谋**，**她** / **是** / (`周围十里八乡大伙儿的`) **贴心人**。",
+          "vi": "**Hàng xóm** / *(nhà ai)* **có việc** / *(cũng)* *(luôn thích)* **tìm** / **cô** / **tham mưu**, **cô** / **là** / *(của bà con khắp vùng xung quanh)* **người tri kỷ**"
+        }
+      ],
+      "vi": "Cô giáo Dư là một người nhiệt tình, cô đã nhiều lần trích tiền từ khoản thu nhập ít ỏi của mình để đóng học phí cho những học sinh có hoàn cảnh gia đình khó khăn. Cách đây không lâu, cô lại lấy tiền từ khoản tiết kiệm bao năm của mình để tài trợ cho thôn làm đường. Hàng xóm láng giềng nhà ai có việc cũng luôn thích tìm cô nhờ tham mưu, cô là người tri kỷ của bà con khắp vùng lân cận."
+    },
+    "男您好我们都知道您25岁考古系毕业就一头扎进了敦煌在敦煌一待就是几十年被誉为敦煌女儿今天您就跟我们谈谈敦煌吧": {
+      "pairs": [
+        {
+          "zh": "**您好**！",
+          "vi": "**Xin chào bà**"
+        },
+        {
+          "zh": "**我们** / (`都`) **知道** / (`您25岁考古系毕业就一头`) **扎进了** / **敦煌**，(`在敦煌`) (`一待就是`) **几十年**，**被誉为** / **“敦煌女儿”**。",
+          "vi": "**Chúng tôi** / *(đều)* **biết** / *(bà 25 tuổi tốt nghiệp khoa Khảo cổ liền một mạch)* **dấn thân vào** / **Đôn Hoàng**, *(ở Đôn Hoàng)* *(ở một mạch chính là)* **mấy chục năm**, **được ca ngợi là** / **\"Người con gái của Đôn Hoàng\"**"
+        },
+        {
+          "zh": "(`今天`) **您** / (`就跟我们`) **谈谈** / **敦煌** / (`吧`)。",
+          "vi": "*(Hôm nay)* **bà** / *(hãy cùng chúng tôi)* **trò chuyện về** / **Đôn Hoàng** / *(nhé)*"
+        }
+      ],
+      "vi": "Nam: Xin chào. Chúng tôi biết bà tốt nghiệp ngành khảo cổ lúc 25 tuổi rồi lao ngay đến Đôn Hoàng, ở đó hàng chục năm và được gọi là “con gái Đôn Hoàng”. Hôm nay xin bà kể về nơi ấy.",
+      "speaker": "男"
+    },
+    "女刚去的时候虽说对大西北恶劣的自然环境早有心理准备可是没想到反差那么大那时候整个研究所只有一部电话晚上只能用手电照明上厕所要跑好远的路和北京相比简直就不是一个世界可是每当我走过石窟的时候都会赞叹敦煌太好了太美了": {
+      "pairs": [
+        {
+          "zh": "(`刚去的时候`)，(`虽说`) (`对大西北恶劣的自然环境`) (`早有`) **心理准备**，(`可是`) (`没想到`) **反差** / (`那么`) **大**。",
+          "vi": "*(Lúc mới đến)*, *(tuy nói)* *(đối với môi trường tự nhiên khắc nghiệt ở Tây Bắc)* *(sớm đã có)* **sự chuẩn bị tâm lý**, *(nhưng)* *(không ngờ)* **sự chênh lệch** / *(đến thế)* **lớn**"
+        },
+        {
+          "zh": "(`那时候`) (`整个`) **研究所** / (`只`) **有** / (`一部`) **电话**，(`晚上`) (`只能用`) **手电** / **照明**，**上厕所** / (`要`) **跑** / (`好远的`) **路**。",
+          "vi": "*(Hồi đó)* *(toàn bộ)* **viện nghiên cứu** / *(chỉ)* **có** / *(một chiếc)* **điện thoại**, *(buổi tối)* *(chỉ có thể dùng)* **đèn pin** / **chiếu sáng**, **đi vệ sinh** / *(phải)* **chạy** / *(rất xa)* **đường**"
+        },
+        {
+          "zh": "(`和北京相比`)，(`简直就`) **不是** / (`一个`) **世界**。",
+          "vi": "*(So với Bắc Kinh)*, *(đúng là)* **không phải** / *(một)* **thế giới**"
+        },
+        {
+          "zh": "(`可是`) (`每当我走过石窟的时候`)，(`都会`) **赞叹**：**敦煌** / (`太`) **好了**，(`太`) **美了**！",
+          "vi": "*(Thế nhưng)* *(mỗi khi tôi đi qua hang đá)*, *(đều sẽ)* **trầm trồ**: **Đôn Hoàng** / *(quá)* **tuyệt rồi**, *(quá)* **đẹp rồi**"
+        }
+      ],
+      "vi": "Nữ: Trước khi đến, tôi đã chuẩn bị tinh thần cho điều kiện khắc nghiệt ở Tây Bắc, nhưng thực tế khác xa tưởng tượng. Cả viện chỉ có một điện thoại, tối phải dùng đèn pin, đi vệ sinh phải đi rất xa. So với Bắc Kinh thì như một thế giới khác. Thế nhưng mỗi lần ngang qua hang đá tôi đều thốt lên Đôn Hoàng tuyệt vời và đẹp quá!",
+      "speaker": "女"
+    },
+    "男敦煌莫高窟从发现到现在100多年了把毕生精力都献给敦煌的人不少吧": {
+      "pairs": [
+        {
+          "zh": "**敦煌莫高窟** / (`从发现到现在`) (`100多年`) **了**，(`把毕生精力都献给敦煌的`) **人** / (`不`) **少** / (`吧`)？",
+          "vi": "**Hang Mạc Cao Đôn Hoàng** / *(từ khi phát hiện đến nay)* *(hơn 100 năm)* **rồi**, *(đem cả đời tinh lực hiến dâng cho Đôn Hoàng)* **người** / *(không)* **ít** / *(nhỉ)*"
+        }
+      ],
+      "vi": "Nam: Từ khi phát hiện hang Mạc Cao đến nay đã hơn một trăm năm. Chắc hẳn có không ít người cống hiến cả đời cho Đôn Hoàng?",
+      "speaker": "男"
+    },
+    "女是的它1900年一被发现便轰动了世界1944年中国第一批有志之士奔赴敦煌在那儿设立了敦煌艺术研究所至今已有三代学人在遍布黄沙的偏僻荒漠撰写了敦煌传奇": {
+      "pairs": [
+        {
+          "zh": "**是的**，**它** / (`1900年`) (`一被发现便`) **轰动了** / **世界**。",
+          "vi": "**Đúng vậy**, **nó** / *(năm 1900)* *(vừa được phát hiện liền)* **làm chấn động** / **thế giới**"
+        },
+        {
+          "zh": "(`1944年`) (`中国第一批`) **有志之士** / **奔赴** / **敦煌**，(`在那儿`) **设立了** / **敦煌艺术研究所**，(`至今`) (`已有`) (`三代`) **学人** / (`在遍布黄沙的偏僻荒漠`) **撰写了** / **敦煌传奇**。",
+          "vi": "*(Năm 1944)* *(thế hệ đầu tiên của Trung Quốc)* **những người có chí hướng** / **lên đường tới** / **Đôn Hoàng**, *(tại đó)* **thành lập** / **Viện Nghiên cứu Nghệ thuật Đôn Hoàng**, *(đến nay)* *(đã có)* *(ba thế hệ)* **học giả** / *(trên vùng sa mạc hẻo lánh đầy cát vàng)* **viết nên** / **huyền thoại Đôn Hoàng**"
+        }
+      ],
+      "vi": "Nữ: Đúng vậy. Hang được phát hiện năm 1900 đã gây chấn động thế giới. Năm 1944, nhóm trí thức Trung Quốc tâm huyết đầu tiên đến Đôn Hoàng lập Viện Nghiên cứu Nghệ thuật Đôn Hoàng. Đến nay, ba thế hệ học giả đã viết nên huyền thoại Đôn Hoàng trên sa mạc xa xôi phủ cát.",
+      "speaker": "女"
+    },
+    "男我注意到您在那儿的研究不纯粹局限于考古您的研究成果包括敦煌石窟考古美术方面的书籍有关石窟考古与艺术的论文还有大量探索古遗址科学保护及管理的论文另外数字敦煌也是在您的提倡下实现的当时这在国内文物保护领域还是创举吧": {
+      "pairs": [
+        {
+          "zh": "**我** / **注意到** / (`您在那儿的`) **研究** / (`不纯粹`) **局限于** / **考古**，(`您的`) **研究成果** / **包括** / (`敦煌石窟考古美术方面的`) **书籍**、(`有关石窟考古与艺术的`) **论文**，(`还有`) (`大量探索古遗址科学保护及管理的`) **论文**。",
+          "vi": "**Tôi** / **nhận thấy** / *(của bà ở đó)* **nghiên cứu** / *(không đơn thuần)* **giới hạn ở** / **khảo cổ**, *(của bà)* **thành quả nghiên cứu** / **bao gồm** / *(về phương diện mỹ thuật khảo cổ hang đá Đôn Hoàng)* **sách vở**, *(liên quan đến khảo cổ và nghệ thuật hang đá)* **luận văn**, *(còn có)* *(lượng lớn khám phá bảo vệ và quản lý khoa học di tích cổ)* **luận văn**"
+        },
+        {
+          "zh": "(`另外`)，**“数字敦煌”** / (`也是在您的提倡下`) **实现的**，(`当时`) **这** / (`在国内文物保护领域`) (`还是`) **创举** / (`吧`)？",
+          "vi": "*(Ngoài ra)*, **\"Đôn Hoàng số\"** / *(cũng là dưới sự đề xướng của bà)* **được thực hiện**, *(hồi đó)* **đây** / *(trong lĩnh vực bảo vệ văn vật trong nước)* *(vẫn là)* **sáng kiến tiên phong** / *(nhỉ)*"
+        }
+      ],
+      "vi": "Nam: Tôi nhận thấy nghiên cứu của bà không chỉ là khảo cổ: có sách về khảo cổ và mỹ thuật hang đá Đôn Hoàng, luận văn về khảo cổ và nghệ thuật, nhiều nghiên cứu bảo vệ và quản lý di tích cổ bằng khoa học. Bà còn khởi xướng “Đôn Hoàng số”, lúc đó là sáng kiến trong lĩnh vực bảo vệ di sản của Trung Quốc, đúng không?",
+      "speaker": "男"
+    },
+    "女对敦煌壁画是画在岩洞里的自然侵蚀会使壁画慢慢消亡莫高窟犹如人体也会一天天变老100年前人们看到的莫高窟和现在看到的是不一样的可是什么东西一旦数字化了就不变了我们想利用计算机技术实现敦煌壁画彩塑艺术永久保存的构想": {
+      "pairs": [
+        {
+          "zh": "**对**。",
+          "vi": "**Đúng**"
+        },
+        {
+          "zh": "**敦煌壁画** / (`是`) **画** / (`在岩洞里的`)，(`自然`) **侵蚀** / (`会使`) **壁画** / (`慢慢`) **消亡**。",
+          "vi": "**Bích họa Đôn Hoàng** / *(là)* **vẽ** / *(ở trong hang đá)*, *(tự nhiên)* **sự bào mòn** / *(sẽ khiến)* **bích họa** / *(dần dần)* **biến mất**"
+        },
+        {
+          "zh": "**莫高窟** / **犹如** / **人体**，(`也会`) (`一天天`) **变老**，(`100年前人们看到的`) **莫高窟** / (`和现在看到的`) (`是`) **不一样的**。",
+          "vi": "**Hang Mạc Cao** / **giống như** / **cơ thể người**, *(cũng sẽ)* *(từng ngày)* **già đi**, *(100 năm trước mọi người nhìn thấy)* **hang Mạc Cao** / *(và hiện nay nhìn thấy)* *(là)* **không giống nhau**"
+        },
+        {
+          "zh": "(`可是`) (`什么`) **东西** / (`一旦数字化了就`) **不变了**，**我们** / (`想利用计算机技术`) **实现** / (`敦煌壁画、彩塑艺术永久保存的`) **构想**。",
+          "vi": "*(Thế nhưng)* *(bất cứ)* **thứ gì** / *(một khi đã số hóa liền)* **không đổi nữa**, **chúng tôi** / *(muốn tận dụng công nghệ máy tính)* **thực hiện** / *(lưu giữ vĩnh viễn nghệ thuật bích họa, tượng tô màu Đôn Hoàng)* **ý tưởng**"
+        }
+      ],
+      "vi": "Nữ: Đúng. Bích họa vẽ trên vách hang nên bị thiên nhiên bào mòn dần. Hang Mạc Cao giống cơ thể người, mỗi ngày đều già đi; cảnh tượng một trăm năm trước khác hôm nay. Nhưng khi đã số hóa, hình ảnh có thể giữ nguyên. Chúng tôi muốn dùng máy tính lưu giữ vĩnh viễn bích họa và tượng màu.",
+      "speaker": "女"
+    },
+    "男具体来讲什么是数字敦煌": {
+      "pairs": [
+        {
+          "zh": "(`具体来讲`)，**什么是** / **“数字敦煌”**？",
+          "vi": "*(Nói một cách cụ thể)*, **cái gì là** / **\"Đôn Hoàng số\"**"
+        }
+      ],
+      "vi": "Nam: Cụ thể “Đôn Hoàng số” là gì?",
+      "speaker": "男"
+    },
+    "女这还要从游客说起我们发现很多游客来之前没有做功课不了解莫高窟来了直接进入洞窟看半天也看不出所以然数字敦煌就是数字电影把敦煌的历史洞窟的相关内容以及分散在世界各地的相关资料研究成果汇集到了一起这样便于游客通过数字敦煌先了解敦煌再进洞窟参观效果会更好实践证明数字敦煌很成功它一问世就受到游客的欢迎": {
+      "pairs": [
+        {
+          "zh": "**这** / (`还要从游客`) **说起**。",
+          "vi": "**Chuyện này** / *(lại phải từ du khách)* **kể ra**"
+        },
+        {
+          "zh": "**我们** / **发现** / (`很多`) **游客** / (`来之前`) (`没有`) **做功课**，(`不`) **了解** / **莫高窟**。",
+          "vi": "**Chúng tôi** / **nhận thấy** / *(rất nhiều)* **du khách** / *(trước khi đến)* *(không)* **tìm hiểu trước**, *(không)* **hiểu rõ** / **hang Mạc Cao**"
+        },
+        {
+          "zh": "**来了** / (`直接`) **进入** / **洞窟**，**看** / (`半天`) / (`也`) **看不出** / **所以然**。",
+          "vi": "**Đến rồi** / *(trực tiếp)* **bước vào** / **hang động**, **xem** / *(nửa ngày)* / *(cũng)* **không nhìn ra** / **đầu cua tai nheo**"
+        },
+        {
+          "zh": "**“数字敦煌”** / (`就是`) **数字电影**，(`把敦煌的历史、洞窟的相关内容以及分散在世界各地的相关资料、研究成果`) **汇集到了** / **一起**。",
+          "vi": "**\"Đôn Hoàng số\"** / *(chính là)* **phim kỹ thuật số**, *(đem lịch sử Đôn Hoàng, nội dung liên quan của hang động cùng tư liệu và thành quả nghiên cứu rải rác khắp thế giới)* **tập hợp lại** / **cùng nhau**"
+        },
+        {
+          "zh": "(`这样`) **便于** / **游客** / (`通过“数字敦煌”`) (`先`) **了解** / **敦煌**，(`再进洞窟`) **参观**，**效果** / (`会更`) **好**。",
+          "vi": "*(Như vậy)* **thuận tiện cho** / **du khách** / *(thông qua \"Đôn Hoàng số\")* *(trước tiên)* **tìm hiểu** / **Đôn Hoàng**, *(sau đó vào hang động)* **tham quan**, **hiệu quả** / *(sẽ càng)* **tốt**"
+        },
+        {
+          "zh": "**实践** / **证明** / **“数字敦煌”** / (`很`) **成功**，**它** / (`一问世就`) **受到** / (`游客的`) **欢迎**。",
+          "vi": "**Thực tiễn** / **chứng minh** / **\"Đôn Hoàng số\"** / *(rất)* **thành công**, **nó** / *(vừa ra mắt liền)* **nhận được** / *(của du khách)* **sự hoan nghênh**"
+        }
+      ],
+      "vi": "Nữ: Phải nói từ phía du khách. Nhiều người chưa tìm hiểu hang Mạc Cao đã tới, vào hang xem mãi cũng không hiểu. “Đôn Hoàng số” là phim kỹ thuật số tập hợp lịch sử Đôn Hoàng, nội dung các hang, tư liệu và thành quả nghiên cứu nằm rải rác khắp thế giới. Du khách xem phim tìm hiểu trước rồi vào hang tham quan sẽ hiệu quả hơn. Thực tế dự án rất thành công, vừa ra mắt đã được khách đón nhận.",
+      "speaker": "女"
+    },
+    "这是一个奇怪的组合一对退休的老夫妻一辆年逾百岁的老爷车不知是冲动还是执念他们相伴踏上了环游世界的奇妙旅途": {
+      "pairs": [
+        {
+          "zh": "**这** / **是** / (`一个奇怪的`) **组合**，(`一对退休的`) **老夫妻**，(`一辆年逾百岁的`) **老爷车**。",
+          "vi": "**Đây** / **là** / *(một kỳ lạ)* **sự kết hợp**, *(một cặp đã nghỉ hưu)* **vợ chồng già**, *(một chiếc hơn trăm tuổi)* **xe cổ**"
+        },
+        {
+          "zh": "(`不知是`) **冲动** / (`还是`) **执念**，**他们** / (`相伴`) **踏上了** / (`环游世界的奇妙`) **旅途**。",
+          "vi": "*(Không biết là)* **bốc đồng** / *(hay là)* **chấp niệm**, **họ** / *(cùng nhau)* **bước lên** / *(vòng quanh thế giới kỳ diệu)* **hành trình**"
+        }
+      ],
+      "vi": "Một sự kết hợp lạ lùng: vợ chồng già đã nghỉ hưu và một chiếc xe cổ hơn trăm tuổi. Không biết do bốc đồng hay quyết tâm, họ cùng nhau lên đường vòng quanh thế giới."
+    },
+    "老夫妻来自荷兰丈夫叫德克妻子唤作特鲁迪他们在1997年购入了一款生产于1915年的老式福特t型车这辆本应在博物馆里沉睡的老爷车却在德克的手中焕发了青春": {
+      "pairs": [
+        {
+          "zh": "**老夫妻** / **来自** / **荷兰**，**丈夫** / **叫** / **德克**，**妻子** / **唤作** / **特鲁迪**，**他们** / (`在1997年`) **购入了** / (`一款生产于1915年的老式`) **福特T型车**。",
+          "vi": "**Cặp vợ chồng già** / **đến từ** / **Hà Lan**, **chồng** / **tên là** / **Dirk**, **vợ** / **gọi là** / **Trudy**, **họ** / *(vào năm 1997)* **mua vào** / *(một mẫu sản xuất năm 1915 kiểu cũ)* **xe Ford Model T**"
+        },
+        {
+          "zh": "(`这辆本应在博物馆里沉睡的`) **老爷车**，(`却`) (`在德克的手中`) **焕发了** / **青春**。",
+          "vi": "*(Chiếc vốn nên ngủ yên trong bảo tàng)* **xe cổ**, *(lại)* *(trong tay của Dirk)* **bừng lên** / **sức trẻ**"
+        }
+      ],
+      "vi": "Họ đến từ Hà Lan: chồng tên Dirk, vợ tên Trudy. Năm 1997, họ mua một chiếc Ford Model T sản xuất năm 1915. Chiếc xe lẽ ra nằm yên trong bảo tàng lại hồi sinh trong tay Dirk."
+    },
+    "2012年夏漫漫旅程拉开了序幕他们先是去了非洲行程大约24000公里这是他们的第一次尝试幸运的是比他们年纪都大的福特t型车并没有吃不消2013年他们来到了美国和加拿大走过了27000公里在这段旅途中福特t型车仅仅出了一点儿小毛病2014年他们开赴南美地区总行程26000公里随着名声渐起这一次他们还顺便做了一场公益活动全程共募集爱心捐款3万英镑悉数用来资助贫困儿童": {
+      "pairs": [
+        {
+          "zh": "(`2012年夏`)，(`漫漫`) **旅程** / **拉开了** / **序幕**。",
+          "vi": "*(Mùa hè năm 2012)*, *(dằng dặc)* **hành trình** / **mở ra** / **màn đầu**"
+        },
+        {
+          "zh": "**他们** / (`先是`) **去了** / **非洲**，**行程** / (`大约`) **24000公里**，**这** / **是** / (`他们的第一次`) **尝试**，(`幸运的是`)，(`比他们年纪都大的`) **福特T型车** / (`并没有`) **吃不消**。",
+          "vi": "**Họ** / *(đầu tiên là)* **đi tới** / **châu Phi**, **quãng đường** / *(khoảng)* **24.000 km**, **đây** / **là** / *(lần đầu tiên của họ)* **thử nghiệm**, *(điều may mắn là)*, *(còn lớn tuổi hơn cả họ)* **xe Ford Model T** / *(hề không)* **đuối sức**"
+        },
+        {
+          "zh": "(`2013年`)，**他们** / **来到了** / **美国和加拿大**，**走过了** / **27000公里**，(`在这段旅途中`)，**福特T型车** / (`仅仅`) **出了** / (`一点儿`) **小毛病**。",
+          "vi": "*(Năm 2013)*, **họ** / **đến** / **Mỹ và Canada**, **đi qua** / **27.000 km**, *(trong chặng hành trình này)*, **xe Ford Model T** / *(chỉ)* **gặp** / *(một chút)* **lỗi nhỏ**"
+        },
+        {
+          "zh": "(`2014年`)，**他们** / **开赴** / **南美地区**，(`总`) **行程** / **26000公里**。",
+          "vi": "*(Năm 2014)*, **họ** / **lái tới** / **khu vực Nam Mỹ**, *(tổng)* **hành trình** / **26.000 km**"
+        },
+        {
+          "zh": "(`随着名声渐起`)，(`这一次`)，**他们** / (`还顺便`) **做了** / (`一场公益`) **活动**，(`全程`) (`共`) **募集** / (`爱心`) **捐款** / **3万英镑**，(`悉数用来`) **资助** / (`贫困`) **儿童**。",
+          "vi": "*(Cùng với danh tiếng dần nổi)*, *(lần này)*, **họ** / *(còn nhân tiện)* **làm** / *(một buổi công ích)* **hoạt động**, *(toàn chặng)* *(tổng cộng)* **quyên góp** / *(tình thương)* **tiền ủng hộ** / **30.000 bảng Anh**, *(dùng toàn bộ để)* **tài trợ** / *(nghèo khó)* **trẻ em**"
+        }
+      ],
+      "vi": "Hành trình dài bắt đầu mùa hè 2012. Đầu tiên họ đi khoảng 24.000 km ở châu Phi, chiếc Ford già còn hơn tuổi họ vẫn vượt qua thử thách. Năm 2013, họ đi 27.000 km qua Mỹ và Canada; xe chỉ trục trặc nhỏ. Năm 2014, họ đi 26.000 km tại Nam Mỹ. Danh tiếng tăng dần, họ nhân dịp tổ chức hoạt động từ thiện gây quỹ 30.000 bảng Anh, toàn bộ dành giúp trẻ em nghèo."
+    },
+    "旅行还没有完成但德克夫妇由衷地感谢这辆年迈的爱车是它伴随着他们进行了这场他们盼望已久的挑战": {
+      "pairs": [
+        {
+          "zh": "**旅行** / (`还没有`) **完成**，(`但`) **德克夫妇** / (`由衷地`) **感谢** / (`这辆年迈的`) **爱车**，(`是`) **它** / **伴随着** / **他们** / **进行了** / (`这场他们盼望已久的`) **挑战**。",
+          "vi": "**Chuyến du hành** / *(vẫn chưa)* **hoàn thành**, *(nhưng)* **vợ chồng Dirk** / *(chân thành)* **cảm ơn** / *(chiếc già cỗi này)* **xe yêu quý**, *(chính là)* **nó** / **đồng hành cùng** / **họ** / **thực hiện** / *(cuộc mà họ mong đợi bấy lâu này)* **thử thách**"
+        }
+      ],
+      "vi": "Hành trình chưa kết thúc, nhưng vợ chồng Dirk chân thành cảm ơn chiếc xe già đã đồng hành trong thử thách họ ấp ủ từ lâu."
+    },
+    "东明是我的一位朋友她习惯先做喜欢的事心情好了再做不喜欢做的事她喜欢旅行有朋友对她说钱花在玩儿上多浪费啊用这些钱干点儿什么不好她说再穷也要去旅行不去旅行你会更穷这是什么逻辑可她真是这样做的云南西藏沿海渔村我想去却因为种种原因没去成的地方她都去了每次回来她虽然疲惫精神却很饱满那次从西藏回来她写了一个很久都写不下去的提案灵感如泉涌下笔如神助讨厌的事就这么又快又好地做完了后来那个提案得了奖她的旅费都赚回来了": {
+      "pairs": [
+        {
+          "zh": "**东明** / **是** / (`我的一位`) **朋友**，**她** / **习惯** / (`先`) **做** / (`喜欢的`) **事**，**心情** / **好了**，(`再`) **做** / (`不喜欢做的`) **事**。",
+          "vi": "**Đông Minh** / **là** / *(một người của tôi)* **bạn**, **cô ấy** / **quen** / *(trước tiên)* **làm** / *(thích)* **việc**, **tâm trạng** / **tốt rồi**, *(mới)* **làm** / *(không thích làm)* **việc**"
+        },
+        {
+          "zh": "**她** / **喜欢** / **旅行**，(`有`) **朋友** / (`对她`) **说**，**钱** / **花** / (`在玩儿上`)，(`多`) **浪费** / (`啊`)，(`用这些钱`) **干** / (`点儿什么`) / (`不好`)。",
+          "vi": "**Cô ấy** / **thích** / **du lịch**, *(có)* **bạn** / *(với cô ấy)* **nói**, **tiền** / **tiêu** / *(vào việc chơi)*, *(thật)* **lãng phí** / *(biết bao)*, *(dùng số tiền này)* **làm** / *(chút gì đó)* / *(chẳng tốt hơn sao)*"
+        },
+        {
+          "zh": "**她** / **说**，(`再穷也要`) **去** / **旅行**。",
+          "vi": "**Cô ấy** / **nói**, *(dù nghèo đến mấy cũng phải)* **đi** / **du lịch**"
+        },
+        {
+          "zh": "(`不去`) **旅行**，**你** / (`会更`) **穷**。",
+          "vi": "*(Không đi)* **du lịch**, **bạn** / *(sẽ càng)* **nghèo**"
+        },
+        {
+          "zh": "**这** / **是** / (`什么`) **逻辑**？",
+          "vi": "**Đây** / **là** / *(thứ gì)* **logic**"
+        },
+        {
+          "zh": "(`可`) **她** / (`真是这样`) **做的**，**云南、西藏、沿海渔村**，(`我想去却因为种种原因没去成的`) **地方**，**她** / (`都`) **去了**。",
+          "vi": "*(Ấy thế mà)* **cô ấy** / *(thực sự như vậy)* **làm**, **Vân Nam, Tây Tạng, làng chài ven biển**, *(những mà tôi muốn đi nhưng vì đủ nguyên nhân chưa đi được)* **nơi**, **cô ấy** / *(đều)* **đi rồi**"
+        },
+        {
+          "zh": "(`每次回来`)，**她** / (`虽然`) **疲惫**，**精神** / (`却很`) **饱满**。",
+          "vi": "*(Mỗi lần trở về)*, **cô ấy** / *(tuy)* **mệt mỏi**, **tinh thần** / *(lại rất)* **tràn đầy**"
+        },
+        {
+          "zh": "(`那次从西藏回来`)，**她** / **写了** / (`一个很久都写不下去的`) **提案**，**灵感** / (`如泉`) **涌**，**下笔** / (`如神`) **助**，(`讨厌的`) **事** / (`就这么`) (`又快又好地`) **做完了**。",
+          "vi": "*(Lần đó từ Tây Tạng trở về)*, **cô ấy** / **viết** / *(một rất lâu đều không viết nổi)* **đề án**, **cảm hứng** / *(như suối)* **tuôn trào**, **đặt bút** / *(như thần)* **trợ giúp**, *(đáng ghét)* **việc** / *(cứ thế)* *(vừa nhanh vừa tốt)* **làm xong rồi**"
+        },
+        {
+          "zh": "(`后来`) (`那个`) **提案** / **得了** / **奖**，(`她的`) **旅费** / (`都`) **赚回来了**。",
+          "vi": "*(Sau đó)* *(bản đó)* **đề án** / **đoạt** / **giải**, *(của cô ấy)* **tiền lộ phí** / *(đều)* **kiếm lại được rồi**"
+        }
+      ],
+      "vi": "Bạn tôi Đông Minh thường làm việc mình thích trước; tâm trạng vui lên mới làm việc không thích. Cô mê du lịch. Có bạn chê tiêu tiền đi chơi là phí, nhưng cô nói: “Dù nghèo vẫn phải du lịch. Không đi, bạn sẽ còn nghèo hơn.” Cô đã đi Vân Nam, Tây Tạng, những làng chài ven biển mà tôi ao ước mãi chưa đến được. Mỗi lần trở về tuy mệt nhưng tinh thần rất sung mãn. Lần đi Tây Tạng về, cô bỗng tràn đầy cảm hứng, nhanh chóng hoàn tất đề án bế tắc từ lâu. Đề án sau đó đoạt giải, đủ bù chi phí chuyến đi."
+    },
+    "东明在做一件很重要的事之前总是先给自己一个奖励比如坐周末航班去另一个城市见一位想见的朋友先在那里和好友喝咖啡逛店聊天聊到深夜周一回来再开始工作因为心情放松了事情也就完成得特别顺利": {
+      "pairs": [
+        {
+          "zh": "**东明** / (`在做一件很重要的事之前`)，(`总是`) (`先给自己`) **奖励** / (`一个`)。",
+          "vi": "**Đông Minh** / *(trước khi làm một việc rất quan trọng)*, *(luôn luôn)* *(trước tiên tự cho mình)* **phần thưởng** / *(một)*"
+        },
+        {
+          "zh": "(`比如`) **坐** / (`周末`) **航班** / **去** / (`另一个`) **城市** / **见** / (`一位想见的`) **朋友**，(`先在那里和好友`) **喝咖啡逛店**，**聊天** / (`聊到`) **深夜**，(`周一回来`) (`再`) **开始** / **工作**，(`因为心情放松了`)，**事情** / (`也就`) **完成得** / (`特别顺利`)。",
+          "vi": "*(Chẳng hạn như)* **ngồi** / *(cuối tuần)* **chuyến bay** / **tới** / *(một khác)* **thành phố** / **gặp** / *(một người muốn gặp)* **bạn**, *(trước tiên ở đó cùng bạn thân)* **uống cà phê dạo cửa hàng**, **trò chuyện** / *(tới tận)* **đêm khuya**, *(thứ Hai quay về)* *(mới)* **bắt đầu** / **công việc**, *(vì tâm trạng thư giãn rồi)*, **mọi việc** / *(cũng theo đó)* **hoàn thành** / *(đặc biệt suôn sẻ)*"
+        }
+      ],
+      "vi": "Trước việc lớn, Đông Minh luôn tự thưởng. Ví dụ cô bay sang thành phố khác cuối tuần để thăm bạn, uống cà phê, dạo phố mua sắm, trò chuyện đến khuya; thứ Hai quay về làm việc. Nhờ tinh thần thư giãn, mọi việc tiến triển đặc biệt thuận lợi."
+    },
+    "鸟类在不同季节栖息地或是从居住地移至越冬地或是从越冬地居住地这种现象称为迁徙鸟类因迁徙的不同可分为留鸟夏候鸟冬候鸟旅鸟迷鸟等几个类型": {
+      "pairs": [
+        {
+          "zh": "**鸟类** / (`在不同季节`) **更换** / **栖息地**，(`或是从居住地`) **移至** / **越冬地**，(`或是从越冬地`) **返回** / **居住地**，(`这种`) **现象** / **称为** / **迁徙**。",
+          "vi": "**Các loài chim** / *(ở mùa khác nhau)* **thay đổi** / **nơi cư trú**, *(hoặc là từ nơi sinh sống)* **chuyển tới** / **nơi trú đông**, *(hoặc là từ nơi trú đông)* **quay về** / **nơi sinh sống**, *(loại này)* **hiện tượng** / **gọi là** / **di cư**"
+        },
+        {
+          "zh": "**鸟类** / (`因迁徙习性的不同`) **可分为** / **留鸟、夏候鸟、冬候鸟、旅鸟、迷鸟** / (`等几个类型`)。",
+          "vi": "**Các loài chim** / *(do sự khác nhau của tập tính di cư)* **có thể chia thành** / **chim định cư, chim di cư hè, chim di cư đông, chim qua đường, chim lạc đàn** / *(mấy loại hình đó)*"
+        }
+      ],
+      "vi": "Các loài chim thay đổi nơi cư trú theo từng mùa khác nhau, hoặc là di chuyển từ nơi sinh sống đến nơi trú đông, hoặc là quay trở về nơi sinh sống từ nơi trú đông, hiện tượng này được gọi là di cư. Các loài chim dựa theo sự khác biệt về tập tính di cư có thể được chia thành mấy loại như chim định cư, chim di cư mùa hè, chim di cư mùa đông, chim qua đường, chim lạc đàn."
+    },
+    "卫星导航技术的发展有三一是卫星导航的多系统并存使系统可用性提高应用范围更大二是多元组合导航技术得到应用三是卫星导航与无线通信等其他高科技相结合从上促进it技术的整体发展": {
+      "pairs": [
+        {
+          "zh": "(`卫星导航技术的`) **发展趋势** / **有** / **三**：(`一是`) (`卫星导航的`) **多系统并存**，**使** / **系统可用性** / (`得以`) **提高**，**应用范围** / (`更`) **大**；(`二是`) **多元组合导航技术** / **得到** / (`推广`) **应用**；(`三是`) **卫星导航** / (`与无线通信等其他高科技`) **相结合**，(`从根本上`) **促进** / (`IT技术的整体`) **发展**。",
+          "vi": "*(Của công nghệ định vị vệ tinh)* **xu hướng phát triển** / **có** / **ba**: *(một là)* *(của định vị vệ tinh)* **đa hệ thống cùng tồn tại**, **khiến** / **tính khả dụng hệ thống** / *(được)* **nâng cao**, **phạm vi ứng dụng** / *(càng)* **lớn**; *(hai là)* **công nghệ định vị tổ hợp đa nguyên** / **nhận được** / *(quảng bá)* **ứng dụng**; *(ba là)* **định vị vệ tinh** / *(cùng thông tin vô tuyến và công nghệ cao khác)* **kết hợp**, *(từ gốc rễ)* **thúc đẩy** / *(tổng thể của công nghệ IT)* **sự phát triển**"
+        }
+      ],
+      "vi": "Xu hướng phát triển của công nghệ định vị vệ tinh có ba điểm: một là sự cùng tồn tại của nhiều hệ thống định vị vệ tinh, giúp tính khả dụng của hệ thống được nâng cao và phạm vi ứng dụng rộng lớn hơn; hai là công nghệ định vị tổ hợp đa nguyên được ứng dụng rộng rãi; ba là định vị vệ tinh kết hợp với thông tin vô tuyến và các công nghệ cao khác, thúc đẩy sự phát triển tổng thể của công nghệ thông tin một cách căn bản."
+    },
+    "凶猛的鲨鱼一般在海洋中上层活动它能一口吞下成群的小鱼还能咬死和吃掉比它大的鱼或其他动物奇怪的是它从不吞食和它的小伙伴向导鱼向导鱼在鲨鱼周围游来游去反应一点儿也不鲨鱼": {
+      "pairs": [
+        {
+          "zh": "(`性情凶猛的`) **鲨鱼** / (`一般`) (`在海洋中上层`) **活动**，**它** / (`能一口`) **吞下** / (`成群的`) **小鱼**，(`还能`) **咬死和吃掉** / (`比它大的`) **鱼或其他动物**。",
+          "vi": "*(Tính tình hung dữ)* **cá mập** / *(thông thường)* *(ở tầng trung thượng đại dương)* **hoạt động**, **nó** / *(có thể một ngụm)* **nuốt chửng** / *(từng đàn)* **cá nhỏ**, *(còn có thể)* **cắn chết và ăn thịt** / *(to hơn nó)* **cá hoặc động vật khác**"
+        },
+        {
+          "zh": "(`奇怪的是`)，**它** / (`从不`) **吞食** / (`和它形影不离的`) **小伙伴**——**向导鱼**。",
+          "vi": "*(Điều kỳ lạ là)*, **nó** / *(chưa bao giờ)* **nuốt ăn** / *(như hình với bóng với nó)* **người bạn nhỏ**——**cá hoa tiêu**"
+        },
+        {
+          "zh": "**向导鱼** / (`在鲨鱼周围`) **游来游去**，**反应** / **敏捷**，(`一点儿也不`) **害怕** / **鲨鱼**。",
+          "vi": "**Cá hoa tiêu** / *(ở xung quanh cá mập)* **bơi qua bơi lại**, **phản ứng** / **nhanh nhạy**, *(một chút cũng không)* **sợ hãi** / **cá mập**"
+        }
+      ],
+      "vi": "Loài cá mập có tính tình hung dữ thường hoạt động ở tầng trên và tầng giữa của đại dương, nó có thể nuốt chửng cả đàn cá nhỏ chỉ trong một ngụm, còn có thể cắn chết và ăn thịt những loài cá hoặc động vật khác to lớn hơn nó. Điều kỳ lạ là nó chưa bao giờ nuốt chửng người bạn nhỏ luôn như hình với bóng với nó — cá hoa tiêu. Cá hoa tiêu bơi lượn xung quanh cá mập, phản ứng nhanh nhạy và chẳng hề sợ hãi cá mập chút nào."
+    },
+    "曾经有人说过要么读书要么旅行身体和心灵24": {
+      "pairs": [
+        {
+          "zh": "(`曾经`) **有人** / **说过**，(`要么`) **读书**，(`要么`) **旅行**，**身体和心灵**，(`必须`) **有** / (`一个`) / (`在路上`)。",
+          "vi": "*(Từng)* **có người** / **nói qua**, *(hoặc là)* **đọc sách**, *(hoặc là)* **du lịch**, **cơ thể và tâm hồn**, *(nhất định)* **có** / *(một cái)* / *(ở trên đường)*"
+        }
+      ],
+      "vi": "Có người từng nói: hoặc đọc sách, hoặc du lịch; thân thể và tâm hồn, phải có một thứ đang trên đường."
+    },
+    "生活在这个世界上我们会遇见很多的人经历很多的事我们会感到困惑疲惫这个时候25在行走中领悟人生在与大自然的接触中找到自我": {
+      "pairs": [
+        {
+          "zh": "**生活** / (`在这个世界上`)，**我们** / (`会`) **遇见** / (`很多的`) **人**，**经历** / (`很多的`) **事**，**我们** / (`会`) **感到** / **困惑、疲惫**。",
+          "vi": "**Sống** / *(trên thế giới này)*, **chúng ta** / *(sẽ)* **gặp gỡ** / *(rất nhiều)* **người**, **trải qua** / *(rất nhiều)* **chuyện**, **chúng ta** / *(sẽ)* **cảm thấy** / **bối rối, mệt mỏi**"
+        },
+        {
+          "zh": "(`这个时候`)，(`何不`) **去旅行** / (`呢`)？",
+          "vi": "*(Lúc này)*, *(sao không)* **đi du lịch** / *(nhỉ)*"
+        },
+        {
+          "zh": "(`在行走中`) **领悟** / **人生**，(`在与大自然的接触中`) **找到** / **自我**。",
+          "vi": "*(Trong lúc bước đi)* **lĩnh hội** / **cuộc đời**, *(trong lúc tiếp xúc với thiên nhiên)* **tìm thấy** / **chính mình**"
+        }
+      ],
+      "vi": "Sống trên đời, ta gặp nhiều người, trải nhiều việc nên đôi lúc hoang mang, mệt mỏi. Lúc ấy sao không đi du lịch? Qua những bước chân ta hiểu cuộc đời hơn và tìm lại chính mình khi tiếp xúc thiên nhiên."
+    },
+    "旅行让人见多识广在旅行中我们可以看美丽的风景了解新的文化习俗26所以不要再被束缚在书本里了旅行吧更好地去了解生存的世界": {
+      "pairs": [
+        {
+          "zh": "**旅行**，**让** / **人** / **见多识广**。",
+          "vi": "**Du lịch**, **khiến** / **con người** / **hiểu rộng biết nhiều**"
+        },
+        {
+          "zh": "(`在旅行中`)，**我们** / (`可以`) **看** / (`美丽的`) **风景**，**了解** / (`新的`) **文化习俗**，**我们** / (`还能`) **发现** / (`那些在书本上找不到的`) **东西**，(`所以`) (`不要再`) **被束缚** / (`在书本里了`)，**旅行** / (`吧`)，(`更好地去`) **了解** / (`生存的`) **世界**。",
+          "vi": "*(Trong chuyến du lịch)*, **chúng ta** / *(có thể)* **ngắm** / *(tươi đẹp)* **phong cảnh**, **tìm hiểu** / *(mới mẻ)* **phong tục văn hóa**, **chúng ta** / *(còn có thể)* **phát hiện** / *(những không tìm thấy trên sách vở)* **thứ**, *(vì vậy)* *(đừng nữa)* **bị trói buộc** / *(trong sách vở rồi)*, **du lịch** / *(đi)*, *(tốt hơn đi)* **hiểu rõ** / *(đang sinh tồn)* **thế giới**"
+        }
+      ],
+      "vi": "Du lịch mở mang kiến thức. Ta ngắm cảnh đẹp, tìm hiểu phong tục văn hóa mới và phát hiện điều không có trong sách. Vì vậy đừng để bản thân bị bó buộc trong sách vở; hãy du lịch để hiểu thêm thế giới đang sống."
+    },
+    "旅行能让我们的心灵得到一次真正的解脱远离现实的复杂远离城市的喧嚣27行走在阳光下沐浴在微风中在那样的美景里每一秒钟的自己都是全新的": {
+      "pairs": [
+        {
+          "zh": "**旅行**，(`能让`) (`我们的`) **心灵** / **得到** / (`一次真正的`) **解脱**，**远离** / (`现实的`) **复杂**，**远离** / (`城市的`) **喧嚣**，**远离** / (`所有的`) **烦恼**。",
+          "vi": "**Du lịch**, *(có thể khiến)* *(của chúng ta)* **tâm hồn** / **nhận được** / *(một lần thực sự)* **sự giải thoát**, **rời xa** / *(của thực tại)* **sự phức tạp**, **rời xa** / *(của thành phố)* **sự ồn ào**, **rời xa** / *(tất cả)* **nỗi phiền muộn**"
+        },
+        {
+          "zh": "**行走** / (`在阳光下`)，**沐浴** / (`在微风中`)，(`在那样的美景里`)，(`每一秒钟的`) **自己** / (`都`) **是** / (`全新的`)。",
+          "vi": "**Bước đi** / *(dưới ánh nắng)*, **tắm mình** / *(trong làn gió nhẹ)*, *(trong cảnh đẹp nhường ấy)*, *(của từng giây phút)* **bản thân** / *(đều)* **là** / *(hoàn toàn mới mẻ)*"
+        }
+      ],
+      "vi": "Du lịch giải thoát tâm hồn khỏi những phức tạp đời thường và tiếng ồn đô thị, giúp ta gác lại phiền muộn. Đi dưới nắng, đón gió nhẹ, giữa cảnh đẹp, từng giây phút ta đều thấy mình mới mẻ."
+    },
+    "所谓旅行并不光是去过多少地方吃过多少美食看过多少美景而是在一个又一个的旅途中对自己有不同的认识对人生有不同的感受其实人生就是一次旅行重要的不是目的地28": {
+      "pairs": [
+        {
+          "zh": "(`所谓`) **旅行**，(`并不光是`) **去过** / (`多少`) **地方**，**吃过** / (`多少`) **美食**，**看过** / (`多少`) **美景**，(`而是`) (`在一个又一个的旅途中`)，(`对自己`) **有** / (`不同的`) **认识**，(`对人生`) **有** / (`不同的`) **感受**。",
+          "vi": "*(Cái gọi là)* **du lịch**, *(không chỉ đơn thuần là)* **đã đi qua** / *(bao nhiêu)* **nơi**, **đã ăn qua** / *(bao nhiêu)* **món ngon**, **đã ngắm qua** / *(bao nhiêu)* **cảnh đẹp**, *(mà là)* *(trong hết chặng hành trình này đến chặng hành trình khác)*, *(đối với bản thân)* **có** / *(khác nhau)* **nhận thức**, *(đối với cuộc đời)* **có** / *(khác nhau)* **cảm nhận**"
+        },
+        {
+          "zh": "(`其实`)，**人生** / (`就是`) (`一次`) **旅行**，(`重要的`) **不是** / **目的地**，(`而是`) (`欣赏风景的`) **心情**。",
+          "vi": "*(Kỳ thực)*, **cuộc đời** / *(chính là)* *(một chuyến)* **du lịch**, *(điều quan trọng)* **không phải là** / **điểm đến**, *(mà là)* *(thưởng ngoạn phong cảnh)* **tâm trạng**"
+        }
+      ],
+      "vi": "Du lịch không chỉ là đếm nơi đã đến, món đã ăn hay cảnh đã xem, mà là nhận thức mới về bản thân và cảm nhận mới về đời sống sau mỗi chuyến đi. Chính đời người là một hành trình; điều quan trọng không phải đích đến mà là tâm thế ngắm phong cảnh."
+    },
+    "旅游顾名思义是外出旅行游览跨山涉水观赏自然界的美丽风光忘情于山水之间": {
+      "pairs": [
+        {
+          "zh": "**旅游**，(`顾名思义`) **是** / **外出旅行游览**。",
+          "vi": "**Du lịch**, *(nhìn tên đoán nghĩa)* **là** / **đi ra ngoài du ngoạn thưởng lãm**"
+        },
+        {
+          "zh": "**跨山涉水**，**观赏** / (`自然界的美丽`) **风光**，**忘情** / (`于山水之间`)。",
+          "vi": "**Vượt núi băng sông**, **thưởng ngoạn** / *(tươi đẹp của giới tự nhiên)* **phong quang**, **thả hồn quên mình** / *(giữa chốn non nước)*"
+        }
+      ],
+      "vi": "Du lịch nghĩa là đi xa tham quan, vượt núi qua sông, thưởng ngoạn vẻ đẹp thiên nhiên và thả lòng giữa non nước."
+    },
+    "古人也喜爱这项情趣高雅的活动大约1500年前中国就有了旅游一词当时的诗人沈约就有旅游媚年春年春媚游人的诗句意思是说游客留恋春天的美景春景也在取悦着游人": {
+      "pairs": [
+        {
+          "zh": "**古人** / (`也`) **喜爱** / (`这项情趣高雅的`) **活动**。",
+          "vi": "**Người xưa** / *(cũng)* **yêu thích** / *(tình thú thanh nhã này)* **hoạt động**"
+        },
+        {
+          "zh": "(`大约1500年前`)，**中国** / (`就`) **有了** / **“旅游”** / (`一词`)。",
+          "vi": "*(Khoảng 1.500 năm trước)*, **Trung Quốc** / *(đã)* **có** / **\"du lịch\"** / *(một từ)*"
+        },
+        {
+          "zh": "(`当时的`) **诗人沈约** / (`就`) **有** / (`“旅游媚年春，年春媚游人”的`) **诗句**，**意思** / **是** / **说** / **“游客留恋春天的美景，春景也在取悦着游人”**。",
+          "vi": "*(Thời bấy giờ)* **nhà thơ Thẩm Ước** / *(đã)* **có** / *(\"Du lịch mị niên xuân, niên xuân mị du nhân\")* **câu thơ**, **ý nghĩa** / **là** / **nói** / **\"du khách quyến luyến cảnh đẹp mùa xuân, cảnh xuân cũng đang làm vui lòng du khách\"**"
+        }
+      ],
+      "vi": "Người xưa cũng thích thú vui tao nhã ấy. Khoảng 1.500 năm trước, Trung Quốc đã có từ “du lịch”. Nhà thơ Thẩm Ước viết câu thơ về mùa xuân hấp dẫn người du ngoạn và cảnh xuân như chiều lòng họ. Ý rằng khách say mê vẻ đẹp mùa xuân, còn mùa xuân cũng làm vui lòng khách."
+    },
+    "古人旅游交通不便基本靠脚其他交通工具多是驴车马车或木船大部分时间都要花在行程中真所谓历尽艰辛因此多数百姓是就近游玩史载唐朝西安郊外曲江风光秀美景色宜人每年三月三重阳节曲水悠悠亭台楼阁游人如织大家兴致高了便登高作诗借以助兴": {
+      "pairs": [
+        {
+          "zh": "**古人旅游** / **交通** / **不便**，(`基本`) **靠** / **脚**，(`其他`) **交通工具** / (`多`) **是** / **驴车、马车或木船**，(`大部分`) **时间** / (`都要`) **花** / (`在行程中`)，(`真所谓`) **历尽艰辛**，(`因此`) (`多数`) **百姓** / **是** / (`就近`) **游玩**。",
+          "vi": "**Người xưa du lịch** / **giao thông** / **bất tiện**, *(cơ bản)* **dựa vào** / **chân**, *(khác)* **phương tiện giao thông** / *(phần lớn)* **là** / **xe lừa, xe ngựa hoặc thuyền gỗ**, *(phần lớn)* **thời gian** / *(đều phải)* **tiêu tốn** / *(trên đường đi)*, *(quả thực gọi là)* **trải hết gian khổ**, *(vì vậy)* *(đa số)* **bách tính** / **là** / *(ở gần)* **du ngoạn**"
+        },
+        {
+          "zh": "**史载**，(`唐朝西安郊外`) **曲江** / **风光秀美**，**景色宜人**。",
+          "vi": "**Sử sách ghi**, *(ngoại ô Tây An thời Đường)* **Khúc Giang** / **phong quang tú mỹ**, **cảnh sắc dễ chịu**"
+        },
+        {
+          "zh": "(`每年三月三、重阳节`)，**曲水悠悠**，**亭台楼阁**，**游人如织**。",
+          "vi": "*(Hàng năm mùng Ba tháng Ba, tiết Trùng Dương)*, **dòng nước uốn lượn êm đềm**, **đình đài lầu các**, **du khách nườm nượp như dệt cửi**"
+        },
+        {
+          "zh": "**大家** / **兴致高了**，(`便`) **登高作诗**，(`借以`) **助兴**。",
+          "vi": "**Mọi người** / **hứng chí cao rồi**, *(liền)* **leo cao làm thơ**, *(mượn đó để)* **góp vui**"
+        }
+      ],
+      "vi": "Thời xưa đi lại khó khăn, chủ yếu đi bộ, đôi khi dùng xe lừa, xe ngựa hay thuyền gỗ, phần lớn thời gian dành cho hành trình. Bởi vậy người dân thường chỉ đi chơi gần. Sử sách ghi vùng Khúc Giang ngoài Tây An thời Đường phong cảnh rất đẹp. Dịp mùng ba tháng ba và Tết Trùng Cửu, suối uốn lượn, lầu đình nối tiếp, khách đông như mắc cửi; hứng lên mọi người leo cao làm thơ."
+    },
+    "明代旅行家徐霞客一生志在四方足迹遍及如今的21个省市自治区所到之处探幽寻秘徐霞客的传世之作徐霞客游记便是他旅行34年撰写的一本以日记体形式完成的地理著作主要记录了他观察到的人文地理动植物等状况如今中国将5月19日定为中国旅游日便是选择的徐霞客游记的开篇之日": {
+      "pairs": [
+        {
+          "zh": "(`明代旅行家`) **徐霞客** / (`一生`) **志在四方**，**足迹** / **遍及** / (`如今的21个`) **省、市、自治区**。",
+          "vi": "*(Nhà du hành thời Minh)* **Từ Hà Khách** / *(cả đời)* **chí tại bốn phương**, **dấu chân** / **phủ khắp** / *(21 ngày nay)* **tỉnh, thành phố, khu tự trị**"
+        },
+        {
+          "zh": "**所到之处**，**探幽寻秘**。",
+          "vi": "**Những nơi đặt chân tới**, **khám phá cảnh u tịch tìm điều bí ẩn**"
+        },
+        {
+          "zh": "(`徐霞客的传世之作`) **《徐霞客游记》** / (`便是`) (`他旅行34年撰写的`) (`一本以日记体形式完成的`) **地理著作**，(`主要`) **记录了** / (`他观察到的`) **人文、地理、动植物** / (`等状况`)。",
+          "vi": "*(Tác phẩm lưu danh hậu thế của Từ Hà Khách)* ***Từ Hà Khách du ký*** / *(chính là)* *(ông du ngoạn 34 năm viết nên)* *(một cuốn hoàn thành dưới hình thức nhật ký)* **tác phẩm địa lý**, *(chủ yếu)* **ghi chép lại** / *(ông quan sát được)* **nhân văn, địa lý, động thực vật** / *(các tình hình)*"
+        },
+        {
+          "zh": "(`如今`) **中国** / (`将5月19日`) **定为** / **“中国旅游日”**，(`便是`) **选择的** / (`《徐霞客游记》的`) **开篇之日**。",
+          "vi": "*(Ngày nay)* **Trung Quốc** / *(đem ngày 19 tháng 5)* **định làm** / **\"Ngày Du lịch Trung Quốc\"**, *(chính là)* **chọn** / *(của Từ Hà Khách du ký)* **ngày mở đầu**"
+        }
+      ],
+      "vi": "Nhà du hành Từ Hà Khách dành cả đời đi bốn phương, dấu chân đến 21 tỉnh, thành, khu tự trị ngày nay, khám phá nơi u tịch kỳ bí. Tác phẩm lưu truyền “Du ký Từ Hà Khách” được viết trong 34 năm du hành theo thể nhật ký địa lý, ghi lại con người, địa hình, động thực vật ông quan sát. Trung Quốc chọn 19/5 làm Ngày Du lịch vì đó là ngày mở đầu cuốn du ký."
+    },
+    "古人旅行是把心放在山水里认为风景是属于懂它的人在自然面前山水之美让人世间的是非恩怨都淡了古人旅游的兴致与情趣令今人自叹弗如让我们试着感受古人的旅游心随山水走诗意地行走于生活尽情释放自己的真性情": {
+      "pairs": [
+        {
+          "zh": "**古人旅行** / **是** / (`把心放在山水里`)，**认为** / **风景** / **是** / (`属于懂它的人的`)。",
+          "vi": "**Người xưa du lịch** / **là** / *(đem lòng đặt vào non nước)*, **cho rằng** / **phong cảnh** / **là** / *(thuộc về người thấu hiểu nó)*"
+        },
+        {
+          "zh": "(`在自然面前`)，(`山水的`) **美**，**让** / (`人世间的是非恩怨`) / (`都`) **淡了**。",
+          "vi": "*(Trước thiên nhiên)*, *(của non nước)* **vẻ đẹp**, **khiến** / *(thị phi ân oán chốn nhân gian)* / *(đều)* **nhạt nhòa đi**"
+        },
+        {
+          "zh": "(`古人旅游的`) **兴致与情趣** / **令** / **今人** / **自叹弗如**，**让** / **我们** / **试着** / **感受** / (`古人的`) **旅游**，**心** / (`随山水`) **走**，(`诗意地`) **行走** / (`于生活`)，(`尽情`) **释放** / (`自己的`) **真性情**。",
+          "vi": "*(Của người xưa du lịch)* **hứng thú và tình thú** / **khiến** / **người nay** / **tự thấy không bằng**, **hãy để** / **chúng ta** / **thử** / **cảm nhận** / *(của người xưa)* **chuyến du lịch**, **lòng** / *(theo non nước)* **đi**, *(đầy chất thơ)* **bước đi** / *(trong cuộc sống)*, *(thỏa sức)* **giải phóng** / *(của chính mình)* **bản tính chân thật**"
+        }
+      ],
+      "vi": "Người xưa gửi tâm hồn vào non nước, tin rằng phong cảnh thuộc về người biết thưởng thức. Trước thiên nhiên, thị phi ân oán đều nhạt dần. Hứng thú tao nhã của họ khiến người thời nay tự thấy kém. Ta hãy thử đi theo tinh thần thơ mộng ấy, để lòng theo sông núi và sống đúng bản tính mình."
+    },
+    "瑞士拉沃梯田式葡萄园位于瑞士沃州莱芒湖畔一片18公里长的山坡上800多年来这片世外桃源始终坚持人与自然的完美对话在改造自然战胜自然的同时面对势如破竹的城市化进程依然独善其身被称为人间仙境": {
+      "pairs": [
+        {
+          "zh": "**瑞士拉沃梯田式葡萄园**，**位于** / (`瑞士沃州莱芒湖畔一片18公里长的`) **山坡上**。",
+          "vi": "**Vườn nho bậc thang Lavaux Thụy Sĩ**, **nằm ở** / *(một dải sườn núi dài 18 km bên bờ hồ Léman bang Vaud Thụy Sĩ)* **trên sườn núi**"
+        },
+        {
+          "zh": "(`800多年来`)，(`这片`) **“世外桃源”** / (`始终`) **坚持** / (`人与自然的完美`) **对话**，(`在改造自然、战胜自然的同时`)，(`面对势如破竹的城市化进程`) (`依然`) **独善其身**，**被称为** / **“人间仙境”**。",
+          "vi": "*(Hơn 800 năm qua)*, *(mảnh đất này)* **\"đào nguyên thế ngoại\"** / *(luôn)* **kiên trì** / *(hoàn hảo giữa con người và thiên nhiên)* **cuộc đối thoại**, *(trong lúc cải tạo thiên nhiên, chiến thắng thiên nhiên)*, *(đối mặt tiến trình đô thị hóa như chẻ tre)* *(vẫn)* **giữ vẹn nét riêng**, **được gọi là** / **\"chốn bồng lai tiên cảnh\"**"
+        }
+      ],
+      "vi": "Vườn nho bậc thang Lavaux ở Thụy Sĩ nằm trên sườn núi dài 18 km bên hồ Léman thuộc bang Vaud. Hơn 800 năm qua, nơi như chốn đào nguyên này luôn giữ sự hòa hợp giữa người và thiên nhiên. Dù cải tạo địa hình và đối mặt đô thị hóa ồ ạt, vùng đất vẫn gìn giữ được bản sắc, được gọi là “tiên cảnh trần gian”."
+    },
+    "拉沃梯田式葡萄园总面积898公顷包括574公顷葡萄园和散落其间的14个小村落路特里拉沃地区西端的第一个村落就是梯田式葡萄园的起点湖边一直平缓的山坡从这里开始变得险要坡度从25到70不等然而这几乎直立的山坡上却满是葱绿的葡萄园18公里长的坡地就像一条时宽时窄的绿带丝毫看不出这里曾是一片多石少土的荒蛮之地": {
+      "pairs": [
+        {
+          "zh": "**拉沃梯田式葡萄园** / (`总`) **面积** / **898公顷**，**包括** / **574公顷葡萄园** / **和** / (`散落其间的14个`) **小村落**。",
+          "vi": "**Vườn nho bậc thang Lavaux** / *(tổng)* **diện tích** / **898 ha**, **bao gồm** / **574 ha vườn nho** / **và** / *(14 nằm rải rác xen kẽ)* **ngôi làng nhỏ**"
+        },
+        {
+          "zh": "**路特里**——(`拉沃地区西端的第一个`) **村落**，(`就是`) (`梯田式葡萄园的`) **起点**。",
+          "vi": "**Lutry**——*(đầu tiên ở cực tây vùng Lavaux)* **ngôi làng**, *(chính là)* *(của vườn nho bậc thang)* **điểm khởi đầu**"
+        },
+        {
+          "zh": "(`湖边一直平缓的`) **山坡** / (`从这里`) **开始** / **变得** / **险要**，**坡度** / (`从25°到70°`) **不等**，(`然而`)，(`在这几乎直立的山坡上`)，(`却`) **满是** / (`葱绿的`) **葡萄园**，(`18公里长的`) **坡地** / **就像** / (`一条时宽时窄的`) **绿带**，(`丝毫`) **看不出** / **这里** / (`曾`) **是** / (`一片多石少土的荒蛮之`) **地**。",
+          "vi": "*(Vốn bằng phẳng bên bờ hồ)* **sườn núi** / *(từ đây)* **bắt đầu** / **trở nên** / **hiểm trở**, **độ dốc** / *(từ 25° đến 70°)* **không đều**, *(thế nhưng)*, *(trên sườn núi gần như thẳng đứng này)*, *(lại)* **đầy rẫy** / *(xanh mướt)* **vườn nho**, *(dài 18 km)* **sườn đồi** / **giống như** / *(một dải lúc rộng lúc hẹp)* **dải lụa xanh**, *(mảy may)* **không nhìn ra** / **nơi đây** / *(từng)* **là** / *(một vùng hoang vu nhiều đá ít đất)* **mảnh đất**"
+        }
+      ],
+      "vi": "Tổng diện tích là 898 ha, gồm 574 ha vườn nho và 14 làng nhỏ nằm xen kẽ. Lutry, làng đầu tiên ở rìa tây Lavaux, là điểm bắt đầu ruộng bậc thang. Sườn hồ vốn thoải bỗng dốc đứng, độ nghiêng từ 25 đến 70 độ. Những sườn núi gần thẳng đứng phủ xanh nho, như dải lụa trải dài nơi từng cằn cỗi nhiều đá ít đất."
+    },
+    "拉沃梯田式葡萄园始建于12世纪中叶起初是教士们从山坡最为险要的地段开始开垦这片贫瘠的土地他们用双手将山坡上的石头垒成一道道石墙在石墙里堆上土建成一道道梯田种上一株株葡萄苗随后附近的村民也加入到改造山坡种植葡萄的大军中经过数个世纪的辛勤劳作葡萄种植和酿酒已成为拉沃地区的支柱产业之一这里生产的葡萄酒品牌远近闻名德萨雷牌葡萄酒更是供不应求": {
+      "pairs": [
+        {
+          "zh": "**拉沃梯田式葡萄园** / **始建** / (`于12世纪中叶`)。",
+          "vi": "**Vườn nho bậc thang Lavaux** / **bắt đầu xây dựng** / *(vào giữa thế kỷ 12)*"
+        },
+        {
+          "zh": "(`起初`) **是** / **教士们** / (`从山坡最为险要的地段`) **开始** / **开垦** / (`这片贫瘠的`) **土地**，**他们** / (`用双手`) (`将山坡上的石头`) **垒成** / (`一道道`) **石墙**，(`在石墙里`) **堆上** / **土**，**建成** / (`一道道`) **梯田**，**种上** / (`一株株`) **葡萄苗**。",
+          "vi": "*(Ban đầu)* **là** / **các tu sĩ** / *(từ đoạn hiểm trở nhất của sườn núi)* **bắt đầu** / **khai khẩn** / *(cằn cỗi này)* **mảnh đất**, **họ** / *(dùng đôi tay)* *(đem đá trên sườn núi)* **xếp thành** / *(từng dãy)* **tường đá**, *(trong tường đá)* **đổ lên** / **đất**, **xây thành** / *(từng thửa)* **ruộng bậc thang**, **trồng lên** / *(từng gốc)* **cây nho non**"
+        },
+        {
+          "zh": "(`随后`)，(`附近的`) **村民** / (`也`) **加入到** / (`改造山坡、种植葡萄的`) **大军中**。",
+          "vi": "*(Sau đó)*, *(lân cận)* **dân làng** / *(cũng)* **gia nhập vào** / *(cải tạo sườn núi, trồng nho)* **đội quân**"
+        },
+        {
+          "zh": "(`经过数个世纪的辛勤劳作`)，**葡萄种植和酿酒** / (`已`) **成为** / (`拉沃地区的支柱`) **产业** / (`之一`)。",
+          "vi": "*(Trải qua nhiều thế kỷ lao động cần cù)*, **trồng nho và ủ rượu** / *(đã)* **trở thành** / *(trụ cột của vùng Lavaux)* **ngành công nghiệp** / *(một trong số)*"
+        },
+        {
+          "zh": "(`这里生产的`) **葡萄酒品牌** / **远近闻名**，**德萨雷牌葡萄酒** / (`更是`) **供不应求**。",
+          "vi": "*(Sản xuất ở đây)* **thương hiệu rượu vang** / **nổi tiếng gần xa**, **rượu vang nhãn hiệu Dézaley** / *(lại càng)* **cung không đủ cầu**"
+        }
+      ],
+      "vi": "Ruộng nho bậc thang hình thành giữa thế kỷ XII. Các tu sĩ bắt đầu khai hoang vùng dốc nguy hiểm, xếp đá thành tường, đổ đất vào, dựng ruộng bậc thang rồi trồng nho. Dân làng chung quanh sau đó tham gia. Qua nhiều thế kỷ cần lao, trồng nho và làm rượu thành ngành kinh tế trụ cột. Rượu vang địa phương nổi tiếng, đặc biệt nhãn Dézaley được săn đón."
+    },
+    "20世纪70年代初拉沃也面临着城市化的问题甚至有人相中了这里的湖光山色林木葱茏一心一意要在这里建造高档别墅区届时超级市场娱乐场所大型停车场等一样都少不了果真如此保持了几个世纪的拉沃地区梯田式葡萄园将会被彻底破坏掉最后经过当地居民的不断努力拉沃成功避免了城市化的侵犯从1998年起拉沃地区梯田式葡萄园开辟出32公里长的旅游步行线人们可以步行在田间小道上欣赏葡萄园2007年拉沃梯田式葡萄园成功进入世界文化遗产名录人们称它是种出来的世界文化遗产": {
+      "pairs": [
+        {
+          "zh": "(`20世纪70年代初`)，**拉沃** / (`也`) **面临着** / (`城市化的`) **问题**，(`甚至`) **有人** / **相中了** / (`这里的`) **湖光山色、林木葱茏**，(`一心一意`) **要** / (`在这里`) **建造** / (`高档`) **别墅区**，(`届时`) **超级市场、娱乐场所、大型停车场** / (`等`) (`一样都`) **少不了**，(`果真如此`)，(`保持了几个世纪的`) **拉沃地区梯田式葡萄园** / (`将会`) **被** / (`彻底`) **破坏掉**。",
+          "vi": "*(Đầu những năm 70 thế kỷ 20)*, **Lavaux** / *(cũng)* **đối mặt với** / *(của đô thị hóa)* **vấn đề**, *(thậm chí)* **có người** / **nhắm trúng** / *(của nơi đây)* **cảnh hồ non nước, rừng cây xanh tốt**, *(một lòng một dạ)* **muốn** / *(tại đây)* **xây dựng** / *(cao cấp)* **khu biệt thự**, *(đến lúc đó)* **siêu thị, nơi giải trí, bãi đỗ xe lớn** / *(vân vân)* *(thứ gì cũng)* **không thiếu được**, *(nếu thực sự như vậy)*, *(được gìn giữ mấy thế kỷ)* **vườn nho bậc thang vùng Lavaux** / *(sẽ)* **bị** / *(triệt để)* **phá hủy sạch**"
+        },
+        {
+          "zh": "(`最后`) (`经过当地居民的不断努力`)，**拉沃** / (`成功`) **避免了** / (`城市化的`) **侵犯**。",
+          "vi": "*(Cuối cùng)* *(trải qua nỗ lực không ngừng của cư dân địa phương)*, **Lavaux** / *(thành công)* **tránh được** / *(của đô thị hóa)* **sự xâm lấn**"
+        },
+        {
+          "zh": "(`从1998年起`)，**拉沃地区梯田式葡萄园** / **开辟出** / (`32公里长的旅游`) **步行线**，**人们** / (`可以`) **步行** / (`在田间小道上`) / **欣赏** / **葡萄园**。",
+          "vi": "*(Từ năm 1998 trở đi)*, **vườn nho bậc thang vùng Lavaux** / **mở ra** / *(tuyến du lịch dài 32 km)* **đường đi bộ**, **mọi người** / *(có thể)* **đi bộ** / *(trên con đường nhỏ giữa đồng)* / **thưởng ngoạn** / **vườn nho**"
+        },
+        {
+          "zh": "(`2007年`)，**拉沃梯田式葡萄园** / (`成功`) **进入** / **《世界文化遗产名录》**，**人们** / **称** / **它** / **是** / **“种出来的世界文化遗产”**。",
+          "vi": "*(Năm 2007)*, **vườn nho bậc thang Lavaux** / *(thành công)* **bước vào** / ***Danh lục Di sản Văn hóa Thế giới***, **mọi người** / **gọi** / **nó** / **là** / **\"Di sản văn hóa thế giới được trồng nên\"**"
+        }
+      ],
+      "vi": "Đầu thập niên 1970, đô thị hóa đe dọa Lavaux. Có người định xây biệt thự sang trọng cùng siêu thị, khu giải trí, bãi đỗ xe; nếu thành hiện thực sẽ phá hủy những ruộng nho tồn tại hàng thế kỷ. Dân địa phương đã nỗ lực ngăn chặn. Từ 1998 có tuyến đường đi bộ 32 km xuyên vườn nho cho du khách. Năm 2007, Lavaux được ghi danh Di sản thế giới và được ca ngợi là “di sản văn hóa thế giới được vun trồng”."
+    }
+  }
+}
