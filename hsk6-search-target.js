@@ -165,7 +165,7 @@
   document.head.append(script);
   if (document.getElementById("reader") && document.getElementById("sgk11-word-cues")) {
     const audio = document.createElement("script");
-    audio.src = new URL("hsk6-reading-audio.js?v=5", source).href;
+    audio.src = new URL("hsk6-reading-audio.js?v=6", source).href;
     document.head.append(audio);
   }
 })();
@@ -179,11 +179,12 @@
     html body #reader .reader-audio-word.reader-audio-current,
     html body :is(span,button)[class*="-audio-word-active"],
     html body #v10-fixed-area :is(.sbt11-audio-fallback,.sbt11-long-audio-fallback,.sbt11-long-word-fallback,.sbt11-1522-word.sbt11-1522-lit) {
-      text-decoration-thickness:2px!important;
+      text-decoration-thickness:3px!important;
+      text-decoration-style:solid!important;
       text-decoration-color:currentColor!important;
     }
     html body ::highlight(sbt11-audio-word), html body ::highlight(sbt11-long-audio-word) {
-      text-decoration-thickness:2px!important;
+      text-decoration-thickness:3px!important;
     }
   `;
   document.head.append(style);

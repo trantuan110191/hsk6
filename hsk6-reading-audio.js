@@ -32,6 +32,35 @@
     const nav = document.getElementById("sl-paging");
     if (!media || !nav) return;
     let segments, index = -1, following = false, advancing = false, frame = 0, transition = 0;
+    let autoAdvance = false;
+    const playbar = document.querySelector("#sgk-listen-app .sl-playbar");
+    if (playbar && !playbar.querySelector(".hsk6-listen-auto-advance")) {
+      const style = document.createElement("style");
+      style.textContent = `
+        #sgk-listen-app .hsk6-listen-auto-advance { border:1px solid #e4e7e7; border-radius:7px;
+          background:transparent; color:#707679; padding:5px 8px; min-height:30px; white-space:nowrap;
+          font:11px/1.2 system-ui,sans-serif; cursor:pointer; }
+        #sgk-listen-app .hsk6-listen-auto-advance[aria-pressed="true"] { background:#e9eeee; border-color:#cbd3d4; color:#4f585b; }
+        #sgk-listen-app .hsk6-listen-auto-advance:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+        @media(max-width:560px) { #sgk-listen-app .hsk6-listen-auto-advance { padding-inline:6px; font-size:10px; } }
+      `;
+      document.head.append(style);
+      const autoButton = document.createElement("button");
+      autoButton.type = "button";
+      autoButton.className = "hsk6-listen-auto-advance";
+      autoButton.addEventListener("click", () => {
+        autoAdvance = !autoAdvance;
+        autoButton.textContent = `Tự sang khổ: ${autoAdvance ? "Bật" : "Tắt"}`;
+        autoButton.setAttribute("aria-pressed", String(autoAdvance));
+        autoButton.title = autoAdvance ? "Tắt để dừng ở cuối mỗi khổ" : "Bật để tự phát khổ kế tiếp";
+        if (!autoAdvance) cancel();
+        else if (!media.paused) startFollowing();
+      });
+      autoButton.textContent = "Tự sang khổ: Tắt";
+      autoButton.setAttribute("aria-pressed", "false");
+      autoButton.title = "Bật để tự phát khổ kế tiếp";
+      playbar.append(autoButton);
+    }
     function cancel() {
       transition++;
       following = false;
@@ -43,6 +72,14 @@
       frame = 0;
       check();
       if (following && !advancing && !media.paused) frame = requestAnimationFrame(tick);
+    }
+    function startFollowing() {
+      if (!autoAdvance || !document.body.classList.contains("sgk-listening-mode")) { cancel(); return; }
+      segments = timeline();
+      index = [...nav.querySelectorAll("button")].findIndex(b => b.getAttribute("aria-current") === "true");
+      if (!segments || index < 0) { cancel(); return; }
+      following = true;
+      if (!frame) frame = requestAnimationFrame(tick);
     }
     function check() {
       if (!following || advancing || !document.body.classList.contains("sgk-listening-mode")) return;
@@ -75,11 +112,7 @@
     media.addEventListener("play", () => {
       if (advancing) return;
       if (document.getElementById("sl-loop")?.checked) { cancel(); return; }
-      segments = timeline();
-      index = [...nav.querySelectorAll("button")].findIndex(b => b.getAttribute("aria-current") === "true");
-      if (!segments || index < 0) { cancel(); return; }
-      following = true;
-      if (!frame) frame = requestAnimationFrame(tick);
+      startFollowing();
     });
     media.addEventListener("timeupdate", check);
     media.addEventListener("pause", () => {
