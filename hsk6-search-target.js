@@ -1071,3 +1071,26 @@
   if (document.readyState === "complete") requestAnimationFrame(openTarget);
   else window.addEventListener("load", () => requestAnimationFrame(openTarget), { once: true });
 })();
+
+// SGK keeps per-question answer controls; remove only the section-wide reveal buttons.
+(() => {
+  let path;
+  try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
+  if (!/\/SGK\//i.test(path) || !document.body) return;
+  const selector = "[data-reveal-all],[data-hsk6-reveal-all]";
+  const removeButtons = root => {
+    if (root.matches?.(selector)) root.remove();
+    root.querySelectorAll?.(selector).forEach(button => button.remove());
+  };
+  const style = document.createElement("style");
+  style.textContent = ".v18-reveal-all[data-reveal-all],.v18-reveal-all[data-hsk6-reveal-all]{display:none!important}";
+  document.head.append(style);
+  removeButtons(document);
+  new MutationObserver(records => {
+    for (const record of records) {
+      for (const node of record.addedNodes) {
+        if (node.nodeType === Node.ELEMENT_NODE) removeButtons(node);
+      }
+    }
+  }).observe(document.body, { childList:true, subtree:true });
+})();

@@ -657,6 +657,13 @@ body.study-no-zh #addonStudy [data-slang="zh"]{display:none!important}
   .v10-question .v25-blank-n{top:-6px}
 }
 </style>
+<style id="v28-single-word-bank">
+.v10-question .v25-word-bank-label{margin:0 0 5px;color:#7c7c7c;font-size:11px;line-height:1.3}
+.v10-question .v25-single-word-bank .v15-word-options{display:flex!important;flex-wrap:nowrap!important;gap:5px!important;max-width:100%;overflow-x:auto;white-space:nowrap;padding:2px 0 5px}
+.v10-question .v25-single-word-bank .v15-word-option{flex:0 0 auto!important;white-space:nowrap!important}
+.v10-question .study-fill-mark.v25-blank-select{font:inherit;line-height:inherit;background:transparent;cursor:pointer}
+.v10-question .study-fill-mark.v25-blank-active{background:#fff2c2!important;border-bottom:2px solid #d4a63d!important;color:#51421f!important}
+</style>
 <style id="v27-position-wide-single-line">
 /* Position-selection exercises: the complete Chinese question is primary;
    four small option circles may take two rows instead of half the page. */
@@ -2837,21 +2844,27 @@ html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word.sgk-follo
  // HSK6 practice stays source-faithful and keeps the original SGK V10/V18 question-card design.
  const hsk6Reveals=Object.create(null);
  const hsk6WordChoices=Object.create(null);
+ const hsk6ActiveSlots=Object.create(null);
  function hsk6FillHtml(q,revealed){
    const words=q.words||[];
    const answer=q.answer.replace(/^依次：/,'').replace(/[。．]/g,'').split('、').filter(Boolean);
    const selection=hsk6WordChoices[q.id]||Array(answer.length).fill('');
+   let activeSlot=Number.isInteger(hsk6ActiveSlots[q.id])?hsk6ActiveSlots[q.id]:selection.findIndex(word=>!word);
+   if(activeSlot<0||activeSlot>=answer.length)activeSlot=0;
+   hsk6ActiveSlots[q.id]=activeSlot;
+   const passage=q.zh.replace(/^[^\n]*\n/,'');
    let k=0;
-   const sentence=E(q.zh).replace(/＿＿/g,()=>{
+   const sentence=E(passage).replace(/＿＿/g,()=>{
      const idx=k++,txt=revealed?answer[idx]:selection[idx]||'____';
-     return '<span class="study-fill-mark'+(revealed?' v12-filled':'')+'">'+E(txt)+'</span>';
+     if(revealed)return '<span class="study-fill-mark v12-filled">'+E(txt)+'</span>';
+     return '<button type="button" class="study-fill-mark v25-blank-select'+(idx===activeSlot?' v25-blank-active':'')+'" data-hsk6-blank="'+E(q.id)+'" data-hsk6-slot="'+idx+'" aria-label="Chỗ trống '+(idx+1)+'" aria-pressed="'+(idx===activeSlot)+'">'+E(txt)+'</button>';
    });
-   const choices=answer.map((correct,i)=>'<div class="v15-word-group v25-multi-blank"><span class="v25-choice-n">'+(i+1)+'</span><div class="v15-word-options">'+words.map(w=>{
-      const selected=!revealed&&selection[i]===w;
-      const correctActive=revealed&&correct===w;
-      return '<button type="button" class="v15-word-option'+(selected||correctActive?' selected':'')+'" data-hsk6-word="'+E(w)+'" data-hsk6-slot="'+i+'" data-hsk6-question="'+E(q.id)+'" aria-pressed="'+(selected||correctActive)+'">'+E(w)+'</button>';
-   }).join('')+'</div></div>').join('');
-   return '<div class="v15-question-layout"><div class="v15-question-reading"><div class="v10-question-text study-zh" data-slang="zh">'+sentence+'</div></div><div class="v15-question-picker"><div class="v15-word-groups">'+choices+'</div></div></div>';
+   const choices=words.map(w=>{
+      const selected=!revealed&&selection[activeSlot]===w;
+      const correctActive=revealed&&answer[activeSlot]===w;
+      return '<button type="button" class="v15-word-option'+(selected||correctActive?' selected':'')+'" data-hsk6-word="'+E(w)+'" data-hsk6-slot="'+activeSlot+'" data-hsk6-question="'+E(q.id)+'" aria-pressed="'+(selected||correctActive)+'">'+E(w)+'</button>';
+   }).join('');
+   return '<div class="v15-question-layout"><div class="v15-question-reading"><div class="v10-question-text study-zh" data-slang="zh">'+sentence+'</div></div><div class="v15-question-picker"><div class="v25-word-bank-label">Chọn từ cho ô '+(activeSlot+1)+'</div><div class="v15-word-groups v25-single-word-bank" role="group" aria-label="Từ lựa chọn cho chỗ trống '+(activeSlot+1)+'"><div class="v15-word-options">'+choices+'</div></div></div></div>';
  }
 
  function renderWarmup(){
@@ -2878,12 +2891,22 @@ html body #sgk-listen-app .sl-language-content .sl-zh .sgk-follow-word.sgk-follo
   $('studyRight').replaceChildren();
  }
  $('addonStudy').addEventListener('click',e=>{
+  const blank=e.target.closest('[data-hsk6-blank]');
+  if(blank){
+    hsk6ActiveSlots[blank.dataset.hsk6Blank]=Number(blank.dataset.hsk6Slot);
+    const scroll=$('studyLeft').scrollTop;
+    renderHSK6Practice(section);$('studyLeft').scrollTop=scroll;
+    return;
+  }
   const choice=e.target.closest('[data-hsk6-word]');
   if(choice){
     const id=choice.dataset.hsk6Question;
     const slot=Number(choice.dataset.hsk6Slot);
     const words=hsk6WordChoices[id]||Array(5).fill('');
     words[slot]=choice.dataset.hsk6Word;hsk6WordChoices[id]=words;
+    let next=words.findIndex((word,index)=>index>slot&&!word);
+    if(next<0)next=words.findIndex(word=>!word);
+    hsk6ActiveSlots[id]=next<0?slot:next;
     hsk6Reveals[id]=false;
     const scroll=$('studyLeft').scrollTop;
     renderHSK6Practice(section);$('studyLeft').scrollTop=scroll;
