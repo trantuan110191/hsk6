@@ -176,9 +176,11 @@
   style.textContent = `
     html body #sgk-listen-app #sl-language-content .sl-zh .sgk-follow-word.sgk-follow-current,
     html body #reader .para .zh .inline-word.marked,
+    html body #reader .reader-audio-word.reader-audio-current,
     html body :is(span,button)[class*="-audio-word-active"],
     html body #v10-fixed-area :is(.sbt11-audio-fallback,.sbt11-long-audio-fallback,.sbt11-long-word-fallback,.sbt11-1522-word.sbt11-1522-lit) {
       text-decoration-thickness:2px!important;
+      text-decoration-color:currentColor!important;
     }
     html body ::highlight(sbt11-audio-word), html body ::highlight(sbt11-long-audio-word) {
       text-decoration-thickness:2px!important;
@@ -245,10 +247,10 @@
     html body #reader.hsk6-reader-scaled .para-grid .vi {
       font-size:calc(var(--hsk6-reader-vi-size) * var(--hsk6-reader-scale))!important;
     }
-    html body #reader.hsk6-reader-scaled :is(.hsk6-sgk10-zh,.hsk6-sgk11-zh,.hsk6-sgk12-zh) {
+    html body #reader.hsk6-reader-scaled :is(.hsk6-sgk10-zh,.hsk6-sgk11-zh,.hsk6-sgk12-zh,.hsk6-sgk13-zh) {
       font-size:calc(var(--hs10-zh-size,1em) * var(--hsk6-reader-scale,1))!important;
     }
-    html body #reader.hsk6-reader-scaled :is(.hsk6-sgk10-vi,.hsk6-sgk10-en,.hsk6-sgk11-vi,.hsk6-sgk11-en,.hsk6-sgk12-vi,.hsk6-sgk12-en) {
+    html body #reader.hsk6-reader-scaled :is(.hsk6-sgk10-vi,.hsk6-sgk10-en,.hsk6-sgk11-vi,.hsk6-sgk11-en,.hsk6-sgk12-vi,.hsk6-sgk12-en,.hsk6-sgk13-vi,.hsk6-sgk13-en) {
       font-size:calc(var(--hs10-vi-size,1em) * var(--hsk6-reader-scale,1))!important;
     }
     html body #reader.hsk6-reader-scaled :is(.reader-audio-word,.inline-word) { font-size:inherit!important; }
