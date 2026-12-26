@@ -174,6 +174,13 @@
 (() => {
   const style = document.createElement("style");
   style.textContent = `
+    /* Full-article karaoke marker: override the lesson's original 1px rule. */
+    html body #reader .para .para-grid .zh .reader-audio-word.reader-audio-current {
+      text-decoration:underline solid currentColor!important;
+      text-decoration-thickness:3px!important;
+      -webkit-text-decoration-thickness:3px!important;
+      text-underline-offset:3px!important;
+    }
     html body #sgk-listen-app #sl-language-content .sl-zh .sgk-follow-word.sgk-follow-current,
     html body #reader .para .zh .inline-word.marked,
     html body #reader .reader-audio-word.reader-audio-current,
