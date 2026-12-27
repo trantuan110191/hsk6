@@ -167,6 +167,17 @@
   document.head.append(script);
 })();
 
+// Load the optional structure view only for SBT lesson 14.
+(() => {
+  const source = document.currentScript?.src;
+  let path;
+  try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
+  if (!source || !/\/SBT\/[^/]+\/Bài 14\//u.test(path)) return;
+  const script = document.createElement("script");
+  script.src = new URL("hsk6-sbt14-structure.js?v=1", source).href;
+  document.head.append(script);
+})();
+
 // Load the in-page dictionary control without changing individual lesson HTML.
 (() => {
   const source = document.currentScript?.src;
