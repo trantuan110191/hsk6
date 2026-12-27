@@ -156,6 +156,17 @@
   document.head.append(script);
 })();
 
+// Load structural translations for SGK lesson 14 without editing lesson HTML.
+(() => {
+  const source = document.currentScript?.src;
+  let path;
+  try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
+  if (!source || !/\/SGK\/[^/]+\/Bài 14\//u.test(path)) return;
+  const script = document.createElement("script");
+  script.src = new URL("hsk6-sgk14-structure.js?v=1", source).href;
+  document.head.append(script);
+})();
+
 // Load the in-page dictionary control without changing individual lesson HTML.
 (() => {
   const source = document.currentScript?.src;
