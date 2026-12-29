@@ -9,8 +9,8 @@
     return response.json();
   });
   Promise.all([
-    load("hsk6-sbt14-structure-data.json?v=2"),
-    load("hsk6-sbt14-answer-pairs.json?v=2").catch(() => [])
+    load("hsk6-sbt14-structure-data.json?v=3"),
+    load("hsk6-sbt14-answer-pairs.json?v=3").catch(() => [])
   ]).then(([data, answers]) => init(data, answers)).catch(() => {});
 
   function init(data, answers) {
