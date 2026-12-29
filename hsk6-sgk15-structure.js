@@ -3,7 +3,7 @@
   const source = document.currentScript?.src;
   if (!source) return;
 
-  fetch(new URL('hsk6-sgk15-structure-data.json?v=1', source))
+  fetch(new URL('hsk6-sgk15-structure-data.json?v=66c19f7', source))
     .then(response => {
       if (!response.ok) throw new Error('Structure data unavailable');
       return response.json();

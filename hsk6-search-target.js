@@ -185,7 +185,7 @@
   try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
   if (!source || !/\/SGK\/[^/]+\/Bài 15\//u.test(path)) return;
   const script = document.createElement("script");
-  script.src = new URL("hsk6-sgk15-structure.js?v=1", source).href;
+  script.src = new URL("hsk6-sgk15-structure.js?v=66c19f7", source).href;
   document.head.append(script);
 })();
 
