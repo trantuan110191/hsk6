@@ -189,6 +189,17 @@
   document.head.append(script);
 })();
 
+// Load the optional structure view only for SBT lesson 16.
+(() => {
+  const source = document.currentScript?.src;
+  let path;
+  try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
+  if (!source || !/\/SBT\/[^/]+\/Bài 16\//u.test(path)) return;
+  const script = document.createElement("script");
+  script.src = new URL("hsk6-sbt16-structure.js?v=sbt16-1", source).href;
+  document.head.append(script);
+})();
+
 // Load the optional structure view only for SGK lesson 15.
 (() => {
   const source = document.currentScript?.src;
