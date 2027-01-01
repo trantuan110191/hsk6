@@ -222,6 +222,17 @@
   document.head.append(script);
 })();
 
+// Load the optional structure view only for SGK lesson 17.
+(() => {
+  const source = document.currentScript?.src;
+  let path;
+  try { path = decodeURIComponent(location.pathname); } catch (_) { return; }
+  if (!source || !/\/SGK\/[^/]+\/Bài 17\//u.test(path)) return;
+  const script = document.createElement("script");
+  script.src = new URL("hsk6-sgk17-structure.js?v=sgk17-1", source).href;
+  document.head.append(script);
+})();
+
 // Load the in-page dictionary control without changing individual lesson HTML.
 (() => {
   const source = document.currentScript?.src;
